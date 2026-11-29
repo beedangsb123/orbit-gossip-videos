@@ -1,5 +1,10 @@
 # Orbit Gossip — PLAYBOOK (read fully every run, follow exactly)
 
+> **TIKTOK PAUSED (Bidhan, 2026-11-29): "pause everything in tiktok now… let me solve it first."** Until Bidhan says to
+> resume, do NOT schedule, post, comment or cross-promote on TikTok — schedule only Instagram, Facebook and YouTube (3 posts).
+> 004's TikTok post (Metricool 446143566, was 446102559) was turned into a DRAFT, not published. Still report TikTok stats if
+> Metricool has any. Also: orbitgossip@gmail.com is NOT the TikTok login (it starts a new account) — real login unknown.
+
 **Niche:** space, but make it gossip. Wild TRUE stories about planets, stars, moons, black holes, space missions and
 astronauts' daily life, told as a celebrity-gossip show about space objects. 50–60 s Shorts/Reels/TikToks, faceless (Bidhan 2026-11-28; videos 001–003 stay as made).
 **Owner:** Bidhan (Sydney time). Sister channel of How On Earth (natural wonders / mega-builds) — never cover Earth
@@ -14,7 +19,7 @@ landmarks, geography or mega-builds here.
 | Instagram | @orbit.gossip | https://www.instagram.com/orbit.gossip |
 | TikTok | @orbit.gossip | https://www.tiktok.com/@orbit.gossip |
 - Metricool brand **Orbit Gossip, blogId 8377975** (How On Earth is blogId 8221611 — never post Orbit Gossip there).
-- Email for IG/TikTok: orbitgossip@gmail.com. GitHub repo: beedangsb123/orbit-gossip-videos (public; NEVER commit keys).
+- Email for IG: orbitgossip@gmail.com (NOT the TikTok login — Bidhan 2026-11-29; TikTok login still to be confirmed). GitHub repo: beedangsb123/orbit-gossip-videos (public; NEVER commit keys).
 - Every profile links to the other three (done 2026-11-26). Keep it that way.
 
 ## Bidhan's rules

@@ -67,3 +67,4 @@
 - Cross-promotion #2 (2026-11-29, posts 2026-11-30): same-platform caption line on all four (TikTok @the.how.on.earth,
   IG @howonearth2026, FB How On Earth Page, YT How On Earth channel). Next one no earlier than ~2026-12-03.
 - ElevenLabs credits left after 004: 27,315 (27,731 before; 416 charged).
+- 2026-11-29 17:35 Sydney: TikTok PAUSED by Bidhan; 004 TikTok post set to DRAFT in Metricool (new id 446143566). IG/FB/YT unchanged.
