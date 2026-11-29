@@ -1,0 +1,101 @@
+{
+ "voices": {
+  "F": {
+   "el": "cgSgspJ2msm6clMCkdW9",
+   "name": "Jessica"
+  },
+  "M": {
+   "el": "IKne3meq5aSn9XLyUdCD",
+   "name": "Charlie"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.12,
+ "tempo": 1.06,
+ "lines": [
+  [
+   "This planet's clouds smell like rotten eggs. And she's renting out rooms!",
+   "This planet's CLOUDS smell like ROTTEN EGGS. And she's RENTING OUT ROOMS!",
+   "F",
+   "excited"
+  ],
+  [
+   "Who is booking that? I can smell the reviews from here.",
+   "Who is BOOKING that? I can SMELL the REVIEWS from here.",
+   "M",
+   "surprised"
+  ],
+  [
+   "[laughs] Pack light! It's Planet Reviews: listing versus reality. Today, Uranus.",
+   "PACK LIGHT! It's PLANET REVIEWS: LISTING vs REALITY. Today, URANUS.",
+   "F",
+   "playful"
+  ],
+  [
+   "Listing: fresh, cool air. Reality: hydrogen sulfide in the cloud tops. The rotten egg gas.",
+   "LISTING: FRESH, COOL AIR. REALITY: HYDROGEN SULFIDE in the CLOUD TOPS. The ROTTEN EGG gas.",
+   "F",
+   "mischievous"
+  ],
+  [
+   "So the air freshener is... more eggs.",
+   "So the AIR FRESHENER is... MORE EGGS.",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "Listing: unique sideways design. Reality: she's tipped over about ninety-eight degrees.",
+   "LISTING: unique SIDEWAYS design. REALITY: she's TIPPED OVER about 98 DEGREES.",
+   "F",
+   "playful"
+  ],
+  [
+   "So the bed is on the wall? Bold choice.",
+   "So the BED is on the WALL? BOLD CHOICE.",
+   "M",
+   "curious"
+  ],
+  [
+   "Listing: cozy winters. Reality: each winter is twenty-one years long. In the dark.",
+   "LISTING: COZY WINTERS. REALITY: each winter is 21 YEARS long. In the DARK.",
+   "F",
+   "whispers"
+  ],
+  [
+   "Twenty-one years? That's not a winter, that's a lease!",
+   "21 YEARS? That's not a WINTER, that's a LEASE!",
+   "M",
+   "surprised"
+  ],
+  [
+   "And her air drops to minus three hundred seventy-one Fahrenheit. Colder than Neptune in places.",
+   "And her air drops to MINUS THREE HUNDRED SEVENTY-ONE \u00b0F. COLDER than NEPTUNE in places.",
+   "F",
+   "excited"
+  ],
+  [
+   "Smelly, sideways, and frozen. One star. I'd still post the selfie.",
+   "SMELLY, SIDEWAYS, and FROZEN. ONE STAR. I'd still post the SELFIE.",
+   "M",
+   "laughs"
+  ],
+  [
+   "Tomorrow on Planet Reviews: the moon with hundreds of volcanoes. Follow so you don't miss it!",
+   "TOMORROW on PLANET REVIEWS: the MOON with HUNDREDS of VOLCANOES. FOLLOW so you don't miss it!",
+   "F",
+   "excited"
+  ],
+  [
+   "And the worst part? Still the clouds.",
+   "And the WORST PART? Still the CLOUDS.",
+   "M",
+   "mischievous"
+  ]
+ ],
+ "drop": [
+  9,
+  10
+ ]
+}
