@@ -29,7 +29,7 @@
   | 001 HD 189733b | A 11:00 Syd (7 pm ET) | 0 / 0 | 178 (150) / 0 | 192 / +1 | ~2 / 0 |
   | 002 Venus | B 13:00 Syd (9 pm ET) | (only ~3 h old — record next run) | | | |
 - TikTok shows 0 views for 001 although the post is PUBLISHED (7712635247187266836) — either Metricool's TikTok stats lag
-  or the new account is being held back. ACTION: next run re-check 001/002 TikTok views; if still 0, tell Bidhan to open the
+  or the new account is being held back. DONE (2026-11-29: still 0, Bidhan told) ACTION: next run re-check 001/002 TikTok views; if still 0, tell Bidhan to open the
   TikTok app once (new accounts sometimes need a manual login / review) — don't change settings ourselves.
 - Facebook + Instagram carry the channel so far (~180-190 views each from 001); YouTube Shorts barely started.
 - Note: 002's Instagram post was re-created outside the run (Metricool id 444037219, published 10:00 Sydney instead of
@@ -40,3 +40,20 @@
 - Hook frame: real NASA image in a rounded panel (not full-bleed) keeps check_edges happy; never darken the full frame.
 - ElevenLabs charged ~575 credits for a 1,438-char v3 dialogue this time (v3 billing seems discounted) — keep checking.
 - Bidhan 2026-11-28: from video 004 on, videos are 50–60 s total (incl. end card), scripts ~850–1,000 chars, ~12–14 lines. 001–003 stay as made.
+
+## 2026-11-29 (run for 004)
+- All 12 posts of 001–003 PUBLISHED (Metricool). Slot table (views ~24 h+ after posting; Metricool):
+  | Video | Slot | TikTok views | IG views (reach) | FB views (reach n/a) | YT views |
+  |---|---|---|---|---|---|
+  | 001 HD 189733b | A 11:00 Syd (7 pm ET) | 0 | 182 (153) | 209 | n/a in Metricool |
+  | 002 Venus | B 13:00 Syd (9 pm ET); IG ran 10:00 | 0 | 212 (187) | 197 | n/a |
+  | 003 Neutron star | C 09:00 Syd (5 pm ET) | (7 h old — record next run) | | | |
+  Followers (Metricool evolution, totals so far): IG 0, FB ~24 page followers on 28 Nov (+1 on 27 Nov), TikTok 0, YT 2.
+  Per-day follower gains are too sparse to separate slots yet; keep rotating (A/B roughly equal on IG/FB).
+- TikTok STILL 0 views on 001 and 002 (both PUBLISHED, public URLs exist) after 2+ days -> not just lag. Bidhan told to open
+  the TikTok app on the @orbit.gossip account (check for a review/“limited” notice, finish profile setup). ACTION: next run,
+  if 003/004 TikTok also show 0, say it again and note it as a channel blocker.
+- Instagram reel skip rate 36–44 % and avg watch ~17–19 s on 70+ s videos -> the 50–60 s length (from 004) should help.
+- YouTube per-video views come back null from Metricool ("videos published in range" YTVP06) — use evolution YTEV02 next time.
+- 004 format "Listing vs Reality" (vacation listing cards) is cheap to draw and repeatable for any planet — reuse it as a sub-series.
+- Fitting 50–60 s: ~890 spoken chars in v3 came out 67 s at tempo 1.06 -> write ~750–800 chars next time instead of dropping jokes.

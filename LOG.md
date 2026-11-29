@@ -47,3 +47,23 @@
 - Scheduled slot C: 2026-11-29 09:00 Sydney (Sat 28 Nov 5 pm ET / 2 pm PT). Metricool ids: TikTok 445151091,
   Instagram 445151098, Facebook 445151111, YouTube 445151121. No cross-promotion (last 2026-11-27; next ~2026-11-30+).
 - ElevenLabs credits left after 003: 27,731 (28,306 before).
+
+## 004 — 2026-11-29 — Planet Reviews: "Listing vs Reality" — Uranus (clouds smell like rotten eggs)
+- Format (new): vacation-rental listing vs reality — host reads the LISTING (green card), then the REALITY (red card); reactor
+  gets the punchlines (air freshener = more eggs, bed on the wall, "that's not a winter, that's a lease!"). Series banner
+  "Planet Reviews" + end promise: tomorrow = Io, "the moon with hundreds of volcanoes".
+- Voices Jessica (F, cgSgspJ2msm6clMCkdW9) + Charlie (M, IKne3meq5aSn9XLyUdCD), eleven_v3, stability 0.0, 1,041 chars sent
+  (13 lines + pad); lines 9 (minus 371 °F / colder than Neptune) and 10 (selfie) dropped to fit 50–60 s; tempo 1.06.
+- Repeatable number: 21 years (each dark winter). Loop: "And the worst part? Still the clouds." -> hook.
+- 58.1 s (incl. 2.4 s end card), 39.0 MB, check_edges PASS. videos/004-uranus-listing-vs-reality.mp4
+  (pipeline/render_004.py, videos/004-script.json). Music audio2 default +3, 112 bpm.
+- Images (public domain): Voyager 2 Uranus PIA18182 + crescent PIA00346 (NASA/JPL-Caltech), Hubble rings/moons PIA02963
+  (NASA/JPL/STScI), Galileo Io PIA00292 (NASA/JPL) — via images-api.nasa.gov.
+- Facts: NASA JPL 2018 "What Uranus' cloud tops have in common with rotten eggs" (Irwin et al., Nature Astronomy: hydrogen
+  sulfide); NASA Science "Uranus: Facts" (tilt 97.77°, "21-year-long, dark winter"; min. temperature -224 °C — line cut);
+  NASA Science "Io: Facts" (most volcanically active world, hundreds of volcanoes).
+- Scheduled slot D: 2026-11-30 07:00 Sydney (Sun 29 Nov 3 pm ET / noon PT). Metricool ids: TikTok 446102559,
+  Instagram 446102571, Facebook 446102582, YouTube 446102594.
+- Cross-promotion #2 (2026-11-29, posts 2026-11-30): same-platform caption line on all four (TikTok @the.how.on.earth,
+  IG @howonearth2026, FB How On Earth Page, YT How On Earth channel). Next one no earlier than ~2026-12-03.
+- ElevenLabs credits left after 004: 27,315 (27,731 before; 416 charged).
