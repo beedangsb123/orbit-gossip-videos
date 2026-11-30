@@ -1,0 +1,19 @@
+{
+ "voices": {"F": {"el": "99Hm6N8psCBzc1JwEVR2", "name": "Riley"}, "M": {"el": "N2lVS1w4EtoT3dr4eOWO", "name": "Callum"}},
+ "settings": {"stability": 0.0},
+ "tail": 0.12,
+ "tempo": 1.05,
+ "lines": [
+  ["This moon's weather forecast? Lava. With a chance of more lava!", "This MOON'S WEATHER FORECAST? LAVA. With a CHANCE of MORE LAVA!", "F", "excited"],
+  ["That's not a forecast, that's a threat!", "That's not a FORECAST, that's a THREAT!", "M", "surprised"],
+  ["[laughs] Grab an umbrella! It's Planet Reviews, weather edition. Live from Io, Jupiter's moon.", "GRAB an UMBRELLA! It's PLANET REVIEWS, WEATHER EDITION. LIVE from IO, JUPITER'S MOON.", "F", "playful"],
+  ["On today's map: about four-hundred volcanoes. Some lava fountains shoot dozens of miles high.", "On TODAY'S MAP: about 400 VOLCANOES. Some LAVA FOUNTAINS shoot DOZENS of MILES HIGH.", "F", "excited"],
+  ["So the umbrella is... decorative.", "So the UMBRELLA is... DECORATIVE.", "M", "sarcastic"],
+  ["And the ground has tides! Jupiter squeezes Io so hard, the surface rises and falls up to three-hundred-thirty feet.", "And the GROUND has TIDES! JUPITER SQUEEZES IO so HARD, the SURFACE RISES and FALLS up to 330 FEET.", "F", "mischievous"],
+  ["The ground has tides? I can't even trust the floor!", "The GROUND has TIDES? I can't even TRUST the FLOOR!", "M", "surprised"],
+  ["And NASA's Juno spotted one hot spot bigger than Lake Superior.", "And NASA'S JUNO spotted ONE HOT SPOT BIGGER than LAKE SUPERIOR.", "F", "curious"],
+  ["A hot spot bigger than a Great Lake? Forget the umbrella, bring a fire truck!", "A HOT SPOT BIGGER than a GREAT LAKE? FORGET the UMBRELLA, bring a FIRE TRUCK!", "M", "laughs"],
+  ["Tomorrow on Planet Reviews: the planet that could float in a bathtub. Follow so you don't miss it!", "TOMORROW on PLANET REVIEWS: the PLANET that could FLOAT in a BATHTUB. FOLLOW so you don't miss it!", "F", "excited"],
+  ["And tomorrow's forecast here? Still lava.", "And TOMORROW'S FORECAST here? STILL LAVA.", "M", "mischievous"]
+ ]
+}
