@@ -68,3 +68,22 @@
   IG @howonearth2026, FB How On Earth Page, YT How On Earth channel). Next one no earlier than ~2026-12-03.
 - ElevenLabs credits left after 004: 27,315 (27,731 before; 416 charged).
 - 2026-11-29 17:35 Sydney: TikTok PAUSED by Bidhan; 004 TikTok post set to DRAFT in Metricool (new id 446143566). IG/FB/YT unchanged.
+
+## 005 — 2026-11-30 — Planet Reviews: "Weather Report" — Io (forecast: lava, with a chance of more lava)
+- Format (new): TV weather report — host = weather presenter (LIVE · IO WEATHER CENTER bar, 5-day forecast tiles all "LAVA", weather map
+  with volcano icons), reactor = anchor (umbrella "decorative", "can't even trust the floor", "bring a fire truck"). Series banner
+  "Planet Reviews" + end promise: tomorrow = "the planet that could float in a bathtub" (Saturn, NASA Science "Saturn: Facts").
+- Voices Riley (F, 99Hm6N8psCBzc1JwEVR2) + Callum (M, N2lVS1w4EtoT3dr4eOWO), eleven_v3, stability 0.0, 899 chars sent (11 lines + pad),
+  nothing dropped, tempo 1.05.
+- Repeatable number: 330 ft (100 m) — Io's ground tide. Loop: "And tomorrow's forecast here? Still lava." -> hook "This moon's weather forecast? Lava."
+- 58.8 s (incl. 2.4 s end card), 39.7 MB, check_edges PASS (31/31). videos/005-io-weather-report.mp4 (pipeline/render_005.py,
+  videos/005-script.json). Music audio2 default +3, 112 bpm.
+- Images: Galileo Io PIA00292 (NASA/JPL, public domain); Juno JIRAM hot spot PIA26527 (NASA/JPL-Caltech/SwRI/ASI/INAF/JIRAM, PD);
+  Juno Jupiter + Io PIA25726 (NASA/JPL-Caltech/SwRI/MSSS, processing Alain Mirón Velázquez, CC BY — credited on screen + captions).
+- Facts: NASA Science "Io: Facts" (hundreds of volcanoes; lava fountains dozens of miles high; surface bulges up and down by as much as
+  330 ft / 100 m; tidal tug-of-war with Jupiter); NASA JPL 2025-01-28 "NASA Juno mission spots most powerful volcanic activity on Io to
+  date" (Dec 27 2024 hot spot larger than Lake Superior, ~40,000 sq mi; "estimated 400 volcanoes"); Planetary Society Io (~400 active
+  volcanoes, cross-check). Teaser: NASA Science "Saturn: Facts" (less dense than water — could float in a bathtub).
+- Scheduled slot A: 2026-12-01 11:00 Sydney (Mon 30 Nov 7 pm ET / 4 pm PT). 3 posts (TikTok paused by Bidhan): Instagram 447189721,
+  Facebook 447189748, YouTube 447189759. No cross-promotion (last 2026-11-29; next no earlier than ~2026-12-03).
+- ElevenLabs credits left after 005: 26,583 (26,943 before; 360 charged).

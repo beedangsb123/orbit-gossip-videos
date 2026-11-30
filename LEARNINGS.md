@@ -51,9 +51,26 @@
   Followers (Metricool evolution, totals so far): IG 0, FB ~24 page followers on 28 Nov (+1 on 27 Nov), TikTok 0, YT 2.
   Per-day follower gains are too sparse to separate slots yet; keep rotating (A/B roughly equal on IG/FB).
 - TikTok STILL 0 views on 001 and 002 (both PUBLISHED, public URLs exist) after 2+ days -> not just lag. Bidhan told to open
-  the TikTok app on the @orbit.gossip account (check for a review/“limited” notice, finish profile setup). ACTION: next run,
+  the TikTok app on the @orbit.gossip account (check for a review/“limited” notice, finish profile setup). DONE (2026-11-30: 001/002/003 TikTok = 2/1/1 views; channel blocker, and Bidhan paused TikTok himself on 11-29 to fix it) ACTION: next run,
   if 003/004 TikTok also show 0, say it again and note it as a channel blocker.
 - Instagram reel skip rate 36–44 % and avg watch ~17–19 s on 70+ s videos -> the 50–60 s length (from 004) should help.
-- YouTube per-video views come back null from Metricool ("videos published in range" YTVP06) — use evolution YTEV02 next time.
+- DONE (2026-11-30: YTEV02 also returns null/0 — Metricool has no YouTube view data for this channel yet; subs = 2) YouTube per-video views come back null from Metricool ("videos published in range" YTVP06) — use evolution YTEV02 next time.
 - 004 format "Listing vs Reality" (vacation listing cards) is cheap to draw and repeatable for any planet — reuse it as a sub-series.
 - Fitting 50–60 s: ~890 spoken chars in v3 came out 67 s at tempo 1.06 -> write ~750–800 chars next time instead of dropping jokes.
+
+## 2026-11-30 (run for 005)
+- All 12 posts of 001–003 + IG/FB/YT of 004 PUBLISHED (004 TikTok stays a DRAFT — TikTok paused). Slot table (Metricool, views ~24 h+):
+  | Video | Slot | TikTok views | IG views (reach) / avg watch | FB views / avg watch | YT views |
+  |---|---|---|---|---|---|
+  | 001 HD 189733b | A 11:00 Syd (7 pm ET) | 2 | 182 (153) / 17.1 s | 211 / 3 s | n/a |
+  | 002 Venus | B 13:00 Syd (9 pm ET); IG ran 10:00 | 1 | 216 (191) / 18.5 s | 204 / 7 s | n/a |
+  | 003 Neutron star | C 09:00 Syd (5 pm ET) | 1 | 157 (142) / 19.8 s | 198 / 9 s | n/a |
+  | 004 Uranus | D 07:00 Syd (3 pm ET) | paused (draft) | (9 h old — record next run) | | |
+  Followers: FB Page 24 -> 28 on 29 Nov (+4, the day 003 posted at slot C); IG 0 gained; YT 2 subs total; TikTok n/a.
+- Slot C (09:00 Syd) got the fewest IG/FB views but the best FB follower day and the longest avg watch on both — too early to call.
+  Slot A gets its 2nd video (005) on 1 Dec. Keep rotating until 3 videos per slot.
+- FB avg watch time is climbing (3 s -> 7 s -> 9 s) as the shows got funnier; IG skip rate 37–44 %.
+- Format "Weather Report" (TV weather desk: LIVE bar, 5-day forecast tiles, map with volcano icons) is cheap and reusable for any
+  world with wild weather (Venus acid rain, Neptune winds, Titan methane rain) — sub-series candidate.
+- Writing ~770 spoken chars (899 incl. tags) gave 59.2 s raw -> tempo 1.05 -> 56.4 s + 2.4 s end card = 58.8 s. Good target: ~750 chars.
+- New voices Riley (F, "news anchor host") + Callum (M, "husky trickster") worked in eleven_v3 dialogue; 899 chars charged 360 credits.

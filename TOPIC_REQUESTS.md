@@ -1,5 +1,6 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
-- PROMISED on screen in 004: 005 = Io, "the moon with hundreds of volcanoes" (NASA Science Io: Facts — most volcanically active world), Planet Reviews.
+- PROMISED on screen in 005: 006 = Saturn, "the planet that could float in a bathtub" (NASA Science Saturn: Facts — average density less than water), Planet Reviews.
+- DONE in 005 (promised in 004): Io, "the moon with hundreds of volcanoes" (NASA Science Io: Facts — most volcanically active world), Planet Reviews.
 - DONE in 004 (promised in 003): Uranus, "the planet whose clouds smell like rotten eggs" (hydrogen sulfide; NASA JPL), Planet Reviews.
 - DONE in 003 (promised in 002): neutron star ("a sugar cube of it weighs as much as a mountain", NASA Goddard), Planet Reviews.
