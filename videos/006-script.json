@@ -1,0 +1,85 @@
+{
+ "voices": {
+  "F": {
+   "el": "hpp4J3VqNfWAUOO0d1Us",
+   "name": "Bella"
+  },
+  "M": {
+   "el": "CwhRBWXzGAHq8TQ4Fs17",
+   "name": "Roger"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.12,
+ "tempo": 1.0,
+ "lines": [
+  [
+   "This planet could float in your bathtub. And it's on sale!",
+   "This PLANET could FLOAT in your BATHTUB. And it's ON SALE!",
+   "F",
+   "excited"
+  ],
+  [
+   "Sold! Quick question... how big is my tub?",
+   "SOLD! QUICK QUESTION... how BIG is my TUB?",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "[laughs] It's Planet Reviews, shopping edition! Today: Saturn, the biggest bath toy.",
+   "It's PLANET REVIEWS, SHOPPING EDITION! TODAY: SATURN, the BIGGEST BATH TOY.",
+   "F",
+   "laughs"
+  ],
+  [
+   "Saturn is less dense than water. Big enough tub? It floats!",
+   "SATURN is LESS DENSE than WATER. BIG ENOUGH TUB? It FLOATS!",
+   "F",
+   "excited"
+  ],
+  [
+   "A rubber duck nine times wider than Earth?",
+   "A RUBBER DUCK 9 TIMES WIDER than EARTH?",
+   "M",
+   "surprised"
+  ],
+  [
+   "But wait, there's more! Free rings! They stretch a hundred seventy-five thousand miles... but they're about thirty feet thick.",
+   "But wait, there's MORE! FREE RINGS! They STRETCH 175,000 MILES... but they're about 30 FEET THICK.",
+   "F",
+   "mischievous"
+  ],
+  [
+   "Thirty feet? That's not a ring, that's the world's biggest pancake!",
+   "30 FEET? That's not a RING, that's the WORLD'S BIGGEST PANCAKE!",
+   "M",
+   "laughs"
+  ],
+  [
+   "One catch... the rings are raining onto Saturn. NASA says they could vanish within three hundred million years.",
+   "ONE CATCH... the RINGS are RAINING onto SATURN. NASA says they could VANISH within 300 MILLION YEARS.",
+   "F",
+   "whispers"
+  ],
+  [
+   "The rings are leaving? So it really is a limited-time offer!",
+   "The RINGS are LEAVING? So it REALLY is a LIMITED-TIME OFFER!",
+   "M",
+   "surprised"
+  ],
+  [
+   "Tomorrow on Planet Reviews: Mars, where sunsets are blue. Follow so you don't miss it!",
+   "TOMORROW on PLANET REVIEWS: MARS, where SUNSETS are BLUE. FOLLOW so you don't miss it!",
+   "F",
+   "excited"
+  ],
+  [
+   "Me? I'm still shopping for that bathtub.",
+   "ME? I'm STILL SHOPPING for that BATHTUB.",
+   "M",
+   "playful"
+  ]
+ ]
+}
