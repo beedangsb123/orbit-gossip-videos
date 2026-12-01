@@ -74,3 +74,23 @@
   world with wild weather (Venus acid rain, Neptune winds, Titan methane rain) — sub-series candidate.
 - Writing ~770 spoken chars (899 incl. tags) gave 59.2 s raw -> tempo 1.05 -> 56.4 s + 2.4 s end card = 58.8 s. Good target: ~750 chars.
 - New voices Riley (F, "news anchor host") + Callum (M, "husky trickster") worked in eleven_v3 dialogue; 899 chars charged 360 credits.
+
+## 2026-12-01 (run for 006)
+- All posts of 004 (IG/FB/YT) and 005 (IG/FB/YT) PUBLISHED (Metricool). 004 TikTok stays a DRAFT (TikTok paused). No failed posts.
+- Slot table (Metricool, views ~24 h+; IG views (reach) / avg watch / skip; FB views / avg watch):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 001 HD 189733b | A 11:00 Syd (7 pm ET) | 183 (153) / 17.3 s / 44 % | 211 / 3 s | — |
+  | 002 Venus | B 13:00 Syd (IG ran 10:00) | 217 (191) / 18.4 s / 37 % | 207 / 7 s | — |
+  | 003 Neutron star | C 09:00 Syd (5 pm ET) | 169 (152) / 19.8 s / 43 % | 207 / 9 s | — |
+  | 004 Uranus (58 s) | D 07:00 Syd (3 pm ET) | 143 (127) / 10.6 s / 41 % | 192 / 4 s | — |
+  | 005 Io (59 s) | A 11:00 Syd (7 pm ET) | (5 h old — record next run) | | |
+  Followers: FB Page 28 (no change since 29 Nov); IG 0; YouTube subs 2 -> 9 by 30 Nov (first real growth).
+- NEW: YouTube channel views now show in Metricool evolution YTEV02 (daily, lags ~2–3 days): 210 on 26 Nov, 1,324 on 27 Nov.
+  Use YTEV02 (views) + YTEV01 (subs) per day for the YT column from now on; per-video YT views still unavailable.
+- Slot D (07:00 Syd / 3 pm ET) is the weakest so far on IG and FB (004: 143 IG, 192 FB) and avg watch fell to 10.6 s even though the
+  video was shorter — could be slot or topic. Slot A gets its 2nd data point with 005; B gets its 2nd with 006 (posts 13:00 Syd).
+- ACTION: next run (007), record 005 (slot A) and 006 (slot B) IG/FB views + YT daily views/subs; after 008 (slot D, 2nd) compare A vs B vs C vs D.
+- Format "Shopping Edition" (TV home-shopping: LIVE bar, price tags, "but wait, there's more", "offer ends in" clock) is cheap and reusable for
+  any object with a "too good to be true" fact — sub-series candidate. Keyed-out real Cassini Saturn (black sky -> alpha) works as a prop.
+- Writing 775 spoken chars gave 52.2 s raw at tempo 1.0 with Bella + Roger -> 54.6 s total. ~775 chars at tempo 1.0 is a good target.

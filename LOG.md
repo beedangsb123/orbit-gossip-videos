@@ -87,3 +87,23 @@
 - Scheduled slot A: 2026-12-01 11:00 Sydney (Mon 30 Nov 7 pm ET / 4 pm PT). 3 posts (TikTok paused by Bidhan): Instagram 447189721,
   Facebook 447189748, YouTube 447189759. No cross-promotion (last 2026-11-29; next no earlier than ~2026-12-03).
 - ElevenLabs credits left after 005: 26,583 (26,943 before; 360 charged).
+
+## 006 — 2026-12-01 — Planet Reviews: "Shopping Edition" — Saturn (it could float in a bathtub)
+- Format (new): TV home-shopping channel — host sells Saturn as "the biggest bath toy" (LIVE · ORBIT SHOPPING NETWORK bar, price tags
+  "ON SALE!" / "FREE RINGS! $0.00", "BUT WAIT, THERE'S MORE!" starburst, "OFFER ENDS IN 300,000,000 YRS" clock); reactor = buyer
+  ("Sold! how big is my tub?", rubber duck 9x wider than Earth, "world's biggest pancake", "limited-time offer"). Series banner
+  "Planet Reviews" + end promise: tomorrow = Mars, "where sunsets are blue" (NASA/JPL Curiosity PIA19400, 2015).
+- Voices Bella (F, hpp4J3VqNfWAUOO0d1Us) + Roger (M, CwhRBWXzGAHq8TQ4Fs17), eleven_v3, stability 0.0, 775 spoken chars (902 sent incl.
+  tags + pad), 11 lines, nothing dropped, tempo 1.0 (raw 52.2 s).
+- Repeatable number: 30 feet (ring thickness). Loop: "Me? I'm still shopping for that bathtub." -> hook "This planet could float in your bathtub."
+- 54.6 s (incl. 2.4 s end card), 36.1 MB, check_edges PASS (29/29). videos/006-saturn-shopping-edition.mp4 (pipeline/render_006.py,
+  videos/006-script.json). Music audio2 default +3, 112 bpm.
+- Images (public domain): Cassini Saturn PIA11141 (NASA/JPL/Space Science Institute; keyed-out cutout), PIA17474 (NASA/JPL-Caltech/SSI/
+  Cornell), edge-on rings PIA12654 (NASA/JPL/SSI); ring-rain concept PIA16842 (NASA/JPL-Caltech/SSI/Univ. of Leicester); Curiosity
+  Mars sunset PIA19400 (NASA/JPL-Caltech/MSSS/Texas A&M Univ.). Earth icons, duck, tub, pancake = drawn.
+- Facts: NASA Science "Saturn: Facts" (page updated 2026-10-15: "only planet ... average density less than water", "could float in a
+  bathtub"; rings extend up to 175,000 mi / 282,000 km, main rings typically ~30 ft / 10 m tall; radius 58,232 km = ~9x Earth);
+  NASA 2018 "Saturn is losing its rings at worst-case-scenario rate" (ring rain; "gone in 300 million years", <100 Myr incl. Cassini data).
+- Scheduled slot B: 2026-12-02 13:00 Sydney (Tue 1 Dec 9 pm ET / 6 pm PT). 3 posts (TikTok paused by Bidhan): Instagram 448859781,
+  Facebook 448859795, YouTube 448859807. No cross-promotion (last 2026-11-29; next one in the 007 or 008 run, 2026-12-03+).
+- ElevenLabs credits left after 006: 25,891 (26,252 before; 361 charged).
