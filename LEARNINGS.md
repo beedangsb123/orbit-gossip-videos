@@ -94,3 +94,12 @@
 - Format "Shopping Edition" (TV home-shopping: LIVE bar, price tags, "but wait, there's more", "offer ends in" clock) is cheap and reusable for
   any object with a "too good to be true" fact — sub-series candidate. Keyed-out real Cassini Saturn (black sky -> alpha) works as a prop.
 - Writing 775 spoken chars gave 52.2 s raw at tempo 1.0 with Bella + Roger -> 54.6 s total. ~775 chars at tempo 1.0 is a good target.
+
+## 2026-12-01 (later, Bidhan live): "Videos getting stuck at 309" -> "Change the rules if need be"
+- Diagnosis: every video plateaus ~150–300 views/platform = the platforms' first test batch; it isn't pushed further because the
+  first seconds lose 37–44 % (IG skip) and avg watch is only 10–20 s of 55–73 s (IG) / 3–9 s (FB). Posting slot is not the cause.
+- DONE (2026-12-01): PLAYBOOK "VIEWS-CEILING RULES" added (30–40 s, frame-0 hook, no dead air, 1.5 s end card, retention tracking).
+- DONE (2026-12-01): 006 re-cut to 36.6 s (dropped the spoken intro + ring-rain/limited-offer lines; "SATURN FLOATS?!" on screen at 0.0 s,
+  tub at 0.6 s) -> videos/006-saturn-shopping-edition-short.mp4; the 3 Metricool posts now use it (new ids IG 448862791, FB 448862812,
+  YT 448862824). Compare its retention with 001–005 next run.
+- ACTION: next run, record 006's IG skip rate / avg watch vs 001–005 to see if the short format beats the ceiling.

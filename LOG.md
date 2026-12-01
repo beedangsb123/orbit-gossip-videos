@@ -107,3 +107,6 @@
 - Scheduled slot B: 2026-12-02 13:00 Sydney (Tue 1 Dec 9 pm ET / 6 pm PT). 3 posts (TikTok paused by Bidhan): Instagram 448859781,
   Facebook 448859795, YouTube 448859807. No cross-promotion (last 2026-11-29; next one in the 007 or 008 run, 2026-12-03+).
 - ElevenLabs credits left after 006: 25,891 (26,252 before; 361 charged).
+- 2026-12-01 16:10 Sydney (Bidhan: views stuck ~309, "change the rules"): replaced with a 36.6 s cut (lines 2, 7, 8 dropped via --reuse,
+  0 credits; 1.5 s end card; new frame-0 hook) videos/006-saturn-shopping-edition-short.mp4, check_edges PASS (20/20). Metricool posts
+  updated (same time, slot B): Instagram 448862791, Facebook 448862812, YouTube 448862824.

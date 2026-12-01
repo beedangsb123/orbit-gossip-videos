@@ -5,6 +5,16 @@
 > 004's TikTok post (Metricool 446143566, was 446102559) was turned into a DRAFT, not published. Still report TikTok stats if
 > Metricool has any. Also: orbitgossip@gmail.com is NOT the TikTok login (it starts a new account) — real login unknown.
 
+> **VIEWS-CEILING RULES (Bidhan 2026-12-01: "videos getting stuck at 309… change the rules if need be") — these OVERRIDE older length rules below:**
+> - Length **30–40 s total** incl. a **1.5 s** end card (was 50–60 s). Script **~450–550 spoken characters**, 7–9 lines; cut setup/intro lines, never the payoff.
+> - **Hook = frame 0:** the real image already on screen, big, with the shocking claim sticker (≤4 words, e.g. "SATURN FLOATS?!") visible at 0.0 s;
+>   first visual change by 0.6 s; no slow intro line ("It's Planet Reviews…" goes on screen as a banner, not spoken).
+> - **No dead air:** "tail" 0.08, no [laughs] lead-ins longer than 0.3 s, visual change every 1.5–2 s.
+> - The series name + tomorrow's promise go in ONE short spoken line near the end; loop line stays.
+> - Track per post (LEARNINGS slot table): IG reel skip rate (IGRE30), view rate (IGRE28), avg watch (IGRE24) and avg watch ÷ length;
+>   FB avg watch (FBRE13); YT daily views/subs (YTEV02/YTEV01). Goal: IG skip < 30 %, avg watch > 50 % of length.
+> - Re-evaluate after 4 videos on the new rules (by ~2026-12-05): if views still stall ~300, test Instagram TRIAL_REEL for a 2nd cut.
+
 **Niche:** space, but make it gossip. Wild TRUE stories about planets, stars, moons, black holes, space missions and
 astronauts' daily life, told as a celebrity-gossip show about space objects. 50–60 s Shorts/Reels/TikToks, faceless (Bidhan 2026-11-28; videos 001–003 stay as made).
 **Owner:** Bidhan (Sydney time). Sister channel of How On Earth (natural wonders / mega-builds) — never cover Earth
