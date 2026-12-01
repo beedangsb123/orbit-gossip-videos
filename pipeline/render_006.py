@@ -29,7 +29,7 @@ assert len(ORIG) == len(_meta), (len(ORIG), len(_meta))
 META = dict(zip(ORIG, _meta))
 meta = _meta
 NSC = len(_S["lines"])                                             # end card = scene NSC
-END = 2.4
+END = 1.5
 ORDER = ORIG + [NSC]
 STARTS = []; DURS = []; _t = 0
 for j in ORIG: STARTS.append(_t); DURS.append(META[j]["dur"]); _t += META[j]["dur"]
@@ -1242,7 +1242,7 @@ def cart(c, x, y, s, t):
 
 def hook_frame(c, t):
     background(c, t)
-    photo_panel(c, "saturn_eq.png", t, x=60, y=400, w=960, h=760, zoom=0.025, fy=0.5, edge=YELLOW)
+    photo_panel(c, "saturn_eq.png", t, x=40, y=380, w=1000, h=800, zoom=0.04, fy=0.5, edge=YELLOW)
     shop_bar(c, t + 0.6, y=300)
 
 
@@ -1250,9 +1250,9 @@ def hook_frame(c, t):
 def s0(c, t, d):   # F This planet could float in your bathtub. And it's on sale!
     hook_frame(c, t)
     TF = wt(0, "float", 0.82); TB = wt(0, "bathtub", 1.47); TS = wt(0, "sale", 2.93)
-    sticker(c, "IT FLOATS?!", W / 2, 500, 110, t + 0.4, bg=PINK, ang=-0.05)
-    if t > TB - 0.15:
-        k = eout((t - TB + 0.15) / 0.4); yy = lerp(1500, 1050, k)
+    sticker(c, "SATURN FLOATS?!", W / 2, 500, 110, t + 0.5, bg=PINK, ang=-0.05)
+    if t > 0.6:
+        k = eout((t - 0.6) / 0.4); yy = lerp(1500, 1050, k)
         tub_back(c, W / 2, yy, 0.95); duck(c, 260, yy - 40, 0.55 * k, t); tub_front(c, W / 2, yy, 0.95, t)
         text(c, "YOUR BATHTUB", W / 2, yy + 150, 50, col=INK, alpha=k)
     if t > TS - 0.1: price_tag(c, "ON SALE!", 790, 820, 86, t - TS + 0.1, ang=0.1)
