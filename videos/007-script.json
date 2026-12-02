@@ -1,0 +1,68 @@
+{
+ "voices": {
+  "F": {
+   "el": "YyqkX0AHv8W5D1vxG9lR",
+   "name": "Hazel"
+  },
+  "M": {
+   "el": "lCfIptVKzlPoj4vLmTLz",
+   "name": "Drew"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.08,
+ "tempo": 1.1,
+ "lines": [
+  [
+   "Mars just posted a blue sunset. Fans are screaming: filter!",
+   "MARS just POSTED a BLUE SUNSET. FANS are SCREAMING: FILTER!",
+   "F",
+   "excited"
+  ],
+  [
+   "The Red Planet? Going blue? Pick a lane!",
+   "The RED PLANET? GOING BLUE? PICK a LANE!",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "We checked the receipts. NASA's Curiosity rover shot it, on day nine hundred fifty-six on Mars.",
+   "We CHECKED the RECEIPTS. NASA'S CURIOSITY ROVER shot it, on DAY 956 on MARS.",
+   "F",
+   "mischievous"
+  ],
+  [
+   "Nine hundred fifty-six days, still posting sunsets? Influencer!",
+   "956 DAYS, STILL POSTING SUNSETS? INFLUENCER!",
+   "M",
+   "surprised"
+  ],
+  [
+   "And no filter! Mars dust is so fine, blue light slips through right around the Sun.",
+   "And NO FILTER! MARS DUST is SO FINE, BLUE LIGHT SLIPS THROUGH right AROUND the SUN.",
+   "F",
+   "excited"
+  ],
+  [
+   "So the whole sky goes orange, and the Sun gets a blue spotlight? Diva!",
+   "So the WHOLE SKY goes ORANGE, and the SUN gets a BLUE SPOTLIGHT? DIVA!",
+   "M",
+   "laughs"
+  ],
+  [
+   "Tomorrow on Space Scandals: the moon that sprays its ocean into space. Follow!",
+   "TOMORROW on SPACE SCANDALS: the MOON that SPRAYS its OCEAN into SPACE. FOLLOW!",
+   "F",
+   "excited"
+  ],
+  [
+   "Oh no... Mars just posted another blue sunset.",
+   "OH NO... MARS just POSTED ANOTHER BLUE SUNSET.",
+   "M",
+   "playful"
+  ]
+ ],
+ "tag_lead": 0.3
+}
