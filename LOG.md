@@ -110,3 +110,25 @@
 - 2026-12-01 16:10 Sydney (Bidhan: views stuck ~309, "change the rules"): replaced with a 36.6 s cut (lines 2, 7, 8 dropped via --reuse,
   0 credits; 1.5 s end card; new frame-0 hook) videos/006-saturn-shopping-edition-short.mp4, check_edges PASS (20/20). Metricool posts
   updated (same time, slot B): Instagram 448862791, Facebook 448862812, YouTube 448862824.
+
+## 007 — 2026-12-02 — Space Scandals: "Filter-Gate" — Mars posted a BLUE sunset (no filter)
+- Format (new): celebrity filter scandal — Mars's sunset shown as a social-media post (@mars, likes, "FILTER!!"/"FAKE!" comments),
+  host checks the "receipts" (Curiosity = the paparazzi, day 956), reactor: "Pick a lane!" (RED/BLUE highway sign), "Influencer!"
+  (ring light), "Diva!" (Sun in a blue spotlight + sunglasses). First video of the "Space Scandals" series (banner on screen + spoken
+  in the end promise). Follows the VIEWS-CEILING RULES: 39.7 s total incl. 1.5 s end card, real image + "BLUE SUNSET?!" sticker at 0.0 s.
+- Voices Hazel X (F, YyqkX0AHv8W5D1vxG9lR) + Drew (M, lCfIptVKzlPoj4vLmTLz), eleven_v3, stability 0.0, 534 spoken chars (638 sent incl.
+  tags + pad), 8 lines, nothing dropped, tempo 1.1 (raw 42.2 s), tag_lead 0.3, tail 0.08.
+- Repeatable number: 956 (Curiosity's 956th Martian day). Loop: "Oh no... Mars just posted another blue sunset." -> hook.
+  End promise: tomorrow = Enceladus, "the moon that sprays its ocean into space" (Space Scandals).
+- 39.7 s, 25.9 MB, check_edges PASS (21/21). videos/007-mars-blue-sunset-filtergate.mp4 (pipeline/render_007.py, videos/007-script.json).
+  Music audio2 default +3, 112 bpm.
+- Images (public domain): Curiosity Mastcam sunset PIA19400 (NASA/JPL-Caltech/MSSS/Texas A&M Univ.); Curiosity "Mojave" self-portrait
+  PIA19142 (NASA/JPL-Caltech/MSSS); Enceladus plume PIA14599 (NASA/JPL-Caltech/Space Science Institute). Mars avatar, sign, receipt = drawn.
+- Facts: NASA JPL 2015 "NASA's Curiosity Rover Views Serene Sundown on Mars" (sol 956 = 15 Apr 2015, Mastcam; Mark Lemmon, Texas A&M:
+  fine dust lets blue light penetrate the atmosphere more efficiently and the scattered blue stays near the Sun; rest of the sky yellow
+  to orange). Teaser: NASA Science "Enceladus" ("sprays its ocean out into space"; jets ~800 mph; ~310 mi across).
+- Scheduled slot C: 2026-12-03 09:00 Sydney (Wed 2 Dec 5 pm ET / 2 pm PT). 3 posts (TikTok paused by Bidhan): Instagram 450470520,
+  Facebook 450470532, YouTube 450470545.
+- Cross-promotion #3 (2026-12-02, posts 2026-12-03): one same-platform caption line (IG @howonearth2026, FB How On Earth Page,
+  YT How On Earth channel). Next one no earlier than ~2026-12-06.
+- ElevenLabs credits left after 007: 25,276 (25,531 before; 255 charged).

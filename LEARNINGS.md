@@ -90,7 +90,7 @@
   Use YTEV02 (views) + YTEV01 (subs) per day for the YT column from now on; per-video YT views still unavailable.
 - Slot D (07:00 Syd / 3 pm ET) is the weakest so far on IG and FB (004: 143 IG, 192 FB) and avg watch fell to 10.6 s even though the
   video was shorter — could be slot or topic. Slot A gets its 2nd data point with 005; B gets its 2nd with 006 (posts 13:00 Syd).
-- ACTION: next run (007), record 005 (slot A) and 006 (slot B) IG/FB views + YT daily views/subs; after 008 (slot D, 2nd) compare A vs B vs C vs D.
+- DONE (2026-12-02: 005 recorded; 006 only ~3 h old -> moved to next run) next run (007), record 005 (slot A) and 006 (slot B) IG/FB views + YT daily views/subs; after 008 (slot D, 2nd) compare A vs B vs C vs D.
 - Format "Shopping Edition" (TV home-shopping: LIVE bar, price tags, "but wait, there's more", "offer ends in" clock) is cheap and reusable for
   any object with a "too good to be true" fact — sub-series candidate. Keyed-out real Cassini Saturn (black sky -> alpha) works as a prop.
 - Writing 775 spoken chars gave 52.2 s raw at tempo 1.0 with Bella + Roger -> 54.6 s total. ~775 chars at tempo 1.0 is a good target.
@@ -102,4 +102,26 @@
 - DONE (2026-12-01): 006 re-cut to 36.6 s (dropped the spoken intro + ring-rain/limited-offer lines; "SATURN FLOATS?!" on screen at 0.0 s,
   tub at 0.6 s) -> videos/006-saturn-shopping-edition-short.mp4; the 3 Metricool posts now use it (new ids IG 448862791, FB 448862812,
   YT 448862824). Compare its retention with 001–005 next run.
-- ACTION: next run, record 006's IG skip rate / avg watch vs 001–005 to see if the short format beats the ceiling.
+- (moved to 2026-12-02 ACTION) next run, record 006's IG skip rate / avg watch vs 001–005 to see if the short format beats the ceiling.
+
+## 2026-12-02 (run for 007)
+- All posts of 005 and 006-short (IG/FB/YT) PUBLISHED (Metricool). No failed posts. 006-short posted 13:00 Sydney = ~3 h before this run,
+  so its Metricool reel stats are not in yet.
+- Slot table (Metricool, views ~24 h+; IG views (reach) / avg watch / skip / view rate; FB views / avg watch):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 001 HD 189733b (75 s) | A 11:00 Syd | 183 (153) / 17.3 s / 44 % / 56 % | 211 / 3 s | — |
+  | 002 Venus (73 s) | B 13:00 (IG 10:00) | 217 (191) / 18.4 s / 37 % / 63 % | 207 / 7 s | — |
+  | 003 Neutron star (73 s) | C 09:00 Syd | 169 (152) / 19.8 s / 43 % / 57 % | 207 / 9 s | — |
+  | 004 Uranus (58 s) | D 07:00 Syd | 144 (128) / 10.6 s / 40 % / 60 % | 192 / 4 s | — |
+  | 005 Io (59 s) | A 11:00 Syd (2nd) | 120 (114) / 7.4 s / 48 % / 52 % | 195 / 5 s | — |
+  | 006 Saturn short (37 s) | B 13:00 Syd (2nd) | (3 h old — next run) | | |
+  Followers: IG 0 (no gains); FB Page follower metric not returned this run (FBEV01 = 0, wrong field); YT subs 9 (YTEV01, 30 Nov–1 Dec).
+  YT channel views (YTEV02): 1,257 on 28 Nov, later days not in yet.
+- Slot A's 2nd data point (005) is the weakest IG result so far (120 views, 48 % skip, 7.4 s avg) -> slot is not the main lever; the
+  hook/length is (supports the 12-01 views-ceiling rules). Slots so far: A 183/120, B 217, C 169, D 144 IG views.
+- 007 = first video made fully on the new rules (39.7 s, 534 chars, sticker + real image at 0.0 s, 8 lines) and the first "Space Scandals"
+  episode (fake "social post" of a real NASA photo = cheap, reusable for any "is that real?" space photo).
+- 534 spoken chars with Hazel + Drew = 42.2 s raw -> tempo 1.1 -> 38.2 s. Next time write ~480 chars to stay at tempo ≤ 1.05.
+- ACTION: next run (008), record 006-short (slot B) and 007 (slot C) IG skip/view rate/avg watch vs 001–005 to judge the 30–40 s format.
+- ACTION: find the right Metricool Facebook follower metric (FBEV list) and record FB Page followers per day.
