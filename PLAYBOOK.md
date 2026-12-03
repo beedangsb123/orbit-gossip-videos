@@ -75,8 +75,8 @@ landmarks, geography or mega-builds here.
 - Also reachable on this plan: sound effects (/v1/sound-generation), music (/v1/music), voice design (/v1/text-to-voice/design),
   speech-to-text, audio isolation, dubbing. They spend the SAME shared credits — only use them when they clearly beat the free synth SFX/music.
 - **CREDIT SHARING with How On Earth (binding):** before generating, compute fair share = credits_left ÷ days_to_reset ÷ 2. Orbit Gossip may
-  use at most that per day (and never more than 400 per video). If a script would exceed it, shorten it or use eleven_v4_turbo; if
-  credits_left < 2,000 × days_to_reset ÷ 10 (i.e. tight), use kokoro and push-notify Bidhan. Log credits used AND left every run.
+  use at most that per day (and never more than 400 per video). If a script would exceed it, shorten it or use eleven_v4_turbo.
+  If the fair share is under 200/day use eleven_v4_turbo; under 100/day use kokoro and push-notify Bidhan. Log credits used AND left every run.
 - Plan to A/B voices: 008 or 009 uses eleven_v4 (same rules otherwise); compare IG skip rate / avg watch vs v3 videos before switching for good.
 
 ## Look v1 "tabloid cosmos" (pipeline/render_001.py is the reference render)
