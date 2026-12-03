@@ -171,7 +171,7 @@ if __name__ == "__main__":
         else:
             # v3 "Creative" (stability 0.0) = most expressive delivery (PLAYBOOK "LESS ROBOTIC", 2026-11-25)
             d = call("/text-to-dialogue/with-timestamps?output_format=mp3_44100_128",
-                     {"model_id": "eleven_v3", "inputs": inputs, "settings": S.get("settings", {"stability": 0.0})})
+                     {"model_id": S.get("model_id", "eleven_v3"), "inputs": inputs, "settings": S.get("settings", {"stability": 0.0})})
         json.dump(d, open("dialogue.json", "w"))
     open("dialogue.mp3", "wb").write(base64.b64decode(d["audio_base64"]))
     subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", "dialogue.mp3", "-ac", "1", "-ar", "44100", "dialogue.wav"])

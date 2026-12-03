@@ -67,6 +67,18 @@ landmarks, geography or mega-builds here.
 - Fit 50–60 s total (incl. 2.4 s end card; Bidhan 2026-11-28): use "tail": 0.12, "tempo" ≤ 1.08, and "drop" for lines to cut (no extra credits
   with --reuse). Render code must use original line numbers (see render_001.py ORIG/META/ST handling).
 
+## ElevenLabs — what the key can do (checked 2026-12-03, Bidhan: "check the new features… be mindful you are sharing with How On Earth")
+- Plan: Starter, 40,000 credits/month, resets on the 21st (~20:53 Sydney); no overage/extension possible; 10 voice slots, instant voice cloning OK.
+- **NEW: eleven_v4** ("fastest and most emotive", 94 languages) works with Text-to-Dialogue + /with-timestamps + v3 audio tags. Set
+  `"model_id": "eleven_v4"` in the script JSON (tts_el.py reads it; default stays eleven_v3). **eleven_v4_turbo** costs 0.5x credits.
+  Test 2026-12-03: two 40-char v4 dialogue calls cost 16 credits total.
+- Also reachable on this plan: sound effects (/v1/sound-generation), music (/v1/music), voice design (/v1/text-to-voice/design),
+  speech-to-text, audio isolation, dubbing. They spend the SAME shared credits — only use them when they clearly beat the free synth SFX/music.
+- **CREDIT SHARING with How On Earth (binding):** before generating, compute fair share = credits_left ÷ days_to_reset ÷ 2. Orbit Gossip may
+  use at most that per day (and never more than 400 per video). If a script would exceed it, shorten it or use eleven_v4_turbo; if
+  credits_left < 2,000 × days_to_reset ÷ 10 (i.e. tight), use kokoro and push-notify Bidhan. Log credits used AND left every run.
+- Plan to A/B voices: 008 or 009 uses eleven_v4 (same rules otherwise); compare IG skip rate / avg watch vs v3 videos before switching for good.
+
 ## Look v1 "tabloid cosmos" (pipeline/render_001.py is the reference render)
 - Nebula + parallax stars background (never flat dark — Facebook border check), hot-pink tabloid stickers with yellow
   outline, EXCLUSIVE starbursts, stamps, review/score cards, paparazzi-flash cuts, ORBIT GOSSIP pill badge at top.

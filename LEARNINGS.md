@@ -125,3 +125,9 @@
 - 534 spoken chars with Hazel + Drew = 42.2 s raw -> tempo 1.1 -> 38.2 s. Next time write ~480 chars to stay at tempo ≤ 1.05.
 - ACTION: next run (008), record 006-short (slot B) and 007 (slot C) IG skip/view rate/avg watch vs 001–005 to judge the 30–40 s format.
 - ACTION: find the right Metricool Facebook follower metric (FBEV list) and record FB Page followers per day.
+
+## 2026-12-03 (Bidhan live): ElevenLabs features + shared credits
+- eleven_v4 / eleven_v4_turbo (0.5x) are available on the Starter key and work with Text-to-Dialogue + timestamps + audio tags.
+  tts_el.py now takes "model_id" from the script JSON. Credits left 24,944 on 3 Dec, reset 21 Dec (18 days) -> fair share ~690/day per channel;
+  Orbit Gossip's 30–40 s videos use ~250–360, so well inside it.
+- ACTION: next run, make the video with "model_id": "eleven_v4" (A/B vs v3); log credits charged vs v3 and retention.
