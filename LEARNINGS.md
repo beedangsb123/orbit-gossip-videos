@@ -123,11 +123,36 @@
 - 007 = first video made fully on the new rules (39.7 s, 534 chars, sticker + real image at 0.0 s, 8 lines) and the first "Space Scandals"
   episode (fake "social post" of a real NASA photo = cheap, reusable for any "is that real?" space photo).
 - 534 spoken chars with Hazel + Drew = 42.2 s raw -> tempo 1.1 -> 38.2 s. Next time write ~480 chars to stay at tempo ≤ 1.05.
-- ACTION: next run (008), record 006-short (slot B) and 007 (slot C) IG skip/view rate/avg watch vs 001–005 to judge the 30–40 s format.
-- ACTION: find the right Metricool Facebook follower metric (FBEV list) and record FB Page followers per day.
+- DONE (2026-12-04) next run (008), record 006-short (slot B) and 007 (slot C) IG skip/view rate/avg watch vs 001–005 to judge the 30–40 s format.
+- DONE (2026-12-04: FBEV17 = Page Followers, FBEV47/48 = acquired/lost) find the right Metricool Facebook follower metric (FBEV list) and record FB Page followers per day.
 
 ## 2026-12-03 (Bidhan live): ElevenLabs features + shared credits
 - eleven_v4 / eleven_v4_turbo (0.5x) are available on the Starter key and work with Text-to-Dialogue + timestamps + audio tags.
   tts_el.py now takes "model_id" from the script JSON. Credits left 24,944 on 3 Dec, reset 21 Dec (18 days) -> fair share ~690/day per channel;
   Orbit Gossip's 30–40 s videos use ~250–360, so well inside it.
-- ACTION: next run, make the video with "model_id": "eleven_v4" (A/B vs v3); log credits charged vs v3 and retention.
+- DONE (2026-12-04, 008) next run, make the video with "model_id": "eleven_v4" (A/B vs v3); log credits charged vs v3 and retention.
+
+## 2026-12-04 (run for 008)
+- All posts of 005, 006-short and 007 (IG/FB/YT) PUBLISHED (Metricool). No failed posts. No run happened on 2026-12-03 (Bidhan live session),
+  so nothing posts on Sat 4 Dec Sydney; 008 = slot D, Sat 5 Dec 07:00 Sydney.
+- Slot table (Metricool, views ~24 h+; IG views (reach) / avg watch / skip / view rate; FB views / avg watch):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 005 Io (59 s) | A 11:00 Syd (2nd) | 121 (115) / 7.3 s / 48 % / 52 % | 199 / 5 s | — |
+  | 006 Saturn short (37 s) | B 13:00 Syd (2nd) | **3 (3)** / 12.5 s / 33 % / 67 % | 221 / 4 s | — |
+  | 007 Mars blue sunset (40 s) | C 09:00 Syd (2nd) | **37 (35)** / 9.1 s / 47 % / 53 % | 205 / 4 s | — |
+  Followers: FB Page 28 (26 Nov 25 -> 29-30 Nov 28-29 -> 2-3 Dec 30; FBEV17), +1/day max (FBEV47); IG 0; YT subs 10 (YTEV01, 2–3 Dec).
+  YT channel views (YTEV02): 611 on 29 Nov, 150 on 30 Nov (later days not in yet) -> YT dropped after the 27–28 Nov spike.
+- FACEBOOK: the short format holds the ~200 ceiling (221 / 205, best FB numbers yet for 006-short) but avg watch is still only 4 s (11 % of 37–40 s).
+- INSTAGRAM COLLAPSED: 006-short got 3 views and 007 37 (vs 120–217 before). Avg watch as a share of length improved (12.5 s of 37 s = 34 %,
+  9.1 s of 40 s = 23 %) but IG barely distributed them. Likely causes: (a) 006's IG post was replaced 3 h before posting (deleted + re-created
+  reel of near-identical content -> possible duplicate/originality demotion), (b) account-level throttle on a 0-follower account. 008 is a normal
+  first upload; if 008 also gets < 50 IG views, treat IG as throttled: tell Bidhan to check Instagram Account Status (app > Settings > Account
+  status) for "recommendation" limits — don't change settings ourselves.
+- ACTION: next run (009), record 008 (slot D, eleven_v4) IG/FB views + retention; if IG < 50 views again, push-notify Bidhan about Account Status.
+- ACTION: 2026-12-05 re-evaluation (PLAYBOOK views-ceiling box): after 008's numbers, decide on testing Instagram TRIAL_REEL for one post.
+- 008 = first eleven_v4 video (Beth F British + Harry M American): 513 spoken chars (633 sent) -> 36.7 s raw at tempo 1.0, charged 253 credits
+  (v3 007 charged 255 for 638) -> v4 costs the same as v3. v4 word timestamps are rougher (first 2–3 words of some lines share t=0) -> key
+  visual beats on mid-line words, not the first word.
+- Format "LEAKED" (leak alarm bar, water meter, plumber van, scale drawing of plume vs moon) — reusable for any jets/geysers/outflows (Triton,
+  Europa plumes, comet tails).

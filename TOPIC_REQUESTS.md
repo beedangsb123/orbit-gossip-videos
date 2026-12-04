@@ -1,6 +1,7 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
-- PROMISED on screen in 007: 008 = Enceladus, "the moon that sprays its ocean into space" (NASA Science Enceladus; Cassini plume images PIA14599/PIA17198), Space Scandals.
+- PROMISED on screen in 008: 009 = the Moon "is breaking up with Earth" (drifts away ~3.8 cm / 1.5 in per year; NASA lunar laser ranging / NASA Science Moon), Space Scandals.
+- DONE in 008 (promised in 007): Enceladus, "the moon that sprays its ocean into space" (NASA Science Enceladus; Cassini plume images PIA14599/PIA17198), Space Scandals.
 - DONE in 007 (promised in 006): Mars, "where sunsets are blue" (NASA/JPL Curiosity PIA19400, Gale Crater sol 956, 2015 — fine dust scatters blue light near the Sun), Planet Reviews.
 - DONE in 006 (promised in 005): Saturn, "the planet that could float in a bathtub" (NASA Science Saturn: Facts — average density less than water), Planet Reviews.
 - DONE in 005 (promised in 004): Io, "the moon with hundreds of volcanoes" (NASA Science Io: Facts — most volcanically active world), Planet Reviews.

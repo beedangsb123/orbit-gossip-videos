@@ -132,3 +132,23 @@
 - Cross-promotion #3 (2026-12-02, posts 2026-12-03): one same-platform caption line (IG @howonearth2026, FB How On Earth Page,
   YT How On Earth channel). Next one no earlier than ~2026-12-06.
 - ElevenLabs credits left after 007: 25,276 (25,531 before; 255 charged).
+
+## 008 — 2026-12-04 — Space Scandals: "LEAKED" — Enceladus is spraying her secret ocean into space
+- Format (new): leak scandal — LEAK DETECTED alarm bar over the real Cassini plume photo, @enceladus profile "Just ice. Nothing to hide." + LIES!
+  stamp, Webb "caught it" (drawn gold mirror), scale drawing plume vs moon (6,000 MILES / 20x HER SIZE), sunglasses "It's a lifestyle", water
+  meter 79 GAL/SEC + Olympic pool filling, "Space Plumbing" van ("GPS: 7 YEARS" = Cassini's 1997–2004 trip), drawn Cassini flies through the
+  spray + SALTY! salt shaker. Follows VIEWS-CEILING RULES: 38.2 s total incl. 1.5 s end card; real image + "MOON IS LEAKING?!" at 0.0 s,
+  SPACE SCANDALS banner at 0.45 s; no spoken intro.
+- Voices Beth (F, zH7TN9vEZAsEway9xWev, British playful) + Harry (M, SOYHLrjzK2X1ezoPC6cr), **eleven_v4** (first v4 video, A/B vs v3), stability 0.0,
+  513 spoken chars (633 sent incl. tags + pad), 9 lines, nothing dropped, tempo 1.0 (raw 36.7 s), tag_lead 0.3, tail 0.08.
+- Repeatable number: 79 gallons a second. Loop: "Meanwhile, Enceladus? Still leaking." -> hook "MOON IS LEAKING?!".
+  End promise: tomorrow = the Moon "is breaking up with Earth" (Space Scandals).
+- 38.2 s, 25.9 MB, check_edges PASS (21/21). videos/008-enceladus-leaked.mp4 (pipeline/render_008.py, videos/008-script.json). Music audio2 default +3, 112 bpm.
+- Images (public domain): Cassini plume PIA17198 (contrast-stretched + icy tint) and Enceladus PIA17202 (NASA/JPL-Caltech/Space Science Institute);
+  Full Moon GSFC_20171208_Archive_e001861 (NASA/Goddard SVS). Webb mirror, van, pool, salt shaker, Cassini, Earth = drawn.
+- Facts: NASA/ESA Webb 2023 "Webb maps surprisingly large plume jetting from Saturn's moon Enceladus" (ESA page: plume >9,600 km; Enceladus 505 km;
+  ~300 L/s; Olympic pool in a couple of hours; NASA: >6,000 mi, ~20x the moon's size, 79 gal/s); ESA "Cassini samples the icy spray of
+  Enceladus' water plumes" (flew through 2008–09; >99 % of ejected solid mass in salt-rich grains). Cassini launched 1997, reached Saturn 2004.
+- Scheduled slot D: 2026-12-05 07:00 Sydney (Fri 4 Dec 3 pm ET / noon PT). 3 posts (TikTok paused by Bidhan): Instagram 453601880,
+  Facebook 453601911, YouTube 453601935. No cross-promotion (last 2026-12-02; next one ~2026-12-06+).
+- ElevenLabs credits left after 008: 24,082 (24,335 before; 253 charged). Fair share 24,335 / 17 days / 2 = ~715/day -> well inside.
