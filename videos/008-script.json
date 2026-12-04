@@ -1,0 +1,17 @@
+{
+ "voices": {"F": {"el": "zH7TN9vEZAsEway9xWev", "name": "Beth"}, "M": {"el": "SOYHLrjzK2X1ezoPC6cr", "name": "Harry"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.0, "tag_lead": 0.3,
+ "lines": [
+  ["Saturn's moon Enceladus is leaking. Her secret ocean is spraying into space!", "SATURN'S MOON ENCELADUS is LEAKING. Her SECRET OCEAN is SPRAYING into SPACE!", "F", "excited"],
+  ["A secret ocean? She told everyone she was just ice!", "A SECRET OCEAN? She TOLD EVERYONE she was JUST ICE!", "M", "surprised"],
+  ["Webb caught it: a plume six thousand miles long. Twenty times her size!", "WEBB CAUGHT it: a PLUME 6,000 MILES LONG. 20 TIMES her SIZE!", "F", "mischievous"],
+  ["That's not a leak. That's a lifestyle!", "That's NOT a LEAK. That's a LIFESTYLE!", "M", "sarcastic"],
+  ["Seventy-nine gallons every second. An Olympic pool in a couple of hours!", "79 GALLONS EVERY SECOND. An OLYMPIC POOL in a COUPLE of HOURS!", "F", "excited"],
+  ["Call a plumber! Who's driving to Saturn?", "CALL a PLUMBER! WHO'S DRIVING to SATURN?", "M", "laughs"],
+  ["NASA's Cassini already flew through the spray. It's salty.", "NASA'S CASSINI already FLEW THROUGH the SPRAY. It's SALTY.", "F", "mischievous"],
+  ["Tomorrow on Space Scandals: the Moon is breaking up with Earth. Follow!", "TOMORROW on SPACE SCANDALS: the MOON is BREAKING UP with EARTH. FOLLOW!", "F", "excited"],
+  ["Meanwhile, Enceladus? Still leaking.", "MEANWHILE, ENCELADUS? STILL LEAKING.", "M", "playful"]
+ ]
+}
