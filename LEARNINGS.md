@@ -141,7 +141,7 @@
   | 005 Io (59 s) | A 11:00 Syd (2nd) | 121 (115) / 7.3 s / 48 % / 52 % | 199 / 5 s | — |
   | 006 Saturn short (37 s) | B 13:00 Syd (2nd) | **3 (3)** / 12.5 s / 33 % / 67 % | 221 / 4 s | — |
   | 007 Mars blue sunset (40 s) | C 09:00 Syd (2nd) | **37 (35)** / 9.1 s / 47 % / 53 % | 205 / 4 s | — |
-  Followers: FB Page 28 (26 Nov 25 -> 29-30 Nov 28-29 -> 2-3 Dec 30; FBEV17), +1/day max (FBEV47); IG 0; YT subs 10 (YTEV01, 2–3 Dec).
+  Followers: FB Page 30 (FBEV17: 25 on 27 Nov, 28 on 28–30 Nov, 29 on 1 Dec, 30 on 2–3 Dec; +24 on 27 Nov, then 0–4/day via FBEV47); IG 0; YT subs 10 (YTEV01, 2–3 Dec).
   YT channel views (YTEV02): 611 on 29 Nov, 150 on 30 Nov (later days not in yet) -> YT dropped after the 27–28 Nov spike.
 - FACEBOOK: the short format holds the ~200 ceiling (221 / 205, best FB numbers yet for 006-short) but avg watch is still only 4 s (11 % of 37–40 s).
 - INSTAGRAM COLLAPSED: 006-short got 3 views and 007 37 (vs 120–217 before). Avg watch as a share of length improved (12.5 s of 37 s = 34 %,
