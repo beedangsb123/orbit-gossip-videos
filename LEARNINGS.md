@@ -149,10 +149,35 @@
   reel of near-identical content -> possible duplicate/originality demotion), (b) account-level throttle on a 0-follower account. 008 is a normal
   first upload; if 008 also gets < 50 IG views, treat IG as throttled: tell Bidhan to check Instagram Account Status (app > Settings > Account
   status) for "recommendation" limits — don't change settings ourselves.
-- ACTION: next run (009), record 008 (slot D, eleven_v4) IG/FB views + retention; if IG < 50 views again, push-notify Bidhan about Account Status.
-- ACTION: 2026-12-05 re-evaluation (PLAYBOOK views-ceiling box): after 008's numbers, decide on testing Instagram TRIAL_REEL for one post.
+- (moved to 2026-12-05 ACTION: 008 only ~9 h old at the 009 run, no Metricool reel rows yet) next run (009), record 008 (slot D, eleven_v4) IG/FB views + retention; if IG < 50 views again, push-notify Bidhan about Account Status.
+- DONE (2026-12-05: decided NOT yet — see 2026-12-05 entry) 2026-12-05 re-evaluation (PLAYBOOK views-ceiling box): after 008's numbers, decide on testing Instagram TRIAL_REEL for one post.
 - 008 = first eleven_v4 video (Beth F British + Harry M American): 513 spoken chars (633 sent) -> 36.7 s raw at tempo 1.0, charged 253 credits
   (v3 007 charged 255 for 638) -> v4 costs the same as v3. v4 word timestamps are rougher (first 2–3 words of some lines share t=0) -> key
   visual beats on mid-line words, not the first word.
 - Format "LEAKED" (leak alarm bar, water meter, plumber van, scale drawing of plume vs moon) — reusable for any jets/geysers/outflows (Triton,
   Europa plumes, comet tails).
+
+## 2026-12-05 (run for 009)
+- All posts of 006-short, 007 and 008 (IG/FB/YT) PUBLISHED (Metricool; 008 = IG DgihpFKvyDt, FB 4689994244554303, YT mIiJ-8devZA). No failed posts.
+  008 went out at 07:00 Sydney today, ~9 h before this run -> no Metricool reel rows yet (IG/FB reels return nothing for 4–6 Dec).
+- Slot table (Metricool, views ~2–3 days after posting; IG views (reach) / avg watch / skip / view rate; FB views / avg watch):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 005 Io (59 s) | A 11:00 Syd | 121 (115) / 7.3 s / 48 % / 52 % | 202 / 5 s | — |
+  | 006 Saturn short (37 s) | B 13:00 Syd | 3 (3) / 12.5 s / 33 % / 67 % | 222 / 4 s | — |
+  | 007 Mars (40 s) | C 09:00 Syd | 42 (39) / 8.4 s / 49 % / 51 % | 211 / 4 s | — |
+  | 008 Enceladus (38 s, v4) | D 07:00 Syd | (9 h old — next run) | | |
+  Followers: FB Page 30 (FBEV17, flat since 2 Dec); IG 0; YT subs 10 (YTEV01, through 4 Dec). YT channel views (YTEV02): 150 on 30 Nov, 1,242 on 1 Dec
+  (second spike, the day 005 posted; 2–4 Dec not in yet).
+- Views-ceiling verdict after 3 short-format videos (006-short, 007, 008 pending): FACEBOOK holds ~210–220 per video (no break-out, avg watch 4 s);
+  INSTAGRAM is far below its old ~150–200 (3 and 42). The 30–40 s format has NOT beaten the ~300 ceiling yet; IG avg watch as a share of length improved
+  (21–34 % vs 10–25 %) but skip rate is still ~48 %. The first 3 s is still the problem.
+- TRIAL_REEL decision (re-evaluation ACTION): not yet. With 0 IG followers every reel already goes only to non-followers, so a trial reel tests nothing new,
+  and a 2nd near-identical cut risks the duplicate/originality demotion suspected on 006. Revisit once IG has followers or once 008/009 show IG recovered.
+- 009 hook change (aimed at the 48 % skip): a REAL photo with BOTH Earth and Moon (DSCOVR) + 3-word claim at 0.0 s, motion (suitcase) at 0.7 s, number by 2 s.
+- Captions: numbers written as digits ("1.5") break the 1:1 word timing when spoken as several words ("one and a half") -> the caption ran ~1 s ahead.
+  Write the caption words exactly as spoken (or a single spoken word per number).
+- ACTION: next run (010), record 008 (slot D, first v4) and 009 (slot A, 3rd A) IG/FB views + IG skip/avg watch; if 008 AND 009 both get < 50 IG views,
+  push-notify Bidhan to check Instagram Account Status (app > Settings > Account status) — don't change settings ourselves.
+- ACTION: next run (010), slot rotation reaches B for the 3rd time -> after 010's numbers, every slot has 2–3 videos: write the slot comparison (24 h views +
+  followers per platform) and pick the best slot per platform per PLAYBOOK.

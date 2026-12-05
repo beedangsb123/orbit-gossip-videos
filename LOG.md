@@ -152,3 +152,27 @@
 - Scheduled slot D: 2026-12-05 07:00 Sydney (Fri 4 Dec 3 pm ET / noon PT). 3 posts (TikTok paused by Bidhan): Instagram 453601880,
   Facebook 453601911, YouTube 453601935. No cross-promotion (last 2026-12-02; next one ~2026-12-06+).
 - ElevenLabs credits left after 008: 24,082 (24,335 before; 253 charged). Fair share 24,335 / 17 days / 2 = ~715/day -> well inside.
+
+## 009 — 2026-12-05 — Space Scandals: "The Breakup" — the Moon is leaving Earth (1.5 in / 3.8 cm a year)
+- Format (new): breakup scandal — real DSCOVR photo of the Moon crossing Earth + "MOON IS LEAVING?!" at 0.0 s, SPACE SCANDALS banner 0.45 s, Moon gets a
+  suitcase at "leaving" (0.7 s), tape measure "1.5 INCHES (3.8 cm) A YEAR"; reactor: snail with the real Moon as its shell ("Slowest breakup in history"),
+  Earth texts "u ok?", real Apollo 14 laser reflector photo + green lasers ("PEW PEW!"), "his ex" laser + red flags ("Totally healthy"), Moon in sunglasses
+  "messing with him", gravity rope + spin gauge SLOW/FAST, Earth under a rain cloud ("slowing down over her" / RELATABLE). No spoken intro.
+- Voices Laura (F, FGY2WhTYpPnrIDTdsKH5, sassy) + Stephen Davis (M, F7n0VEnrij6y8mtpFPfu, British upbeat sarcastic) — new pair; **eleven_v4** (2nd v4 video),
+  stability 0.0, 517 spoken chars (621 sent incl. tags + pad), 8 lines, nothing dropped, tempo 1.0 (raw 35.5 s), tag_lead 0.3, tail 0.08.
+  Captions spell numbers as words ("ONE and a HALF INCHES") so word timing stays 1:1 (the "1.5" caption ran ahead in the first test; fixed via --reuse, 0 credits).
+- Repeatable number: 1.5 inches a year. Loop: "Meanwhile, the Moon? Another inch and a half gone." -> hook "MOON IS LEAVING?!".
+  End promise: tomorrow = "what space smells like" (Space Scandals).
+- 37.0 s (incl. 1.5 s end card), 24.6 MB, check_edges PASS (20/20). videos/009-moon-breakup.mp4 (pipeline/render_009.py, videos/009-script.json).
+  Music audio2 default +3, 112 bpm.
+- Images (public domain): DSCOVR EPIC "Moon crossing face of Earth" GSFC_20171208_Archive_e000670 (NASA/NOAA, 2015); Apollo 14 laser ranging
+  retroreflector as14-67-09386 (NASA, 1971); Full Moon GSFC_20171208_Archive_e001861 (NASA/Goddard SVS); Blue Marble 2007 West GSFC_20171208_Archive_e002131
+  (NASA Goddard). Snail, suitcase, ruler, lasers, flags, gauge = drawn.
+- Facts: NASA JPL "The Apollo experiment that keeps on giving" (distance grows 1.5 in / 3.8 cm a year; Apollo 11, 14, 15 arrays; Moon's pull slows Earth's
+  rotation); NASA "Laser beams reflected between Earth and Moon boost science" (1.5 in a year; ~2.5 s laser round trip; ~240,000 mi); NASA GSFC eclipse
+  "Measuring the Moon's distance" (3.8 cm/yr). Teaser: astronaut reports that space smells like seared steak / hot metal (verify in the 010 run).
+- Scheduled slot A: 2026-12-06 11:00 Sydney (Sat 5 Dec 7 pm ET / 4 pm PT). 3 posts (TikTok paused by Bidhan): Instagram 455062503, Facebook 455062517,
+  YouTube 455062528. Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- Cross-promotion #4 (2026-12-05, posts 2026-12-06): one same-platform caption line (IG @howonearth2026, FB How On Earth Page, YT How On Earth channel).
+  Next one no earlier than ~2026-12-09.
+- ElevenLabs credits left after 009: 23,530 (23,778 before; 248 charged). Fair share 23,778 / 16 days / 2 = ~740/day -> well inside.
