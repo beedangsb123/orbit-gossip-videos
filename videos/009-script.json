@@ -1,0 +1,69 @@
+{
+ "voices": {
+  "F": {
+   "el": "FGY2WhTYpPnrIDTdsKH5",
+   "name": "Laura"
+  },
+  "M": {
+   "el": "F7n0VEnrij6y8mtpFPfu",
+   "name": "Stephen Davis"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.08,
+ "tempo": 1.0,
+ "tag_lead": 0.3,
+ "lines": [
+  [
+   "The Moon is leaving Earth! Every year she moves one and a half inches farther away.",
+   "The MOON is LEAVING EARTH! EVERY YEAR she MOVES ONE and a HALF INCHES FARTHER AWAY.",
+   "F",
+   "excited"
+  ],
+  [
+   "One and a half inches? Slowest breakup in history!",
+   "ONE and a HALF INCHES? SLOWEST BREAKUP in HISTORY!",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "And Earth still checks on her. Apollo astronauts left mirrors up there, and scientists fire lasers at them!",
+   "And EARTH STILL CHECKS on her. APOLLO ASTRONAUTS LEFT MIRRORS up there, and SCIENTISTS FIRE LASERS at them!",
+   "F",
+   "mischievous"
+  ],
+  [
+   "He's shining lasers at his ex? Totally healthy.",
+   "He's SHINING LASERS at his EX? TOTALLY HEALTHY.",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "And she's messing with him too. Her pull is slowing down Earth's spin.",
+   "And she's MESSING with him TOO. Her PULL is SLOWING DOWN EARTH'S SPIN.",
+   "F",
+   "playful"
+  ],
+  [
+   "So he's literally slowing down over her. Relatable.",
+   "So he's LITERALLY SLOWING DOWN over her. RELATABLE.",
+   "M",
+   "laughs"
+  ],
+  [
+   "Tomorrow on Space Scandals: what space smells like. Follow!",
+   "TOMORROW on SPACE SCANDALS: what SPACE SMELLS LIKE. FOLLOW!",
+   "F",
+   "excited"
+  ],
+  [
+   "Meanwhile, the Moon? Another inch and a half gone.",
+   "MEANWHILE, the MOON? ANOTHER INCH and a HALF GONE.",
+   "M",
+   "playful"
+  ]
+ ]
+}
