@@ -176,3 +176,28 @@
 - Cross-promotion #4 (2026-12-05, posts 2026-12-06): one same-platform caption line (IG @howonearth2026, FB How On Earth Page, YT How On Earth channel).
   Next one no earlier than ~2026-12-09.
 - ElevenLabs credits left after 009: 23,530 (23,778 before; 248 charged). Fair share 23,778 / 16 days / 2 = ~740/day -> well inside.
+
+## 010 — 2026-12-06 — Space Scandals: "SPACE STINKS" — what space smells like (seared steak, gunpowder moondust, raspberry-rum galaxy)
+- Format (new): sniff-test scandal — real ISS visor-selfie + "SPACE SMELLS LIKE STEAK?!" at 0.0 s, SPACE SCANDALS banner 0.45 s, drawn steak 0.6 s + SIZZLE!; kettle BBQ
+  "SPACE BBQ?!/WHO'S GRILLING?"; real STS-112 spacewalk photo with stink lines + chips AFTER SPACEWALKS / HOT METAL (flame) / WELDING FUMES (sparks); garage whose door-mouth
+  eats a steak ("...THAT ATE A STEAKHOUSE", BURP); real Apollo 11 bootprint + MOONDUST ring + smoke + SPENT GUNPOWDER; real Moon wrapped in CRIME SCENE tape + NOTED stamp
+  + "MOON: SUSPECT" notepad; real Webb Sagittarius B2 + 26,000 LIGHT-YEARS / GIANT DUST CLOUD / raspberry / RUM barrel; neon COSMIC BAR + cocktail + suitcase "I'M MOVING";
+  TOMORROW + real Voyager 2 Neptune with drawn diamond rain; loop back to the visor photo + steak + hook sticker. No spoken intro.
+- Voices Matilda (F, XrExE9yKIg1WjnnlVkGX, upbeat American) + Liam (M, TX3LPaxmHKxFdv7VOQHJ, energetic American) — new pair; **eleven_v4** (3rd v4 video), stability 0.0,
+  541 spoken chars (656 sent incl. tags + pad), 9 lines, nothing dropped, tempo 1.05 (raw 39.6 s), tag_lead 0.3, tail 0.08.
+- Repeatable number: 26,000 light-years. Loop: "Meanwhile, space? Still smells like steak." -> hook "SPACE SMELLS LIKE STEAK?!".
+  End promise (same line): "Tomorrow on Space Scandals: diamond rain."
+- 39.2 s (incl. 1.5 s end card), 27.6 MB, check_edges PASS (21/21). videos/010-space-smells-like-steak.mp4 (pipeline/render_010.py, videos/010-script.json).
+  Music audio2 default +3, 112 bpm. Rendered in 4 parallel chunks + concat.
+- Images (public domain): ISS EVA visor selfie iss059e002710 (NASA, 2019); STS-112 EVA S112E05334 (NASA); Apollo 11 bootprint as11-40-5878 (NASA, 1969); Full Moon
+  GSFC_20171208_Archive_e001861 (NASA/Goddard SVS); Neptune PIA01492 (NASA/JPL, Voyager 2). CC BY 4.0: Sagittarius B2 NIRCam (NASA, ESA, CSA, STScI, A. Ginsburg (Univ. of
+  Florida) et al.; ESA512823 via Wikimedia Commons). Steak, grill, garage, tape, raspberry, barrel, cocktail, diamonds = drawn.
+- Facts: NASA Ames "December 2021: What does space smell like?" (seared steak, hot metal / strong metallic smell, sweet-smelling welding fumes; smell clings to suits,
+  helmets, gloves and tools after spacewalks; Moon ~ "spent gunpowder"; dust cloud at the Milky Way's centre has large amounts of ethyl formate = raspberry flavour, smells
+  like rum); Science@NASA "The Smell of Moondust" (30 Jan 2006, Gene Cernan: "smells like spent gunpowder"); Don Pettit, NASA "Letters to Earth" ("sweet-smelling welding
+  fumes"); MPIfR/MPG press release 21 Apr 2009 (ethyl formate in Sagittarius B2, IRAM 30 m); ESA Webb Sgr B2 (a few hundred light-years from Sgr A*); galactic centre
+  ~26,000 light-years from Earth (NASA).
+- Scheduled slot B: 2026-12-07 13:00 Sydney (Sun 6 Dec 9 pm ET / 6 pm PT). 3 posts (TikTok paused by Bidhan): Instagram 456063762, Facebook 456063777, YouTube 456063789.
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- No cross-promotion (last 2026-12-05; next one no earlier than ~2026-12-09).
+- ElevenLabs credits left after 010: 22,952 (23,214 before; 262 charged). Fair share 23,214 / 15 days / 2 = ~770/day -> well inside.

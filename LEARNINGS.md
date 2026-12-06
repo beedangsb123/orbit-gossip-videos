@@ -177,7 +177,34 @@
 - 009 hook change (aimed at the 48 % skip): a REAL photo with BOTH Earth and Moon (DSCOVR) + 3-word claim at 0.0 s, motion (suitcase) at 0.7 s, number by 2 s.
 - Captions: numbers written as digits ("1.5") break the 1:1 word timing when spoken as several words ("one and a half") -> the caption ran ~1 s ahead.
   Write the caption words exactly as spoken (or a single spoken word per number).
-- ACTION: next run (010), record 008 (slot D, first v4) and 009 (slot A, 3rd A) IG/FB views + IG skip/avg watch; if 008 AND 009 both get < 50 IG views,
+- DONE (2026-12-06: 008 recorded — IG 111 views, so no Account Status alert; 009 only ~5 h old -> moved to 2026-12-06 ACTION) next run (010), record 008 (slot D, first v4) and 009 (slot A, 3rd A) IG/FB views + IG skip/avg watch; if 008 AND 009 both get < 50 IG views,
   push-notify Bidhan to check Instagram Account Status (app > Settings > Account status) — don't change settings ourselves.
-- ACTION: next run (010), slot rotation reaches B for the 3rd time -> after 010's numbers, every slot has 2–3 videos: write the slot comparison (24 h views +
+- DONE (2026-12-06: interim slot table written below; final pick moved to 2026-12-06 ACTION once 009/010 numbers exist) next run (010), slot rotation reaches B for the 3rd time -> after 010's numbers, every slot has 2–3 videos: write the slot comparison (24 h views +
   followers per platform) and pick the best slot per platform per PLAYBOOK.
+
+## 2026-12-06 (run for 010)
+- All posts of 008 and 009 (IG/FB/YT) PUBLISHED (Metricool; 009 = IG DglhgAuM5Ec, FB 3261470790730740, YT 22k1aT37_Fw). No failed posts. 009 went out 11:00 Sydney
+  today (~5 h before this run) -> no reel rows yet.
+- Slot table (Metricool, views ~1–2 days after posting; IG views (reach) / avg watch / skip / view rate; FB views / avg watch):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 006 Saturn short (37 s) | B 13:00 Syd | 3 (3) / 12.5 s / 33 % / 67 % | 223 / 4 s | — |
+  | 007 Mars (40 s) | C 09:00 Syd | 42 (39) / 8.4 s / 49 % / 51 % | 213 / 4 s | — |
+  | 008 Enceladus (38 s, v4) | D 07:00 Syd | **111 (104) / 6.7 s / 40 % / 60 %** | **12 / 3 s** | — |
+  | 009 Moon breakup (37 s, v4) | A 11:00 Syd (3rd A) | (5 h old — next run) | | |
+  Followers: FB Page 30 (FBEV17, flat since 2 Dec; +1 on 1–2 Dec via FBEV47); IG 0; YT subs 11 (YTEV01, 5 Dec; 9 -> 10 -> 11). YT channel views (YTEV02): 1,242 on 1 Dec,
+  1,038 on 2 Dec (3–5 Dec not in yet) -> YouTube is now the steadiest platform (~1,000+/day on post days).
+- INSTAGRAM RECOVERED on 008 (111 views, skip 40 % = best short-format skip after 006's tiny sample) -> no account throttle; the 006/007 dip looks like the
+  replaced-post (006) + weak hook (007). FACEBOOK COLLAPSED on 008: 12 views (vs ~200–220 for every video before). Only change on FB: slot D 07:00 Syd (Fri 3 pm ET)
+  and v4 voice (same on IG, which went UP) -> most likely FB distribution at slot D or a one-off. Watch 009/010 on FB before concluding.
+- Interim slot comparison (IG / FB views per video, all formats): A 183, 121 / 211, 202 · B 217, 3* / 207, 223 · C 169, 42 / 207, 213 · D 144, 111 / 192, 12.
+  (*006 IG = replaced post.) Slot D is weakest on FB both times (192, 12); A–C are level on FB. On IG no slot clearly wins (format changes dominate).
+  Followers too sparse per day to separate slots. Provisional: avoid D for Facebook.
+- Views-ceiling verdict (5 short videos): still NOT beaten — best short-format IG 111, FB ~220; YouTube channel views ~1,000/day are the only growth signal.
+  Avg watch on IG is ~6–9 s of 37–40 s (17–23 %) -> the middle loses people, not just the first 3 s.
+- 010 = "what space smells like" (Space Scandals): new voice pair Matilda (F) + Liam (M) on eleven_v4; 541 spoken chars, 9 lines, raw 39.6 s -> tempo 1.05 -> 39.2 s total.
+  Frame 0 = real ISS visor-selfie photo + "SPACE SMELLS LIKE STEAK?!"; banner 0.45 s, drawn steak 0.6 s, SIZZLE at 1.8 s; then a new prop every ~1.5–2 s.
+  Cost 262 credits (656 sent).
+- ACTION: next run (011), record 009 (slot A) and 010 (slot B, 3rd B) IG/FB views + IG skip/avg watch; then write the FINAL slot pick per platform (PLAYBOOK: keep the
+  best slot per platform, test one challenger 1 day in 4). If FB is < 50 views again on 009 or 010, push-notify Bidhan (FB reach collapse) — don't change settings.
+- ACTION: next run (011), verify the promised teaser "diamond rain" (NASA on Uranus/Neptune: diamond rain predicted/possible — word it as "might rain diamonds").
