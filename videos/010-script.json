@@ -1,0 +1,17 @@
+{
+ "voices": {"F": {"el": "XrExE9yKIg1WjnnlVkGX", "name": "Matilda"}, "M": {"el": "TX3LPaxmHKxFdv7VOQHJ", "name": "Liam"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.05, "tag_lead": 0.3,
+ "lines": [
+  ["Astronauts say space smells like seared steak!", "ASTRONAUTS SAY SPACE SMELLS like SEARED STEAK!", "F", "excited"],
+  ["Space is a barbecue?! Who's grilling up there?", "SPACE is a BARBECUE?! WHO'S GRILLING up THERE?", "M", "surprised"],
+  ["It's on their suits after spacewalks. Hot metal, sweet welding fumes.", "It's ON their SUITS after SPACEWALKS. HOT METAL, SWEET WELDING FUMES.", "F", "playful"],
+  ["So, a garage that ate a steakhouse.", "So, a GARAGE that ATE a STEAKHOUSE.", "M", "sarcastic"],
+  ["And Apollo astronauts said moondust smells like spent gunpowder.", "And APOLLO ASTRONAUTS SAID MOONDUST SMELLS like SPENT GUNPOWDER.", "F", "mischievous"],
+  ["The Moon is a crime scene. Noted.", "The MOON is a CRIME SCENE. NOTED.", "M", "laughs"],
+  ["Twenty-six thousand light-years away, a dust cloud is full of the stuff that flavors raspberries. And it smells like rum.", "TWENTY-SIX THOUSAND LIGHT-YEARS AWAY, a DUST CLOUD is FULL of the STUFF that FLAVORS RASPBERRIES. And it SMELLS like RUM.", "F", "whispers"],
+  ["The galaxy has a cocktail bar?! I'm moving.", "The GALAXY has a COCKTAIL BAR?! I'm MOVING.", "M", "excited"],
+  ["Tomorrow on Space Scandals: diamond rain. Meanwhile, space? Still smells like steak.", "TOMORROW on SPACE SCANDALS: DIAMOND RAIN. MEANWHILE, SPACE? STILL SMELLS like STEAK.", "F", "playful"]
+ ]
+}
