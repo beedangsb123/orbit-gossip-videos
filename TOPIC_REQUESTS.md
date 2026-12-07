@@ -1,6 +1,7 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
-- PROMISED on screen in 010: 011 = "diamond rain" — the planet(s) where it might rain diamonds (Neptune/Uranus; verify with NASA Science / peer-reviewed lab studies, e.g. 2017 SLAC/Nature Astronomy), Space Scandals.
+- PROMISED on screen in 011: 012 = "Saturn's giant hexagon" — the six-sided jet stream at Saturn's north pole (NASA/JPL Cassini PIA21611, PIA11682), Space Scandals.
+- DONE in 011 (promised in 010): 011 = "diamond rain" — the planet(s) where it might rain diamonds (Neptune/Uranus; verify with NASA Science / peer-reviewed lab studies, e.g. 2017 SLAC/Nature Astronomy), Space Scandals.
 - DONE in 010 (promised in 009): 010 = "what space smells like" (astronauts report seared steak / hot metal / welding fumes after spacewalks — verify with NASA astronaut sources), Space Scandals.
 - DONE in 009 (promised in 008): 009 = the Moon "is breaking up with Earth" (drifts away ~3.8 cm / 1.5 in per year; NASA lunar laser ranging / NASA Science Moon), Space Scandals.
 - DONE in 008 (promised in 007): Enceladus, "the moon that sprays its ocean into space" (NASA Science Enceladus; Cassini plume images PIA14599/PIA17198), Space Scandals.

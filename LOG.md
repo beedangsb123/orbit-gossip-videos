@@ -201,3 +201,26 @@
   Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - No cross-promotion (last 2026-12-05; next one no earlier than ~2026-12-09).
 - ElevenLabs credits left after 010: 22,952 (23,214 before; 262 charged). Fair share 23,214 / 15 days / 2 = ~770/day -> well inside.
+
+## 011 — 2026-12-07 — Space Scandals: "DIAMOND RAIN" — deep inside Neptune it might rain diamonds
+- Format (new): "grab a bucket" scandal — real Voyager 2 Neptune + "IT RAINS DIAMONDS?!" at 0.0 s, SPACE SCANDALS banner 0.45 s, drawn diamonds fall through the real planet from 0.55 s,
+  NEPTUNE chip + BLING! burst; bucket catching diamonds + "I'M GOING!"; cutaway of the real Neptune (drawn icy layer + core) with a 0->5,000 MILES DOWN counter + "8,000+ KM INSIDE";
+  bucket on a rope miles long ("REALLY LONG BUCKET"); hydraulic press squeezing a methane molecule (CH4) into a diamond; neon "NEPTUNE JEWELERS" store + PRESSURE weight squishing a
+  shopping bag + 1-star CUSTOMER SERVICE; lab laser blasting a plastic sheet into diamonds ("MADE IN A LAB"); recycling bin full of diamonds in sunglasses + RICH!; TOMORROW with a
+  ghosted "?" then real Cassini hexagon; loop back to the hook. No spoken intro.
+- Voices Jessica (F, cgSgspJ2msm6clMCkdW9, playful American) + Chris (M, iP95p4xoKVk53GoZ742B, charming American) — new pair; **eleven_v4** (4th v4 video), stability 0.0,
+  539 spoken chars (654 sent incl. tags + pad), 9 lines, nothing dropped, tempo 1.04 (raw 38.8 s), tag_lead 0.3, tail 0.08.
+- Repeatable number: 5,000 miles. Loop: "Meanwhile, Neptune? Still raining diamonds." -> hook "IT RAINS DIAMONDS?!".
+  End promise (same line): "Tomorrow on Space Scandals: Saturn's giant hexagon."
+- 38.9 s (incl. 1.5 s end card), 26.1 MB, check_edges PASS (21/21). videos/011-neptune-diamond-rain.mp4 (pipeline/render_011.py, videos/011-script.json).
+  Music audio2 default +3, 112 bpm. Rendered in 4 parallel chunks + concat.
+- Images (public domain): Neptune PIA01492 (NASA/JPL, Voyager 2); Saturn hexagon PIA21611 (NASA/JPL-Caltech/Space Science Institute, Cassini). Bucket, cutaway, press, molecule,
+  store, laser, plastic, recycling bin, diamonds = drawn.
+- Facts: SLAC news 21 Aug 2017 "Scientists create diamond rain that forms in the interior of icy giant planets" (Kraus et al., Nature Astronomy 2017: diamond rain hypothesised
+  >5,000 miles below the surface of Uranus and Neptune; made in the lab by shocking polystyrene plastic with a high-power optical laser, seen with LCLS X-rays; diamonds could sink
+  toward the core); Eos "Diamonds really do rain on Neptune, experiments conclude" (~10,000 km deep, ~1.5 million x Earth's air pressure); SLAC 8 Jan 2024 (diamond rain may help
+  drive the ice giants' odd magnetic fields); NASA Science Neptune facts (ice giant: water, methane, ammonia over a rocky core). Worded as "might"/"may" (lab + models, not observed).
+- Scheduled slot C: 2026-12-08 09:00 Sydney (Mon 7 Dec 5 pm ET / 2 pm PT). 3 posts (TikTok paused by Bidhan): Instagram 457206554, Facebook 457206566, YouTube 457206574.
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- No cross-promotion (last 2026-12-05; next one no earlier than ~2026-12-09).
+- ElevenLabs credits left after 011: 22,357 (22,619 before; 262 charged). Fair share 22,619 / 14 days / 2 = ~810/day -> well inside.

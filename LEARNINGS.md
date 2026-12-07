@@ -205,6 +205,27 @@
 - 010 = "what space smells like" (Space Scandals): new voice pair Matilda (F) + Liam (M) on eleven_v4; 541 spoken chars, 9 lines, raw 39.6 s -> tempo 1.05 -> 39.2 s total.
   Frame 0 = real ISS visor-selfie photo + "SPACE SMELLS LIKE STEAK?!"; banner 0.45 s, drawn steak 0.6 s, SIZZLE at 1.8 s; then a new prop every ~1.5–2 s.
   Cost 262 credits (656 sent).
-- ACTION: next run (011), record 009 (slot A) and 010 (slot B, 3rd B) IG/FB views + IG skip/avg watch; then write the FINAL slot pick per platform (PLAYBOOK: keep the
+- DONE (2026-12-07: 009 recorded, FB 187 so no alert; 010 only ~3 h old -> moved to 2026-12-07 ACTION) next run (011), record 009 (slot A) and 010 (slot B, 3rd B) IG/FB views + IG skip/avg watch; then write the FINAL slot pick per platform (PLAYBOOK: keep the
   best slot per platform, test one challenger 1 day in 4). If FB is < 50 views again on 009 or 010, push-notify Bidhan (FB reach collapse) — don't change settings.
-- ACTION: next run (011), verify the promised teaser "diamond rain" (NASA on Uranus/Neptune: diamond rain predicted/possible — word it as "might rain diamonds").
+- DONE (2026-12-07: SLAC 2017 / Nature Astronomy + SLAC 2024 + Eos; worded "might") next run (011), verify the promised teaser "diamond rain" (NASA on Uranus/Neptune: diamond rain predicted/possible — word it as "might rain diamonds").
+
+## 2026-12-07 (run for 011)
+- All posts of 008, 009 and 010 (IG/FB/YT) PUBLISHED (Metricool; 010 = IG DgoT2pXhm5U, FB 1824834682157063, YT 1jXQZIB0HL0). No failed posts. 010 went out 13:00 Sydney
+  today (~3 h before this run) -> no reel rows yet.
+- Slot table (Metricool, views ~1–3 days after posting; IG views (reach) / avg watch / view rate / skip; FB views / avg watch):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 008 Enceladus (38 s, v4) | D 07:00 Syd | 111 (105) / 6.7 s / 60 % / 40 % | 14 / 3 s | — |
+  | 009 Moon breakup (37 s, v4) | A 11:00 Syd (3rd A) | **159 (144) / 11.0 s / 57 % / 43 %** | **187 / 6 s** | — |
+  | 010 Space smells (39 s, v4) | B 13:00 Syd (3rd B) | (3 h old — next run) | | |
+  Followers: FB Page 31 (FBEV17, +1 on 6 Dec); IG 0; YT subs 12 (YTEV01 6 Dec; 9 -> 10 -> 11 -> 12). YT channel views (YTEV02): 1,242 (1 Dec), 1,038 (2 Dec), 314 (3 Dec); 4–6 Dec not in yet.
+- 009 = BEST short-format video so far: IG 159 views, avg watch 11.0 s = 30 % of 37 s (best share yet), and FB recovered to 187 (so 008's FB 12–14 was slot D / one-off,
+  not an account problem -> no alert). Still under the ~300 ceiling. What 009 did differently: real photo with BOTH characters (Earth + Moon) at frame 0, a relationship
+  storyline (breakup) everyone gets in 1 s, motion at 0.7 s. -> keep "relationship/drama" framings and a recognisable real photo in frame 0.
+- Slot A now has 3 videos: IG 183 / 121 / 159 (avg 154), FB 211 / 202 / 187 (avg 200). B: IG 217 / 3* , FB 207 / 223 (+010 pending). C: IG 169 / 42, FB 207 / 213 (+011).
+  D: IG 144 / 111, FB 192 / 12. Provisional: A is the steadiest for IG; FB is level across A–C and weak at D.
+- 011 = diamond rain on Neptune (Space Scandals, promised in 010): new voice pair Jessica (F) + Chris (M) on eleven_v4; 539 spoken chars, 9 lines, raw 38.8 s -> tempo 1.04 ->
+  38.9 s total. Frame 0 = real Voyager 2 Neptune + "IT RAINS DIAMONDS?!"; banner 0.45 s, diamonds fall from 0.55 s; new prop every ~1–1.5 s. Cost 262 credits (654 sent).
+- ACTION: next run (012), record 010 (slot B, 3rd B) and 011 (slot C, 3rd C) IG/FB views + IG skip/avg watch; then write the FINAL slot pick per platform (A/B/C have 3 each;
+  D has 2 and is weak on FB). Until then the rotation continues (012 = slot D). If FB < 50 views on 010 or 011, push-notify Bidhan (FB reach collapse).
+- ACTION: next run (012), verify the promised teaser "Saturn's giant hexagon" (NASA/JPL Cassini: six-sided jet stream at Saturn's north pole; size ~ wider than two Earths — check exact NASA wording).
