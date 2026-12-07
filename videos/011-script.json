@@ -1,0 +1,17 @@
+{
+ "voices": {"F": {"el": "cgSgspJ2msm6clMCkdW9", "name": "Jessica"}, "M": {"el": "iP95p4xoKVk53GoZ742B", "name": "Chris"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.04, "tag_lead": 0.3,
+ "lines": [
+  ["On Neptune, it might actually rain diamonds.", "On NEPTUNE, it MIGHT ACTUALLY RAIN DIAMONDS.", "F", "excited"],
+  ["Diamond rain?! Grab a bucket, I'm going!", "DIAMOND RAIN?! GRAB a BUCKET, I'm GOING!", "M", "surprised"],
+  ["Catch: it's falling five thousand miles deep inside the planet.", "CATCH: it's FALLING FIVE THOUSAND MILES DEEP INSIDE the PLANET.", "F", "playful"],
+  ["Cool. I'll need a really long bucket.", "COOL. I'll NEED a REALLY LONG BUCKET.", "M", "sarcastic"],
+  ["Down there, crushing pressure squeezes the carbon from methane into diamonds.", "DOWN THERE, CRUSHING PRESSURE SQUEEZES the CARBON from METHANE into DIAMONDS.", "F", "mischievous"],
+  ["So Neptune is a jewelry store that crushes its customers.", "So NEPTUNE is a JEWELRY STORE that CRUSHES its CUSTOMERS.", "M", "laughs"],
+  ["Scientists even made diamond rain in a lab, by blasting plastic with a laser.", "SCIENTISTS EVEN MADE DIAMOND RAIN in a LAB, by BLASTING PLASTIC with a LASER.", "F", "whispers"],
+  ["Plastic into diamonds?! My recycling bin is rich!", "PLASTIC into DIAMONDS?! My RECYCLING BIN is RICH!", "M", "excited"],
+  ["Tomorrow on Space Scandals: Saturn's giant hexagon. Meanwhile, Neptune? Still raining diamonds.", "TOMORROW on SPACE SCANDALS: SATURN'S GIANT HEXAGON. MEANWHILE, NEPTUNE? STILL RAINING DIAMONDS.", "F", "playful"]
+ ]
+}
