@@ -226,6 +226,35 @@
   D: IG 144 / 111, FB 192 / 12. Provisional: A is the steadiest for IG; FB is level across A–C and weak at D.
 - 011 = diamond rain on Neptune (Space Scandals, promised in 010): new voice pair Jessica (F) + Chris (M) on eleven_v4; 539 spoken chars, 9 lines, raw 38.8 s -> tempo 1.04 ->
   38.9 s total. Frame 0 = real Voyager 2 Neptune + "IT RAINS DIAMONDS?!"; banner 0.45 s, diamonds fall from 0.55 s; new prop every ~1–1.5 s. Cost 262 credits (654 sent).
-- ACTION: next run (012), record 010 (slot B, 3rd B) and 011 (slot C, 3rd C) IG/FB views + IG skip/avg watch; then write the FINAL slot pick per platform (A/B/C have 3 each;
+- DONE (2026-12-08: 010 recorded — IG 0 (!), FB 192; 011 only ~7 h old, no rows; final slot pick written in the 2026-12-08 entry + PLAYBOOK) next run (012), record 010 (slot B, 3rd B) and 011 (slot C, 3rd C) IG/FB views + IG skip/avg watch; then write the FINAL slot pick per platform (A/B/C have 3 each;
   D has 2 and is weak on FB). Until then the rotation continues (012 = slot D). If FB < 50 views on 010 or 011, push-notify Bidhan (FB reach collapse).
-- ACTION: next run (012), verify the promised teaser "Saturn's giant hexagon" (NASA/JPL Cassini: six-sided jet stream at Saturn's north pole; size ~ wider than two Earths — check exact NASA wording).
+- DONE (2026-12-08: NASA Science 'Hexagon in Motion' — 'more than twice as wide as Earth', ~300 mph) next run (012), verify the promised teaser "Saturn's giant hexagon" (NASA/JPL Cassini: six-sided jet stream at Saturn's north pole; size ~ wider than two Earths — check exact NASA wording).
+
+## 2026-12-08 (run for 012)
+- All posts of 009, 010 and 011 (IG/FB/YT) PUBLISHED (Metricool; 011 = IG DgqdWzepGVZ, FB 1718747273010652, YT LhzflTagTyE). No failed posts. 011 went out 09:00 Sydney
+  today (~7 h before this run) -> no reel rows yet.
+- Slot table (Metricool, views ~1–3 days after posting; IG views (reach) / avg watch / view rate / skip; FB views / avg watch):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 008 Enceladus (38 s, v4) | D 07:00 Syd | 111 (106) / 6.7 s / 60 % / 40 % | 16 / 3 s | — |
+  | 009 Moon breakup (37 s, v4) | A 11:00 Syd | 163 (148) / 11.0 s / 57 % / 43 % | 190 / 6 s | — |
+  | 010 Space smells (39 s, v4) | B 13:00 Syd (3rd B) | **0 (0)** / — / — / — (27 h after posting) | 192 / 5 s | — |
+  | 011 Diamond rain (39 s, v4) | C 09:00 Syd (3rd C) | (7 h old — next run) | | |
+  Followers: FB Page 31 (FBEV17, flat since 6 Dec); IG 0; YT subs 12 (YTEV01 through 7 Dec). YT channel views (YTEV02): 1,242 (1 Dec), 1,038 (2 Dec), 314 (3 Dec), 883 (4 Dec);
+  5–7 Dec not in yet.
+- INSTAGRAM: 010's reel shows 0 views / 0 reach 27 h after it published (the post is PUBLISHED, public URL DgoT2pXhm5U) while 009's row keeps updating -> either IG did not
+  distribute it at all or IG insights for it are stuck. Push-notified Bidhan to open the reel and check Instagram Account Status (don't change settings ourselves).
+  FB is healthy (192, same ~190–220 band) -> not an account-wide Meta problem.
+- FINAL SLOT PICK (3 videos each for A/B/C, 2 for D; IG / FB views): A IG 183/121/163 (avg 156) FB 211/202/190 (avg 201); B IG 217/3*/0 FB 207/223/192 (avg 207);
+  C IG 169/42 FB 207/213 (011 pending); D IG 144/111 FB 192/16. -> Instagram + YouTube: slot A 11:00 Sydney (7 pm ET, US prime time; also the two YT spike days 27 Nov / 1 Dec were
+  A days). Facebook: slot B 13:00 Sydney (9 pm ET) — FB is level across A–C, B is marginally best, D is clearly worst. Challenger: every 4th video moves all three to slot C
+  09:00 (5 pm ET). PLAYBOOK updated. Followers too sparse per day to separate slots.
+- Views-ceiling verdict (7 short videos): still NOT beaten — best short IG 163 (009), FB steady ~190–220, YT ~300–1,200 channel views/day. Short format improved IG avg watch
+  share (30 % on 009) but not reach.
+- 012 = Saturn's hexagon (Space Scandals): new pair Sarah (F) + Charlie (M) on eleven_v4; 520 spoken chars -> 38.15 s raw at tempo 1.0 -> 39.65 s total; 254 credits.
+  Real image + 4-word claim at 0.0 s, banner 0.45 s, hexagon traced over the real photo from 0.55 s. "Fashion-police" framing (hat, stylist, dye, fashion icon) gives the
+  object a personality like 009's breakup did. 520 chars with Sarah + Charlie is the upper limit for 40 s — write ~480–500 next time.
+- ACTION: next run (013), record 010 (IG again) and 011 (slot C) + 012 (slot D) IG/FB views + IG skip/avg watch. If 010 AND 011 both show < 20 IG views, push-notify Bidhan again
+  that Instagram looks throttled (Account Status) — don't change settings.
+- ACTION: next run (013), schedule with the new per-platform slots (IG + YT 11:00, FB 13:00 Sydney, Thu 10 Dec); 013 is the 1st video on the new slots (challenger C on the 4th = 016).
+- ACTION: next run (013), verify the promised teaser (NASA Science Geminids: parent body = asteroid 3200 Phaethon; peak dates for 2026).

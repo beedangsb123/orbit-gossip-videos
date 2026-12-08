@@ -105,6 +105,9 @@ landmarks, geography or mega-builds here.
   24-hour views AND new followers per platform (Metricool); then keep the best slot per platform (they may differ) and
   keep testing one challenger slot 1 day in 4. Re-check after US/AU daylight-saving changes (US: 8 Mar 2027; AU: 4 Apr 2027).
   Never two main videos on one Sydney day, never in the past.
+  **FINAL SLOT PICK (2026-12-08, after 3 videos per slot A–C):** from video 013 on, post each video on the NEXT Sydney day with **Instagram + YouTube at 11:00 (slot A,
+  7 pm ET)** and **Facebook at 13:00 (slot B, 9 pm ET)**. Every 4th video (016, 020, …) is the challenger: all three at 09:00 (slot C). Avoid 07:00 (slot D: worst on FB).
+  Log per-platform times in LOG.md; re-check the pick every ~8 videos and after the US/AU daylight-saving changes.
 - TikTok: short caption + #fyp, tiktokData.title. Instagram: REEL, caption + #reels, firstCommentText = engagement question.
   Facebook: REEL + title + #facebookreels. YouTube: type short, title with #shorts, tags, category SCIENCE_TECHNOLOGY,
   madeForKids false. Captions open with a question, 1 emoji, the key number, 5–6 hashtags, image credit line.

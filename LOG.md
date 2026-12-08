@@ -224,3 +224,29 @@
   Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - No cross-promotion (last 2026-12-05; next one no earlier than ~2026-12-09).
 - ElevenLabs credits left after 011: 22,357 (22,619 before; 262 charged). Fair share 22,619 / 14 days / 2 = ~810/day -> well inside.
+
+## 012 — 2026-12-08 — Space Scandals: "THE HEXAGON HAT" — Saturn wears a six-sided jet stream bigger than Earth (and dyed it blue -> gold)
+- Format (new): fashion-police scandal — real Cassini false-colour hexagon (PIA17652) + "A HEXAGON ON SATURN?!" at 0.0 s, SPACE SCANDALS banner 0.45 s, yellow hexagon
+  traced over the real one from 0.55 s + "6 SIDES!" burst; real Cassini top view (PIA17474) + NORTH POLE arrow; reactor: hexagonal top hat drops onto the real Saturn
+  (PIA11141) + scissors "STYLIST??"; "NOBODY!" stamp -> jet-stream arrows racing round the real hexagon + two real Earths fitted inside ("2+ EARTHS WIDE"); giant hat vs
+  tiny Earth ("BIGGER THAN EARTH" -> "COOL."); wind streaks + 0->300 MPH gauge + 500 KM/H chip; hat wobbles -> zoom into the real central vortex + spiral ("...AND A
+  HURRICANE!"); BEFORE / AFTER of the real 2012 vs 2016 Cassini photos (PIA21049) with BLUE -> GOLD chips; GOLD DYE bottle pours on Saturn -> "FASHION ICON" magazine
+  card + 5 stars + flashes; TOMORROW asteroid + shooting stars; loop back to the hook. No spoken intro.
+- Voices Sarah (F, EXAVITQu4vr4xnSDxMaL) + Charlie (M, IKne3meq5aSn9XLyUdCD) — new pair; **eleven_v4** (5th v4 video), stability 0.0, 520 spoken chars (635 sent incl.
+  tags + pad), 9 lines, nothing dropped, tempo 1.0 (raw 38.15 s), tag_lead 0.3, tail 0.08.
+- Repeatable number: 300 mph. Loop: "Meanwhile, Saturn? Still wearing the hexagon." -> hook "A HEXAGON ON SATURN?!".
+  End promise (same line): "Tomorrow on Space Scandals: the asteroid that makes shooting stars." (Geminids / 3200 Phaethon — peak ~13–14 Dec, topical).
+- 39.65 s (incl. 1.5 s end card), 25.6 MB, check_edges PASS (21/21). videos/012-saturn-hexagon-hat.mp4 (pipeline/render_012.py, videos/012-script.json).
+  Music audio2 default +3, 112 bpm. Rendered in 4 parallel chunks + concat. (Built from render_011.py helpers — the newest reference, not 006.)
+- Images (public domain): PIA17652 hexagon false colour, PIA17474 Saturn from above, PIA11141 Saturn at equinox (NASA/JPL-Caltech/Space Science Institute, Cassini);
+  PIA21049 changing colours (NASA/JPL-Caltech/Space Science Institute/Hampton University); Blue Marble GSFC_20171208_Archive_e002131 (NASA Goddard).
+  Hat, scissors, gauge, wind, dye bottle, asteroid, shooting stars = drawn.
+- Facts: NASA Science "Hexagon in Motion" (six-sided jet stream at Saturn's north pole, more than twice as wide as Earth, ~20,000 mi / 30,000 km across, winds ~300 mph /
+  500 km/h; first seen by Voyager 1980–81; central vortex eye ~50x a typical Earth hurricane eye); NASA JPL "NASA's Cassini spacecraft obtains best views of Saturn
+  hexagon" (has lasted decades, maybe centuries); NASA JPL PIA21049 "Changing Colors in Saturn's North" (bluish -> more golden hue between 2012 and 2016, thought to be a
+  seasonal haze effect). Teaser: NASA Science Geminids (parent = asteroid 3200 Phaethon) — verify in the 013 run.
+- Scheduled slot D: 2026-12-09 07:00 Sydney (Tue 8 Dec 3 pm ET / noon PT). 3 posts (TikTok paused by Bidhan): Instagram 458845041, Facebook 458845056, YouTube 458845068.
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- Cross-promotion #5 (2026-12-08, posts 2026-12-09): one same-platform caption line (IG @howonearth2026, FB How On Earth Page, YT How On Earth channel).
+  Next one no earlier than ~2026-12-12.
+- ElevenLabs credits left after 012: 21,769 (22,023 before; 254 charged). Fair share 22,023 / 13 days / 2 = ~850/day -> well inside.
