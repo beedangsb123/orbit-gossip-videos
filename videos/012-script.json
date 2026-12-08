@@ -1,0 +1,17 @@
+{
+ "voices": {"F": {"el": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah"}, "M": {"el": "IKne3meq5aSn9XLyUdCD", "name": "Charlie"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.0, "tag_lead": 0.3,
+ "lines": [
+  ["Saturn is wearing a giant hexagon. Right on her north pole.", "SATURN is WEARING a GIANT HEXAGON. RIGHT on her NORTH POLE.", "F", "excited"],
+  ["A six-sided hat?! Who's her stylist?", "A SIX-SIDED HAT?! WHO'S her STYLIST?", "M", "surprised"],
+  ["Nobody! It's a jet stream, more than twice as wide as Earth.", "NOBODY! It's a JET STREAM, MORE than TWICE as WIDE as EARTH.", "F", "playful"],
+  ["So her hat is bigger than our whole planet. Cool.", "So her HAT is BIGGER than our WHOLE PLANET. COOL.", "M", "sarcastic"],
+  ["And the winds inside it blow three hundred miles an hour.", "And the WINDS INSIDE it BLOW THREE HUNDRED MILES an HOUR.", "F", "mischievous"],
+  ["So it's a hat... that's also a hurricane.", "So it's a HAT... that's ALSO a HURRICANE.", "M", "laughs"],
+  ["Then, between twenty twelve and twenty sixteen, it changed color. Blue to gold.", "THEN, BETWEEN TWENTY TWELVE and TWENTY SIXTEEN, it CHANGED COLOR. BLUE to GOLD.", "F", "whispers"],
+  ["She dyed it! Fashion icon!", "SHE DYED IT! FASHION ICON!", "M", "excited"],
+  ["Tomorrow on Space Scandals: the asteroid that makes shooting stars. Meanwhile, Saturn? Still wearing the hexagon.", "TOMORROW on SPACE SCANDALS: the ASTEROID that MAKES SHOOTING STARS. MEANWHILE, SATURN? STILL WEARING the HEXAGON.", "F", "playful"]
+ ]
+}
