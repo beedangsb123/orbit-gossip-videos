@@ -254,7 +254,30 @@
 - 012 = Saturn's hexagon (Space Scandals): new pair Sarah (F) + Charlie (M) on eleven_v4; 520 spoken chars -> 38.15 s raw at tempo 1.0 -> 39.65 s total; 254 credits.
   Real image + 4-word claim at 0.0 s, banner 0.45 s, hexagon traced over the real photo from 0.55 s. "Fashion-police" framing (hat, stylist, dye, fashion icon) gives the
   object a personality like 009's breakup did. 520 chars with Sarah + Charlie is the upper limit for 40 s — write ~480–500 next time.
-- ACTION: next run (013), record 010 (IG again) and 011 (slot C) + 012 (slot D) IG/FB views + IG skip/avg watch. If 010 AND 011 both show < 20 IG views, push-notify Bidhan again
+- DONE (2026-12-10: 010 IG still 1 view, 011 IG 325, 012 IG 145 -> no alert) next run (013), record 010 (IG again) and 011 (slot C) + 012 (slot D) IG/FB views + IG skip/avg watch. If 010 AND 011 both show < 20 IG views, push-notify Bidhan again
   that Instagram looks throttled (Account Status) — don't change settings.
-- ACTION: next run (013), schedule with the new per-platform slots (IG + YT 11:00, FB 13:00 Sydney, Thu 10 Dec); 013 is the 1st video on the new slots (challenger C on the 4th = 016).
-- ACTION: next run (013), verify the promised teaser (NASA Science Geminids: parent body = asteroid 3200 Phaethon; peak dates for 2026).
+- DONE (2026-12-10: no run on 9 Dec, so 013 went to Fri 11 Dec: IG+YT 11:00, FB 13:00) next run (013), schedule with the new per-platform slots (IG + YT 11:00, FB 13:00 Sydney, Thu 10 Dec); 013 is the 1st video on the new slots (challenger C on the 4th = 016).
+- DONE (2026-12-10: NASA Science Geminids page — parent 3200 Phaethon, peak 13–14 Dec 2026, ~150/h, 22 mi/s) next run (013), verify the promised teaser (NASA Science Geminids: parent body = asteroid 3200 Phaethon; peak dates for 2026).
+
+## 2026-12-10 (run for 013)
+- No run happened on 2026-12-09 -> nothing posted on Thu 10 Dec Sydney (gap day). 013 = first video on the per-platform slots (Fri 11 Dec).
+- All posts of 010, 011 and 012 (IG/FB/YT) PUBLISHED (Metricool; 012 = IG Dgs0dRrgH-C, FB 1502198958513710, YT wF6B6z8WNTs). No failed posts.
+- Slot table (Metricool, views ~1.5–4 days after posting; IG views (reach) / avg watch (share of length) / view rate / skip; FB views / avg watch):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 009 Moon breakup (37 s) | A 11:00 Syd | 166 (150) / 10.9 s (29 %) / 56 % / 44 % | 192 / 6 s | — |
+  | 010 Space smells (39 s) | B 13:00 Syd | **1 (1)** / 2.4 s / 0 % / 100 % — dead since posting | 197 / 5 s | — |
+  | 011 Diamond rain (39 s) | C 09:00 Syd | **325 (293) / 15.2 s (39 %) / 64 % / 36 %** | 212 / 8 s | — |
+  | 012 Saturn hexagon (40 s) | D 07:00 Syd | 145 (123) / 11.3 s (28 %) / 64 % / 36 % (~44 h) | 206 / 6 s | — |
+  Followers: FB Page 34 (FBEV17, 30 -> 34 over 8–9 Dec); IG 0 (IGEV01); YT subs 15 (YTEV01 9 Dec; 12 -> 13 -> 15). YT channel views (YTEV02): 1,149 (5 Dec), 195 (6 Dec); 7–9 Dec not in yet.
+- VIEWS CEILING: BROKEN on Instagram by 011 (325 views, best IG ever on the short format; skip 36 %, avg watch 39 % of length — both best yet). 012 has the same
+  skip/view rate (36 % / 64 %). FB is flat at ~190–210 whatever we do (avg watch 5–8 s). What 011/012 shared: one big real image + a single wild claim
+  ("IT RAINS DIAMONDS?!", "A HEXAGON ON SATURN?!") in frame 0, a prop moving by 0.55 s, a new prop every ~1–1.5 s. Keep that recipe.
+- 010's IG reel never got distributed (1 view) while 011/012 did fine -> a one-off reel-level problem (no account issue). No alert needed.
+- FB slot D (012) got 206 this time -> 008's 12–16 was a one-off, not the slot. Final slot pick stays as written (IG+YT 11:00, FB 13:00).
+- 013 = Geminids / asteroid 3200 Phaethon (promised in 012, topical: peak 13–14 Dec). New format "catfish exposé" (dating-app card: glam comet photo -> real Arecibo
+  radar mugshot + CATFISHED! stamp). Frame 0 = real Geminids-over-Kitt-Peak photo (CC BY) + "CATFISHED BY AN ASTEROID?!". New pair Laura (F) + Will (M) on eleven_v4;
+  551 spoken chars -> 40.96 s raw -> tempo 1.07 -> 38.3 s voice + 1.5 s card = 39.8 s; 267 credits (667 sent). 550 chars is too long for 40 s at tempo 1.0 -> aim ~500.
+- ACTION: next run (014), record 011 (final), 012 and 013 (first on IG+YT 11:00 / FB 13:00) IG/FB views + IG skip/avg watch; check YT daily views for 7–10 Dec.
+- ACTION: next run (014), verify the promised teaser "the black hole that sings" (NASA Chandra 2022 Perseus cluster sonification: pressure waves ~57 octaves below middle C,
+  first detected 2003; sound can't travel through empty space but the cluster's hot gas carries the waves) — word it carefully ("NASA turned it into sound").

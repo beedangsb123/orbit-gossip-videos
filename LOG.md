@@ -250,3 +250,29 @@
 - Cross-promotion #5 (2026-12-08, posts 2026-12-09): one same-platform caption line (IG @howonearth2026, FB How On Earth Page, YT How On Earth channel).
   Next one no earlier than ~2026-12-12.
 - ElevenLabs credits left after 012: 21,769 (22,023 before; 254 charged). Fair share 22,023 / 13 days / 2 = ~850/day -> well inside.
+
+## 013 — 2026-12-10 — Space Scandals: "CATFISHED" — the Geminid shooting stars come from asteroid 3200 Phaethon, not a comet
+- (No run on 2026-12-09 -> no post on Thu 10 Dec Sydney.)
+- Format (new): catfish exposé — real Geminids-over-Kitt-Peak photo + "CATFISHED BY AN ASTEROID?!" at 0.0 s, drawn shooting stars moving from 0.0 s, SPACE SCANDALS banner 0.45 s,
+  GEMINIDS chip 0.55 s; asteroid flies in on "asteroid" + crossed-out comet + NOT A COMET stamp; dating-app card "Totally a Comet" (glam drawn comet) flips to the REAL Arecibo
+  radar mugshot + CATFISHED! stamp; MEET PHAETHON mugshot -> real SDO Sun + Mercury's orbit + Phaethon's skinny orbit diving inside it, rock glows, thermometer, 0->1,390°F
+  counter + 750°C chip; rock in sunglasses next to the real Sun gets a sunburn; sodium tail + NOT DUST stamp + fizz bubbles + "Na SODIUM" tile; salt shaker "SALTY" + clip-on
+  FAKE TAIL + ICONIC magazine card; crumbs -> real Geminids over Gemini North + 22 MILES A SECOND / 35 KM/S + 0->150 PER HOUR counter; MAKE A WISH -> rock dandruff flakes +
+  "anti-dandruff for rocks" shampoo; calendar DEC 13 PEAK NIGHT; TOMORROW black hole with music notes "IT SINGS?!"; loop back to the hook + rock with clip-on tail. No spoken intro.
+- Voices Laura (F, FGY2WhTYpPnrIDTdsKH5, sassy American) + Will (M, bIHbv24MWmeRgasZH58o, relaxed American) — new pair; **eleven_v4** (6th v4 video), stability 0.0,
+  551 spoken chars (667 sent incl. tags + pad), 9 lines, nothing dropped, tempo 1.07 (raw 40.96 s), tag_lead 0.3, tail 0.08.
+- Repeatable number: 150 an hour. Loop: "Meanwhile, Phaethon? Still faking it." -> hook "CATFISHED BY AN ASTEROID?!".
+  End promise (same line): "Tomorrow on Space Scandals: the black hole that sings."
+- 39.8 s (incl. 1.5 s end card), 26.1 MB, check_edges PASS (21/21). videos/013-geminids-catfished-by-an-asteroid.mp4 (pipeline/render_013.py, videos/013-script.json).
+  Music audio2 default +3, 112 bpm. Rendered in 4 parallel chunks + concat.
+- Images: CC BY 4.0 — Geminids Over Kitt Peak National Observatory (KPNO/NOIRLab/NSF/AURA/R. Sparks, iotw2352a); Geminids over Gemini North 2020 (International Gemini
+  Observatory/NOIRLab/NSF/AURA) — both via Wikimedia Commons. Public domain (NASA) — PIA22185 Phaethon radar (Arecibo Observatory/NASA/NSF, 17 Dec 2017); PIA26681 Sun
+  (NASA/SDO AIA 171); PIA11406 Mercury (NASA/JHU APL/Carnegie Institution, MESSENGER). Comet, rock, salt shaker, thermometer, sodium tile, shampoo, calendar, black hole = drawn.
+- Facts: NASA Science "Geminids" (parent = asteroid 3200 Phaethon, possibly a "rock comet"; ~150 meteors/h under dark skies; 22 mi/s = 35 km/s; active 4–17 Dec 2026, peak night
+  13–14 Dec; Phaethon ~3.17 mi wide, orbit ~1.4 yr, discovered 1983 by IRAS); NASA JPL "Fizzing sodium could explain asteroid Phaethon's comet-like activity" (orbit well
+  within Mercury's, surface up to ~1,390°F / 750°C, sodium fizzing through cracks, Geminids low in sodium); NASA 2023 "Asteroid's comet-like tail is not made of dust, solar
+  observatories reveal" (SOHO/STEREO: tail is sodium gas, no detectable dust; Geminid stream ~1 billion tons). Space.com (2026 peak 13–14 Dec, thin crescent Moon).
+- Scheduled (new per-platform slots, Fri 11 Dec 2026): Instagram 11:00 Sydney (Thu 10 Dec 7 pm ET / 4 pm PT) 461883085; YouTube 11:00 Sydney 461883132;
+  Facebook 13:00 Sydney (Thu 9 pm ET / 6 pm PT) 461883101. TikTok paused by Bidhan. Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- No cross-promotion (last 2026-12-08; next one no earlier than ~2026-12-12).
+- ElevenLabs credits left after 013: 20,293 (20,560 before; 267 charged). Fair share 20,560 / 11 days / 2 = ~930/day -> well inside.
