@@ -1,0 +1,17 @@
+{
+ "voices": {"F": {"el": "FGY2WhTYpPnrIDTdsKH5", "name": "Laura"}, "M": {"el": "bIHbv24MWmeRgasZH58o", "name": "Will"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.07, "tag_lead": 0.3,
+ "lines": [
+  ["The Geminid shooting stars come from an asteroid. Not a comet.", "The GEMINID SHOOTING STARS COME from an ASTEROID. NOT a COMET.", "F", "excited"],
+  ["Rocks don't have tails! That's catfishing!", "ROCKS DON'T HAVE TAILS! That's CATFISHING!", "M", "surprised"],
+  ["Phaethon dives inside Mercury's orbit and bakes at almost fourteen hundred degrees.", "PHAETHON DIVES INSIDE MERCURY'S ORBIT and BAKES at ALMOST FOURTEEN HUNDRED DEGREES.", "F", "mischievous"],
+  ["So it's not a comet. It's a rock with a sunburn.", "So it's NOT a COMET. It's a ROCK with a SUNBURN.", "M", "sarcastic"],
+  ["And the tail? Not dust. Fizzing sodium gas.", "And the TAIL? NOT DUST. FIZZING SODIUM GAS.", "F", "playful"],
+  ["A salty rock with a fake tail. Iconic.", "A SALTY ROCK with a FAKE TAIL. ICONIC.", "M", "laughs"],
+  ["Its crumbs hit our sky at twenty-two miles a second. Up to a hundred fifty an hour!", "Its CRUMBS HIT our SKY at TWENTY-TWO MILES a SECOND. UP to a HUNDRED FIFTY an HOUR!", "F", "excited"],
+  ["So we're making wishes on rock dandruff.", "So we're MAKING WISHES on ROCK DANDRUFF.", "M", "sarcastic"],
+  ["Peak: Sunday night. Tomorrow on Space Scandals: the black hole that sings. Meanwhile, Phaethon? Still faking it.", "PEAK: SUNDAY NIGHT. TOMORROW on SPACE SCANDALS: the BLACK HOLE that SINGS. MEANWHILE, PHAETHON? STILL FAKING IT.", "F", "playful"]
+ ]
+}
