@@ -276,3 +276,31 @@
   Facebook 13:00 Sydney (Thu 9 pm ET / 6 pm PT) 461883101. TikTok paused by Bidhan. Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - No cross-promotion (last 2026-12-08; next one no earlier than ~2026-12-12).
 - ElevenLabs credits left after 013: 20,293 (20,560 before; 267 charged). Fair share 20,560 / 11 days / 2 = ~930/day -> well inside.
+
+## 014 — 2026-12-11 — Space Scandals: "COSMIC AUDITIONS" — the Perseus cluster black hole that sings a B-flat 57 octaves below middle C
+- Format (new): talent-show audition — real Chandra X-ray Perseus cluster (NASA Goddard) + "A BLACK HOLE SINGS?!" at 0.0 s, music notes rising from 0.2 s, SPACE SCANDALS banner
+  0.45 s, PERSEUS CLUSTER chip 0.55 s, microphone + ripple rings on "sings", NASA · CHANDRA X-RAY chip, waveform on "sound"; black hole slurping a star ("BLACK HOLES EAT STUFF!")
+  -> KARAOKE NIGHT screen with disco lights + mic; BOOM! burst over the real 2003 3-colour Chandra image -> real "sound waves" Chandra image + ripple rings + "HOT GAS · 250M
+  LIGHT-YEARS AWAY"; COSMIC AUDITIONS stage (curtains, spotlight) + crown ("DIVA") + judges' desk with buzzers ("WHAT NOTE?"); music staff with a flat note ("B-FLAT") ->
+  0->57 OCTAVES counter + "BELOW MIDDLE C"; "57?!" burst -> 7-octave piano -> zooms out into rows of keyboard ("PIANO ≈ 7", "BLACK HOLE: 57 BELOW!"); ear crossed out
+  ("TOO DEEP FOR HUMANS") -> NASA pitch knob cranking up + "+57 OCTAVES" + "144 QUADRILLION × HIGHER"; black hole singing on stage -> empty seats + crickets "chirp" ->
+  RELATABLE. stamp; TOMORROW + drawn cloudy planet + clock "1 DAY" vs calendar "1 YEAR" + "DAY > YEAR?!"; loop back to the hook. No spoken intro.
+- Voices Alice (F, Xb7hH8MSUJpSbSDYk0k2) + Brian (M, nPczCjzI2devNBz1zQrb, deep American — fits the "deepest voice" joke) — new pair; **eleven_v4** (7th v4 video), stability 0.0,
+  498 spoken chars (612 sent incl. tags + pad), 9 lines, nothing dropped, tempo 1.0 (raw 37.21 s), tag_lead 0.3, tail 0.08.
+- Repeatable number: 57 octaves. Loop: "Meanwhile, Perseus? Still humming." -> hook "A BLACK HOLE SINGS?!".
+  End promise (same line): "Tomorrow on Space Scandals: the planet where a day beats a year." (Venus: day 243 Earth days > year 225 — verify in the 015 run).
+- 38.7 s (incl. 1.5 s end card), 24.8 MB, check_edges PASS (21/21). videos/014-black-hole-that-sings.mp4 (pipeline/render_014.py, videos/014-script.json).
+  Music audio2 default +3, 112 bpm. Rendered in 4 parallel chunks + concat.
+- Images (public domain): Perseus cluster X-ray wave GSFC_20171208_Archive_e000078 (NASA Goddard/S. Walker et al., Chandra); "Chandra Hears a Supermassive Black Hole in Perseus"
+  2003 (NASA/CXC/IoA/A. Fabian et al., via Wikimedia Commons) split into 3-colour + sound-wave panels. Mic, stage, crown, judges, staff, piano, ear, knob, chairs, crickets, planet,
+  clock, calendar = drawn.
+- Facts: Chandra press release 9 Sep 2003 "Chandra 'hears' a supermassive black hole in Perseus" (B flat, 57 octaves below middle C, over a million billion times deeper than the
+  limits of human hearing, Perseus ~250 million light-years, pitch roughly constant for ~2.5 billion years); NASA "New NASA Black Hole Sonifications with a Remix" (May 2022: associated
+  with sound since 2003; pressure waves ripple through the cluster's hot gas, which gives sound a medium; scaled up 57 and 58 octaves = 144 and 288 quadrillion times higher;
+  K. Arcand, M. Russo, A. Santaguida); chandra.si.edu/sound/perseus.html. Piano: 88 keys ≈ 7 octaves (general knowledge).
+- Scheduled Sat 12 Dec 2026 (per-platform slots): Instagram 11:00 Sydney (Fri 11 Dec 7 pm ET / 4 pm PT) 463431506; YouTube 11:00 Sydney 463431517;
+  Facebook 13:00 Sydney (Fri 9 pm ET / 6 pm PT) 463431533. TikTok paused by Bidhan. Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- Cross-promotion #6 (2026-12-11, posts 2026-12-12): one same-platform caption line (IG @howonearth2026, FB "our sister Page How On Earth", YT "our sister channel How On Earth").
+  Next one no earlier than ~2026-12-15.
+- ElevenLabs credits left after 014: 18,902 (19,843 before; 941 drop although only 612 chars were sent — v4 dialogue may bill more than the text length, or How On Earth
+  generated at the same time; check next run). Fair share 19,843 / 10 days / 2 = ~990/day -> inside, but above the 400/video cap if all of it was ours.

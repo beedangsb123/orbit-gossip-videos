@@ -278,6 +278,27 @@
 - 013 = Geminids / asteroid 3200 Phaethon (promised in 012, topical: peak 13–14 Dec). New format "catfish exposé" (dating-app card: glam comet photo -> real Arecibo
   radar mugshot + CATFISHED! stamp). Frame 0 = real Geminids-over-Kitt-Peak photo (CC BY) + "CATFISHED BY AN ASTEROID?!". New pair Laura (F) + Will (M) on eleven_v4;
   551 spoken chars -> 40.96 s raw -> tempo 1.07 -> 38.3 s voice + 1.5 s card = 39.8 s; 267 credits (667 sent). 550 chars is too long for 40 s at tempo 1.0 -> aim ~500.
-- ACTION: next run (014), record 011 (final), 012 and 013 (first on IG+YT 11:00 / FB 13:00) IG/FB views + IG skip/avg watch; check YT daily views for 7–10 Dec.
-- ACTION: next run (014), verify the promised teaser "the black hole that sings" (NASA Chandra 2022 Perseus cluster sonification: pressure waves ~57 octaves below middle C,
+- DONE (2026-12-11: 011 final IG 325 / FB 212; 012 IG 145 / FB 223; 013 ~5 h old, no rows yet; YT 7 Dec = 1,473) next run (014), record 011 (final), 012 and 013 (first on IG+YT 11:00 / FB 13:00) IG/FB views + IG skip/avg watch; check YT daily views for 7–10 Dec.
+- DONE (2026-12-11: Chandra 2003 press release + NASA 2022 sonification page confirm all of it) next run (014), verify the promised teaser "the black hole that sings" (NASA Chandra 2022 Perseus cluster sonification: pressure waves ~57 octaves below middle C,
   first detected 2003; sound can't travel through empty space but the cluster's hot gas carries the waves) — word it carefully ("NASA turned it into sound").
+
+## 2026-12-11 (run for 014)
+- All posts of 013 (IG DgyZW15BQdy, FB 1137632805931084, YT Nsna_fODo5M) PUBLISHED on Fri 11 Dec (IG+YT 11:00, FB 13:00 Sydney). No failed posts. 013 is ~5 h old -> no reel rows yet.
+- Slot table (Metricool; IG views (reach) / avg watch (share of length) / view rate / skip; FB views / avg watch):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 011 Diamond rain (39 s) | C 09:00 Syd | 325 (293) / 15.2 s (39 %) / 64 % / 36 % — final, no change since 10 Dec | 212 / 8 s | — |
+  | 012 Saturn hexagon (40 s) | D 07:00 Syd | 145 (123) / 11.3 s (28 %) / 64 % / 36 % (~3 days, stalled) | 223 / 5 s | — |
+  | 013 Geminids (40 s) | IG+YT A 11:00 / FB B 13:00 (1st on final slots) | (5 h old — next run) | (next run) | — |
+  Followers: FB Page 34 (FBEV17, flat 8–10 Dec); IG 0 (IGEV01); YT subs 15 (YTEV01 10 Dec; 11 -> 12 -> 13 -> 15). YT channel views (YTEV02): 1,149 (5 Dec), 195 (6 Dec),
+  **1,473 (7 Dec, best day yet)**; 8–10 Dec not in yet.
+- Views-ceiling verdict: IG broke 300 once (011: 325) but 012 fell back to 145; FB stuck at ~200–220 every video; YT channel swings 200–1,500/day. Ceiling mostly NOT beaten yet.
+  IG reels stop growing after ~2 days, so the first 48 h are everything: frame-0 claim + motion recipe stays.
+- 014 = Perseus black hole "sings" (promised in 013). New format talent-show audition (stage, judges' buzzers, crown/diva, karaoke) — black hole gets a personality like 009/012.
+  New pair Alice (F) + Brian (M, deep voice — matches the "deepest voice in the universe" joke) on eleven_v4; 498 spoken chars -> 37.2 s raw at tempo 1.0 -> 38.7 s total.
+  ~500 chars at tempo 1.0 is the sweet spot for 9 lines.
+- Credits: 941 dropped for 612 sent (previous v4 videos: ~260 for ~650 sent). Either How On Earth generated at the same time or Alice/Brian v4 billed differently.
+- Rendering note: Poppins has no ♪ / 𝄢 / ♭ glyphs (they render as boxes) — draw music symbols instead (render_014.py staff()).
+- ACTION: next run (015), record 013 (1st on final slots) and 014 IG/FB views + IG skip/avg watch; YT daily views 8–11 Dec.
+- ACTION: next run (015), compare the ElevenLabs credit drop with the chars sent (is v4 billing ~1.5x?); if one video costs > 400, switch to eleven_v4_turbo or shorten.
+- ACTION: next run (015), verify the promised teaser "the planet where a day beats a year" (NASA Science Venus: rotation ~243 Earth days > orbit ~225 Earth days; spins backwards).
