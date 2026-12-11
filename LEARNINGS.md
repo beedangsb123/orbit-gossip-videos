@@ -302,3 +302,7 @@
 - ACTION: next run (015), record 013 (1st on final slots) and 014 IG/FB views + IG skip/avg watch; YT daily views 8–11 Dec.
 - ACTION: next run (015), compare the ElevenLabs credit drop with the chars sent (is v4 billing ~1.5x?); if one video costs > 400, switch to eleven_v4_turbo or shorten.
 - ACTION: next run (015), verify the promised teaser "the planet where a day beats a year" (NASA Science Venus: rotation ~243 Earth days > orbit ~225 Earth days; spins backwards).
+- NUANCE LABS (2026-12-11, Bidhan connected nuancelabs.ai, key kept out of the repo): API = live LiveKit video calls with stock personas only (sam, sonia, mira;
+  Emma is reserved for Nuance's app, no Nora). Persona paraphrases lines, API video is watermarked; beta = 10 credits/UTC day, 1 call at a time. The cloud workspace
+  can't carry the WebRTC media (pipeline/nuance_rec.py timed out; that failed call still cost 1 credit). Built tools/orbit_studio.py for Bidhan to run on his own
+  computer (local key server + browser recorder; Sonia = answering host, Mira = curious one). Any video with these AI people needs the platforms' AI labels ON.
