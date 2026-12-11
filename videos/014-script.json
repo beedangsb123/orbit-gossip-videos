@@ -1,0 +1,17 @@
+{
+ "voices": {"F": {"el": "Xb7hH8MSUJpSbSDYk0k2", "name": "Alice"}, "M": {"el": "nPczCjzI2devNBz1zQrb", "name": "Brian"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.0, "tag_lead": 0.3,
+ "lines": [
+  ["This black hole sings. And NASA turned it into sound.", "THIS BLACK HOLE SINGS. And NASA TURNED it into SOUND.", "F", "excited"],
+  ["Black holes eat stuff! Since when do they do karaoke?", "BLACK HOLES EAT STUFF! SINCE WHEN do they do KARAOKE?", "M", "surprised"],
+  ["Its outbursts send ripples through the hot gas around it.", "Its OUTBURSTS send RIPPLES through the HOT GAS around it.", "F", "mischievous"],
+  ["Okay, diva. What note?", "OKAY, DIVA. WHAT NOTE?", "M", "curious"],
+  ["B-flat. Fifty-seven octaves below middle C.", "B-FLAT. FIFTY-SEVEN OCTAVES BELOW MIDDLE C.", "F", "playful"],
+  ["Fifty-seven?! A piano only has about seven!", "FIFTY-SEVEN?! A PIANO only has ABOUT SEVEN!", "M", "laughs"],
+  ["Way too deep for us. So NASA cranked it up fifty-seven octaves.", "WAY TOO DEEP for US. So NASA CRANKED it UP FIFTY-SEVEN OCTAVES.", "F", "excited"],
+  ["Deepest voice in the universe, and nobody can hear it. Relatable.", "DEEPEST VOICE in the UNIVERSE, and NOBODY can HEAR it. RELATABLE.", "M", "sarcastic"],
+  ["Tomorrow on Space Scandals: the planet where a day beats a year. Meanwhile, Perseus? Still humming.", "TOMORROW on SPACE SCANDALS: the PLANET where a DAY BEATS a YEAR. MEANWHILE, PERSEUS? STILL HUMMING.", "F", "playful"]
+ ]
+}
