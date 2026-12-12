@@ -1,0 +1,17 @@
+{
+ "voices": {"F": {"el": "99Hm6N8psCBzc1JwEVR2", "name": "Riley"}, "M": {"el": "TX3LPaxmHKxFdv7VOQHJ", "name": "Liam"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.0, "tag_lead": 0.3,
+ "lines": [
+  ["This volcano on Mars is three times taller than Mount Everest.", "This VOLCANO on MARS is THREE TIMES TALLER than MOUNT EVEREST.", "F", "excited"],
+  ["Three Everests? Stacked? On Mars?!", "THREE EVERESTS? STACKED? On MARS?!", "M", "surprised"],
+  ["Olympus Mons. Sixteen miles tall, and wider than the state of Arizona.", "OLYMPUS MONS. SIXTEEN MILES TALL, and WIDER than the state of ARIZONA.", "F", "playful"],
+  ["That's not a mountain. That's a zip code.", "That's NOT a MOUNTAIN. That's a ZIP CODE.", "M", "sarcastic"],
+  ["Her edges? Cliffs almost four miles high.", "Her EDGES? CLIFFS ALMOST FOUR MILES HIGH.", "F", "mischievous"],
+  ["Everest just went home and cried.", "EVEREST just WENT HOME and CRIED.", "M", "laughs"],
+  ["Mars has no moving plates, so the lava kept piling up in one spot.", "MARS has NO MOVING PLATES, so the LAVA kept PILING UP in ONE SPOT.", "F", "curious"],
+  ["So she never moved out. She just kept adding floors.", "So she NEVER MOVED OUT. She just kept ADDING FLOORS.", "M", "sarcastic"],
+  ["Tomorrow on Space Scandals: the moon where it rains methane. Meanwhile, Olympus Mons? Still three Everests tall.", "TOMORROW on SPACE SCANDALS: the MOON where it RAINS METHANE. MEANWHILE, OLYMPUS MONS? STILL THREE EVERESTS TALL.", "F", "playful"]
+ ]
+}
