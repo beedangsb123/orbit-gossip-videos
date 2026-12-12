@@ -173,6 +173,7 @@ async function record(pid, name){
     await send({type:'session.close'}); await sleep(1200); await room.disconnect(); ended = true;
     const ext = mime.includes('mp4') ? 'mp4' : 'webm';
     dl(new Blob(chunks, {type: mime}), pid + '.' + ext);
+    await sleep(1500);   // browsers block a 2nd instant download; space them out
     dl(new Blob([JSON.stringify({persona: pid, name, mime, lines: out}, null, 1)], {type:'application/json'}), pid + '-lines.json');
     log('done — saved ' + pid + '.' + ext + ' and ' + pid + '-lines.json to your Downloads.');
   } catch (e) {
