@@ -335,3 +335,4 @@
   "What if you jumped into Jupiter?" (79 s, follows NASA's real Galileo probe) — posts Wed 16 Dec (IG+YT 11:00, FB+TikTok 13:00 Sydney). Spice: two hosts (mission-control
   gossip host + the panicking co-host who is "you"), real Juno/NASA imagery inserts, mission HUD with counters. ACTION: 2–3 days after 16 Dec, compare POV #1's IG views / skip /
   avg watch (% of 79 s) and FB/YT/TikTok views with the 30–40 s Space Scandals videos; if clearly better, tell Bidhan and propose 1–2 POVs a week.
+  Bidhan (2026-12-12): WAIT for POV #1's numbers before making any more POVs — daily runs make only the normal 30–40 s video until he decides.

@@ -8,6 +8,9 @@
 >   **From 23 Dec the backlog is empty** — see LEARNINGS for what fills the 09:00 slot (Bidhan to decide; until then, post only the new video).
 > 004's old TikTok draft (Metricool 446143566) stays a draft — never publish it (004 has its own 22 Dec post).
 
+> **WHAT IF? POV (Bidhan 2026-12-12):** one test POV made (pov001, Jupiter, posts Wed 16 Dec). Make NO more POVs until its numbers are in and Bidhan
+> decides (LEARNINGS ACTION: compare ~2–3 days after posting and report to him). Daily runs keep making the normal 30–40 s video.
+
 > **NUANCE LABS SCRAPPED (Bidhan, 2026-12-12: "sound is all over the place, sync issues… scrap this idea completely").** Keep the ElevenLabs two-voice model.
 > Never use Nuance personas or tools/orbit_studio.py again unless Bidhan asks.
 
