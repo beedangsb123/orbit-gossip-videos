@@ -316,3 +316,23 @@
 - How On Earth IG handle: Metricool's How On Earth brand is connected to Instagram **howonearth2026**, so @howonearth2026 (PLAYBOOK) is right.
 - Correction (Bidhan, 2026-12-12): How On Earth's Instagram is now **@thehowonearth** (renamed; Metricool still shows the old username). PLAYBOOK updated; use
   @thehowonearth for every future Instagram cross-promo.
+
+## 015 — 2026-12-12 (made early in Bidhan's live chat, ~13:00 Sydney) — Space Scandals: "STILL MONDAY" — a day on Venus is longer than its year
+- **NEXT DAILY RUN (2026-12-12 ~15:53 Sydney and later): 015 is already made and scheduled for Sun 13 Dec. Make 016 and schedule it for MON 14 Dec**
+  (016 = the challenger: IG + YT + FB all at 09:00 Sydney, slot C; TikTok new video still 13:00 Sydney; the 09:00 TikTok slot is taken by the backlog).
+  Never schedule a second main video on Sun 13 Dec.
+- Format (new): birthday/calendar scandal — real Mariner 10 Venus + "1 DAY > 1 YEAR?!" at 0.0 s, SPACE SCANDALS banner 0.45 s, VENUS chip 0.55 s, spin arrow
+  around the planet, then a mini orbit (real SDO Sun) on "around the Sun"; DAY vs YEAR bars + ILLEGAL stamp with police lights; real Magellan radar globe spinning +
+  0->243 EARTH DAYS, then orbit + 0->225; party hat on Venus + birthday cake + "TODAY: MONDAY (still)" page; backwards spin arrow -> drawn Venus dawn with the real Sun
+  rising on the W side ("SUNRISE: WEST"); DRAMA magazine card + sunglasses; radar Venus + thermometer + 0->872°F + 467°C + melting Pb bar; VISITOR REVIEW card with
+  red X rows + 1 star + HARD PASS stamp; TOMORROW drawn volcano "BIGGEST VOLCANO?!"; loop back to the hook + MONDAY page.
+- Voices Jessica (F, cgSgspJ2msm6clMCkdW9) + Eric (M, cjVigY5qzO86Huf0OWal, smooth American) — new pair; eleven_v4, stability 0.0, 559 spoken chars (675 sent),
+  9 lines, tempo 1.05 (raw 40.35 s -> 38.46 s), tag_lead 0.3, tail 0.08.
+- Repeatable number: 243 vs 225. Loop: "Meanwhile, Venus? Still on Monday." End promise: "Tomorrow on Space Scandals: the biggest volcano in the solar system." (Olympus Mons, Mars)
+- 39.96 s (incl. 1.5 s end card), 26.5 MB, check_edges PASS (21/21). videos/015-venus-still-monday.mp4 (pipeline/render_015.py, videos/015-script.json).
+- Images (public domain): PIA23791 Venus (NASA/JPL-Caltech, Mariner 10, enhanced colour half); PIA00104 Venus radar globe (NASA/JPL, Magellan); PIA26681 Sun (NASA/SDO).
+- Facts: NASA Science "Venus: Facts" (day = 243 Earth days, longer than a Venus year of 225 Earth days; spins backward so the Sun rises in the west; surface ~872°F / 467°C,
+  hot enough to melt lead; sunrise to sunset 117 Earth days — not used).
+- Scheduled Sun 13 Dec 2026: Instagram 11:00 Sydney (Sat 7 pm ET) 464757917; YouTube 11:00 464757927; Facebook 13:00 (Sat 9 pm ET) 464757942; TikTok 13:00 464757954.
+  No cross-promotion (last 2026-12-12). Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits left after 015: 18,632 (18,902 before; 270 charged -> the 941 drop on 014 was mostly How On Earth). Fair share 18,902 / 9 days / 2 = ~1,050/day.

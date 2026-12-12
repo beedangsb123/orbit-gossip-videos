@@ -300,8 +300,8 @@
 - Credits: 941 dropped for 612 sent (previous v4 videos: ~260 for ~650 sent). Either How On Earth generated at the same time or Alice/Brian v4 billed differently.
 - Rendering note: Poppins has no ♪ / 𝄢 / ♭ glyphs (they render as boxes) — draw music symbols instead (render_014.py staff()).
 - ACTION: next run (015), record 013 (1st on final slots) and 014 IG/FB views + IG skip/avg watch; YT daily views 8–11 Dec.
-- ACTION: next run (015), compare the ElevenLabs credit drop with the chars sent (is v4 billing ~1.5x?); if one video costs > 400, switch to eleven_v4_turbo or shorten.
-- ACTION: next run (015), verify the promised teaser "the planet where a day beats a year" (NASA Science Venus: rotation ~243 Earth days > orbit ~225 Earth days; spins backwards).
+- DONE (2026-12-12: 015 cost 270 for 675 sent -> v4 bills ~0.4/char; 014's 941 drop was How On Earth too) next run (015), compare the ElevenLabs credit drop with the chars sent (is v4 billing ~1.5x?); if one video costs > 400, switch to eleven_v4_turbo or shorten.
+- DONE (2026-12-12: NASA Science Venus facts — 243 vs 225 Earth days, Sun rises in the west, 872°F) next run (015), verify the promised teaser "the planet where a day beats a year" (NASA Science Venus: rotation ~243 Earth days > orbit ~225 Earth days; spins backwards).
 - NUANCE LABS (2026-12-11, Bidhan connected nuancelabs.ai, key kept out of the repo): API = live LiveKit video calls with stock personas only (sam, sonia, mira;
   Emma is reserved for Nuance's app, no Nora). Persona paraphrases lines, API video is watermarked; beta = 10 credits/UTC day, 1 call at a time. The cloud workspace
   can't carry the WebRTC media (pipeline/nuance_rec.py timed out; that failed call still cost 1 credit). Built tools/orbit_studio.py for Bidhan to run on his own
@@ -309,3 +309,5 @@
 - 2026-12-12: Nuance Labs scrapped by Bidhan after the video-call sample (sound/sync/excitement not good enough). Stay on ElevenLabs.
 - 2026-12-12: TikTok RESUMED — 2 posts/day (new video 13:00 Sydney, backlog 09:00 Sydney through 22 Dec). Track TikTok views per post from now on (Metricool TikTok
   posts connector). ACTION (by 2026-12-21): ask Bidhan what fills the 09:00 TikTok slot from 23 Dec (options: a 2nd new short each day; or pause to 1/day).
+- ACTION: next run (016 for Mon 14 Dec), record 013 (1st on final slots), 014 and 015 IG/FB views + IG skip/avg watch, plus the first TikTok views (014 12 Dec, 013 13 Dec).
+- ACTION: next run, verify the promised teaser "the biggest volcano in the solar system" (NASA Science Olympus Mons: ~16 mi / 25 km high, ~2.5x Everest; ~Arizona-sized base).
