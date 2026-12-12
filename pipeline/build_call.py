@@ -8,7 +8,7 @@ render_014call.py, voice cleaned (high-pass, presence EQ, compression, loudness 
 import json, os, sys, subprocess, math
 import numpy as np, soundfile as sf
 P = os.path.dirname(os.path.abspath(__file__))
-SW, SM, LW, LM, OUT = sys.argv[1:6]
+SW, LW, SM, LM, OUT = sys.argv[1:6]
 SR = 48000; FPS = 30; END = 1.5
 TILE = {"F": (20, 1200, 515, 440), "M": (545, 1200, 515, 440)}
 SC = json.load(open("script_call.json"))
@@ -59,9 +59,16 @@ for n, (who, k) in enumerate(SC["order"]):
     a0, a1 = st - 0.05, en + 0.2 + pause
     spoken, cap = SC[who][k]
     words = None; T = R["turns"]
-    if T and k < len(T) and T[k]["words"]:
-        w0 = T[k]["words"][0]["start"]
-        words = [[w["text"], round(st - a0 + w["start"] - w0, 3), round(st - a0 + w["end"] - w0, 3)] for w in T[k]["words"]]
+    if T:   # Nuance's timed words for this line (one turn may hold every line): those starting between this send and the next
+        tw = [w for turn in T for w in turn["words"] if ln["send"] <= w["start"] < nxt]
+        ws = spoken.split()
+        if tw:
+            w0 = tw[0]["start"]; nT = len(tw)
+            # script words onto Nuance's word times (counts can differ, e.g. "B-flat" vs "B flat"): proportional index map
+            words = []
+            for j, x in enumerate(ws):
+                q = min(nT - 1, round(j * (nT - 1) / max(1, len(ws) - 1))); w = tw[q]
+                words.append([x, round(st - a0 + w["start"] - w0, 3), round(st - a0 + w["end"] - w0, 3)])
     if not words:
         ws = spoken.split(); wl = [len(x) + 1.5 for x in ws]; tot = sum(wl); t = st - a0; words = []
         for x, l in zip(ws, wl):

@@ -2242,7 +2242,9 @@ def s1(c, t, d):   # M Black holes eat stuff! Since when do they do karaoke?
         black_hole(c, 470, 760, 120, t)
         mic(c, 640, 700, 0.9, ang=0.5)
         notes(c, 700, 720, t, n=4)
-        sticker(c, "KARAOKE?!", W / 2, 1220, 110, tt, bg=YELLOW, fg=INK, outline=PINK, ang=0.04)
+        TCA = wt(1, "cartoon", None)
+        if TCA is None or t < TCA - 0.1: sticker(c, "KARAOKE?!", W / 2, 1220, 110, tt, bg=YELLOW, fg=INK, outline=PINK, ang=0.04)
+        else: sticker(c, "CARTOON?!", W / 2, 1220, 110, t - TCA + 0.1, bg=YELLOW, fg=INK, outline=PINK, ang=-0.05)
 
 
 def s2(c, t, d):   # F Its outbursts send ripples through the hot gas around it.
@@ -2336,7 +2338,8 @@ def s6(c, t, d):   # F Way too deep for us. So NASA cranked it up fifty-seven oc
 
 
 def s7(c, t, d):   # M Deepest voice in the universe, and nobody can hear it. Relatable.
-    TN = wt(7, "nobody", 1.97); TR = wt(7, "relatable", 3.58)
+    TN = wt(7, "nobody", 1.97); TR = wt(7, "relatable", None); ROAST = TR is None
+    if ROAST: TR = wt(7, "real", 3.58)
     background(c, t)
     stage(c, t, k=1.0)
     black_hole(c, W / 2, 680, 120, t)
@@ -2351,7 +2354,7 @@ def s7(c, t, d):   # M Deepest voice in the universe, and nobody can hear it. Re
         cricket(c, 300, 920, 0.9, t); cricket(c, 790, 1030, 0.8, t + 1)
         if (t * 3) % 1 < 0.6: text(c, "chirp", 360, 860, 40, col=WHITE, stroke=6)
         if t < TR - 0.1: sticker(c, "NOBODY CAN HEAR IT", W / 2, 1290, 84, t - TN + 0.1, bg=INK, fg=YELLOW, outline=PINK, ang=0.03)
-        else: stamp(c, "RELATABLE.", W / 2, 1270, t - TR + 0.1, col=PINK, size=110, ang=-0.1)
+        else: stamp(c, "ROASTED" if ROAST else "RELATABLE.", W / 2, 1270, t - TR + 0.1, col=RED if ROAST else PINK, size=110, ang=-0.1)
 
 
 def s8(c, t, d):   # F Tomorrow on Space Scandals: the planet where a day beats a year. Meanwhile, Perseus? Still humming.
@@ -2470,14 +2473,7 @@ def frame(c, gt, surf):
 
 
 def roast(c, i, t):
-    """Mira teasing Sonia (the illustrated host, left tile) — pops sit over the screen's lower edge, above Sonia's tile"""
-    T = wt(i, "cartoon", None) if i == 1 else None
-    if T is not None and t > T - 0.1:
-        sticker(c, "CARTOON?!", 300, 1150, 84, t - T + 0.1, bg=YELLOW, fg=INK, outline=PINK, ang=-0.05, maxw=520)
-        arrow(c, 300, 1205, 220, 1300, col=YELLOW, w=14, k=ease((t - T) / 0.25))
-    T = wt(i, "real", None) if i == 7 else None
-    if T is not None and t > T - 0.1:
-        stamp(c, "ROASTED", 290, 1150, t - T + 0.1, col=RED, size=96, ang=-0.12)
+    """Sonia's comeback pops over the screen's lower edge, above her tile (CARTOON?! and ROASTED live in the scenes)"""
     T = wt(i, "rude", None) if i == 8 else None
     if T is not None and t > T - 0.1 and t < T + 1.6:
         sticker(c, "RUDE!", 290, 1150, 96, t - T + 0.1, bg=PINK, ang=0.05, maxw=400)
