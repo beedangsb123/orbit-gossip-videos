@@ -336,3 +336,28 @@
 - Scheduled Sun 13 Dec 2026: Instagram 11:00 Sydney (Sat 7 pm ET) 464757917; YouTube 11:00 464757927; Facebook 13:00 (Sat 9 pm ET) 464757942; TikTok 13:00 464757954.
   No cross-promotion (last 2026-12-12). Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - ElevenLabs credits left after 015: 18,632 (18,902 before; 270 charged -> the 941 drop on 014 was mostly How On Earth). Fair share 18,902 / 9 days / 2 = ~1,050/day.
+
+## 016 — 2026-12-12 — Space Scandals: "TALE OF THE TAPE" — Olympus Mons, the biggest volcano in the solar system, is three Everests tall
+- Format (new): size face-off / tale of the tape vs Mount Everest — real Viking Olympus Mons mosaic full frame + "3 EVERESTS TALL?!" at 0.0 s, pulsing ring 0.25 s,
+  SPACE SCANDALS banner 0.45 s, OLYMPUS MONS chip 0.55 s, Mars globe + MARS chip on "Mars", 3 stacked drawn Everests + "3×" burst on "three"; Everest stack vs
+  Olympus profile + "ON MARS?!"; colour MOC image + 0->16 MILES TALL + ≈26 KM; Arizona outline drawn over the real volcano + "585 KM / 364 MI WIDE" + WIDER THAN ARIZONA;
+  NOT A MOUNTAIN stamp -> NEW ADDRESS / ZIP 00001 label; zoom into the real scarp + CLIFFS arrow + ALMOST 4 MILES HIGH / UP TO 6 KM; sad crying Everest walks home;
+  Mars + sliding plates crossed out (NO MOVING PLATES) -> lava layers piling over a HOT SPOT + ONE SPOT pin; MOVING box crossed out -> apartment floors stacking on the
+  summit (+N FLOORS); TOMORROW + drawn hazy moon with rain "IT RAINS METHANE?!"; loop back to the hook + 3 Everests. No spoken intro.
+- Voices Riley (F, 99Hm6N8psCBzc1JwEVR2) + Liam (M, TX3LPaxmHKxFdv7VOQHJ) — new pair; eleven_v4, stability 0.0, 511 spoken chars (627 sent), 9 lines, nothing dropped,
+  tempo 1.0 (raw 36.05 s), tag_lead 0.3, tail 0.08. FIRST video with pipeline/voice_polish.py (EQ + compression + level-matched lines; mux loudnorm -14 LUFS) after
+  Bidhan's live note about uneven/unclear voices.
+- Repeatable number: three Everests. Loop: "Meanwhile, Olympus Mons? Still three Everests tall." -> hook "3 EVERESTS TALL?!".
+  End promise (same line): "Tomorrow on Space Scandals: the moon where it rains methane." (Titan — verify in the 017 run).
+- 37.57 s (incl. 1.5 s end card), 24.4 MB, check_edges PASS (20/20). videos/016-olympus-mons-three-everests.mp4 (pipeline/render_016.py, videos/016-script.json).
+  Music audio2 default +3, 112 bpm. Rendered in 4 parallel chunks + concat.
+- Images (public domain): PIA00300 Olympus Mons Viking mosaic (NASA/JPL/USGS); PIA00993 Olympus Mons in colour (NASA/JPL/Malin Space Science Systems, MGS MOC);
+  PIA00407 Mars global view (NASA/JPL/USGS, Viking). Everest peaks, profile, Arizona outline, ZIP label, plates, lava layers, floors, house, moving box, moon = drawn.
+- Facts: NASA PIA03763 "Olympus Mons Lava Flows" (stands 26 km above the plains, three times taller than Mt. Everest, tallest volcano in the solar system, wider (585 km)
+  than Arizona); NASA/JPL PIA00300 caption (27 km high, >600 km base, scarp up to 6 km high, caldera 3 km deep / 25 km across — not used); NASA Science "Mars in a Minute:
+  How did Mars get such enormous mountains?" (no tectonic plates moving over hotspots like Hawaii -> one huge volcano; lower gravity).
+- Scheduled Mon 14 Dec 2026 (CHALLENGER slot C): Instagram 09:00 Sydney (Sun 13 Dec 5 pm ET / 2 pm PT) 464848399; YouTube 09:00 464848416; Facebook 09:00 464848428;
+  TikTok 13:00 Sydney (Sun 9 pm ET) 464848439 (09:00 TikTok = backlog 011). No cross-promotion (last 2026-12-11; next no earlier than ~2026-12-15).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits left after 016: 17,924 (18,175 before; 251 charged). Fair share 18,175 / 9 days / 2 = ~1,010/day -> inside.
+- NEXT RUN (017): Tue 15 Dec — back to final slots (IG + YT 11:00, FB 13:00, TikTok 13:00 Sydney).

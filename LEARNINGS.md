@@ -308,6 +308,26 @@
   computer (local key server + browser recorder; Sonia = answering host, Mira = curious one). Any video with these AI people needs the platforms' AI labels ON.
 - 2026-12-12: Nuance Labs scrapped by Bidhan after the video-call sample (sound/sync/excitement not good enough). Stay on ElevenLabs.
 - 2026-12-12: TikTok RESUMED — 2 posts/day (new video 13:00 Sydney, backlog 09:00 Sydney through 22 Dec). Track TikTok views per post from now on (Metricool TikTok
-  posts connector). ACTION (by 2026-12-21): ask Bidhan what fills the 09:00 TikTok slot from 23 Dec (options: a 2nd new short each day; or pause to 1/day).
-- ACTION: next run (016 for Mon 14 Dec), record 013 (1st on final slots), 014 and 015 IG/FB views + IG skip/avg watch, plus the first TikTok views (014 12 Dec, 013 13 Dec).
-- ACTION: next run, verify the promised teaser "the biggest volcano in the solar system" (NASA Science Olympus Mons: ~16 mi / 25 km high, ~2.5x Everest; ~Arizona-sized base).
+  posts connector). ACTION (by 2026-12-21): ask Bidhan what fills the 09:00 TikTok slot from 23 Dec (options: a 2nd new short each day; or pause to 1/day). ASKED in the 016 run message (2026-12-12) — waiting for his answer; until then post only the new video from 23 Dec.
+- DONE (2026-12-12: 013 IG 53 / FB 163; 014 + 015 too young — 014 ~5 h, 015 posts 13 Dec; TikTok 014 published, no analytics row yet -> carried to next run) next run (016 for Mon 14 Dec), record 013 (1st on final slots), 014 and 015 IG/FB views + IG skip/avg watch, plus the first TikTok views (014 12 Dec, 013 13 Dec).
+- DONE (2026-12-12: NASA PIA03763 caption — 26 km above the plains, three times taller than Everest, 585 km wide, wider than Arizona; PIA00300 — scarp up to 6 km) next run, verify the promised teaser "the biggest volcano in the solar system" (NASA Science Olympus Mons: ~16 mi / 25 km high, ~2.5x Everest; ~Arizona-sized base).
+
+## 2026-12-12 (run for 016)
+- All posts of 013 (IG/FB/YT), 014 (IG Dg0-XmkAG_f, FB 2393622794749077, YT a1uA2E158so, TikTok 7718239528682523910) PUBLISHED. 015 + TikTok backlog PENDING as scheduled. No failed posts.
+- Slot table (Metricool; IG views (reach) / avg watch (share of length) / view rate / skip; FB views / avg watch):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 013 Geminids (40 s) | IG+YT A 11:00 / FB B 13:00 (1st on final slots) | **53 (46) / 6.7 s (17 %) / 42 % / 58 %** (~40 h) | 163 / 6 s | — |
+  | 014 Black hole sings (39 s) | IG+YT A / FB B | (5 h old — next run) | (next run) | — |
+  Followers: FB Page 34 (FBEV17, flat 9–11 Dec); IG 0 (IGEV01); YT subs 16 (YTEV01 11 Dec; 15 -> 16). YT channel views (YTEV02): 1,473 (7 Dec), 1,032 (8 Dec); 9–11 Dec not in yet.
+  TikTok (TKPO): only 001–003 rows (2–3 views each, Nov); 014's TikTok (published 12 Dec 13:30) has no row yet.
+- 013 was the WORST IG hook since 010 (skip 58 %): frame 0 = a night-sky photo with faint meteors — small, dark subject. Hooks that worked (011 diamonds 36 % skip,
+  012 hexagon 36 %) had ONE big bright object filling the frame. 016 uses the full-frame Viking Olympus Mons + "3 EVERESTS TALL?!" -> compare skip next run.
+- Views-ceiling verdict: still NOT beaten (IG 53–325, FB ~160–220, YT 1–1.5k channel views/day). One IG breakout (011) in 10 short videos.
+- VOICE QUALITY (Bidhan 2026-12-12, live: "some voices are crispier and some seem downgraded or unclear… doesn't seem professional"; "no need to change what's already
+  made"): line levels in 016 varied by 5 dB (-15.2 to -20.4 dBFS speech RMS) and there was no EQ at all. NEW pipeline/voice_polish.py (run after tts_el.py, before audio2.py):
+  same broadcast chain on every line (HPF 85 Hz, -2 dB @220, +3.5 dB @3.8 kHz, +1.5 dB @9 kHz, 3:1 comp) + every line matched to -20 dBFS speech RMS; final mux with
+  loudnorm I=-14. 016 is the first video with it. Old videos left as made (Bidhan).
+- ACTION: next run, record 014 + 015 (IG/FB/YT) and 016 (challenger slot C) + first TikTok views (014, 013); compare 016's IG skip vs 013.
+- ACTION: next run, verify the promised teaser "the moon where it rains methane" (Titan: NASA Science Titan — methane rain, lakes/seas of liquid methane/ethane; Cassini/Huygens).
+- ACTION (every run): run pipeline/voice_polish.py; if Bidhan still hears a voice as "unclear", drop that voice from the rotation (log which one).
