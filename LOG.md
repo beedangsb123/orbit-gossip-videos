@@ -304,3 +304,13 @@
   Next one no earlier than ~2026-12-15.
 - ElevenLabs credits left after 014: 18,902 (19,843 before; 941 drop although only 612 chars were sent — v4 dialogue may bill more than the text length, or How On Earth
   generated at the same time; check next run). Fair share 19,843 / 10 days / 2 = ~990/day -> inside, but above the 400/video cap if all of it was ours.
+
+## 2026-12-12 — TikTok resumed + backlog queue (no new video in this session)
+- Bidhan: TikTok works again; post every video not yet on TikTok plus the new one, 2 TikToks a day at different times. Checked Metricool: 001–003 PUBLISHED on TikTok
+  (Nov); 004 only an old DRAFT (446143566, left as draft); 005–014 never on TikTok.
+- Scheduled single-network TikTok posts (Metricool ids): 014 Sat 12 Dec 13:30 Sydney 464746810; 013 Sun 13 Dec 09:00 464746820 (before Geminids peak night);
+  011 Mon 14 Dec 09:00 464746833; 009 Tue 15 464746849; 012 Wed 16 464746870; 010 Thu 17 464746885; 008 Fri 18 464746899; 007 Sat 19 464746918;
+  006-short Sun 20 464746939; 005 Mon 21 464746958; 004 Tue 22 464746973 (all 09:00 Sydney = 5 pm ET previous day). New videos go on TikTok at 13:00 Sydney.
+- Nuance Labs experiment (11–12 Dec): two samples made (samples/014-nuance-sample-sonia-mira.mp4, samples/014-call-sample-sonia-mira.mp4) — Bidhan rejected
+  ("sound all over the place, sync, excitement") and scrapped the idea. Nuance used 3 of its free daily credits in total; no money spent. Local key copy deleted.
+- How On Earth IG handle: Metricool's How On Earth brand is connected to Instagram **howonearth2026**, so @howonearth2026 (PLAYBOOK) is right.

@@ -306,3 +306,6 @@
   Emma is reserved for Nuance's app, no Nora). Persona paraphrases lines, API video is watermarked; beta = 10 credits/UTC day, 1 call at a time. The cloud workspace
   can't carry the WebRTC media (pipeline/nuance_rec.py timed out; that failed call still cost 1 credit). Built tools/orbit_studio.py for Bidhan to run on his own
   computer (local key server + browser recorder; Sonia = answering host, Mira = curious one). Any video with these AI people needs the platforms' AI labels ON.
+- 2026-12-12: Nuance Labs scrapped by Bidhan after the video-call sample (sound/sync/excitement not good enough). Stay on ElevenLabs.
+- 2026-12-12: TikTok RESUMED — 2 posts/day (new video 13:00 Sydney, backlog 09:00 Sydney through 22 Dec). Track TikTok views per post from now on (Metricool TikTok
+  posts connector). ACTION (by 2026-12-21): ask Bidhan what fills the 09:00 TikTok slot from 23 Dec (options: a 2nd new short each day; or pause to 1/day).

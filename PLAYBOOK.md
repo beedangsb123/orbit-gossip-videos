@@ -1,9 +1,15 @@
 # Orbit Gossip — PLAYBOOK (read fully every run, follow exactly)
 
-> **TIKTOK PAUSED (Bidhan, 2026-11-29): "pause everything in tiktok now… let me solve it first."** Until Bidhan says to
-> resume, do NOT schedule, post, comment or cross-promote on TikTok — schedule only Instagram, Facebook and YouTube (3 posts).
-> 004's TikTok post (Metricool 446143566, was 446102559) was turned into a DRAFT, not published. Still report TikTok stats if
-> Metricool has any. Also: orbitgossip@gmail.com is NOT the TikTok login (it starts a new account) — real login unknown.
+> **TIKTOK RESUMED (Bidhan, 2026-12-12: "i can access it now… 2 videos everyday in tiktok at different times").** TikTok (@orbit.gossip,
+> connected in Metricool brand 8377975) gets **2 posts a day**:
+> - **13:00 Sydney (9 pm ET): the day's NEW video** — every daily run schedules it on TikTok too (with IG/YT 11:00, FB 13:00). Short caption + #fyp, tiktokData.title, AI label off.
+> - **09:00 Sydney (5 pm ET): one OLDER video never posted on TikTok.** Backlog queue scheduled 2026-12-12 (Metricool ids in LOG): 13 Dec 013, 14 Dec 011, 15 Dec 009,
+>   16 Dec 012, 17 Dec 010, 18 Dec 008, 19 Dec 007, 20 Dec 006-short, 21 Dec 005, 22 Dec 004. (014 went out 12 Dec 13:30; 001–003 were posted in Nov.)
+>   **From 23 Dec the backlog is empty** — see LEARNINGS for what fills the 09:00 slot (Bidhan to decide; until then, post only the new video).
+> 004's old TikTok draft (Metricool 446143566) stays a draft — never publish it (004 has its own 22 Dec post).
+
+> **NUANCE LABS SCRAPPED (Bidhan, 2026-12-12: "sound is all over the place, sync issues… scrap this idea completely").** Keep the ElevenLabs two-voice model.
+> Never use Nuance personas or tools/orbit_studio.py again unless Bidhan asks.
 
 > **VIEWS-CEILING RULES (Bidhan 2026-12-01: "videos getting stuck at 309… change the rules if need be") — these OVERRIDE older length rules below:**
 > - Length **30–40 s total** incl. a **1.5 s** end card (was 50–60 s). Script **~450–550 spoken characters**, 7–9 lines; cut setup/intro lines, never the payoff.
