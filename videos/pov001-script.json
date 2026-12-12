@@ -1,0 +1,123 @@
+{
+ "voices": {
+  "F": {
+   "el": "XrExE9yKIg1WjnnlVkGX",
+   "name": "Matilda"
+  },
+  "M": {
+   "el": "iP95p4xoKVk53GoZ742B",
+   "name": "Chris"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.08,
+ "tempo": 1.0,
+ "tag_lead": 0.3,
+ "lines": [
+  [
+   "What if you jumped into Jupiter? Good news: NASA already tried it.",
+   "WHAT IF you JUMPED into JUPITER? GOOD NEWS: NASA ALREADY TRIED IT.",
+   "F",
+   "excited"
+  ],
+  [
+   "Someone actually jumped?!",
+   "SOMEONE ACTUALLY JUMPED?!",
+   "M",
+   "surprised"
+  ],
+  [
+   "In nineteen ninety-five, the Galileo probe dove in at a hundred and six thousand miles per hour. So that's your speed.",
+   "In NINETEEN NINETY-FIVE, the GALILEO PROBE DOVE IN at a HUNDRED and SIX THOUSAND MILES PER HOUR. So that's YOUR SPEED.",
+   "F",
+   "playful"
+  ],
+  [
+   "Cool. Very cool. So where do I land?",
+   "COOL. VERY COOL. So WHERE do I LAND?",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "You don't. Jupiter has no solid surface. Just clouds, all the way down.",
+   "You DON'T. JUPITER has NO SOLID SURFACE. Just CLOUDS, ALL the WAY DOWN.",
+   "F",
+   "mischievous"
+  ],
+  [
+   "So I'm skydiving forever. Love that for me.",
+   "So I'm SKYDIVING FOREVER. LOVE that for ME.",
+   "M",
+   "laughs"
+  ],
+  [
+   "First, the air hits you so hard it glows almost three times hotter than the surface of the Sun.",
+   "FIRST, the AIR HITS you SO HARD it GLOWS ALMOST THREE TIMES HOTTER than the SURFACE of the SUN.",
+   "F",
+   "excited"
+  ],
+  [
+   "Sunscreen is not gonna cover that.",
+   "SUNSCREEN is NOT gonna COVER that.",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "Then your parachute pops, and you weigh about two point four times more than on Earth.",
+   "Then your PARACHUTE POPS, and you WEIGH about TWO POINT FOUR TIMES MORE than on EARTH.",
+   "F",
+   "playful"
+  ],
+  [
+   "Great. I'm falling AND I gained weight.",
+   "GREAT. I'm FALLING AND I GAINED WEIGHT.",
+   "M",
+   "sighs"
+  ],
+  [
+   "Winds hit half a mile per second. And look over there: a storm wider than the whole Earth.",
+   "WINDS hit HALF a MILE PER SECOND. And LOOK over THERE: a STORM WIDER than the WHOLE EARTH.",
+   "F",
+   "curious"
+  ],
+  [
+   "Jupiter does not do anything small, huh?",
+   "JUPITER does NOT do ANYTHING SMALL, huh?",
+   "M",
+   "surprised"
+  ],
+  [
+   "Fifty-eight minutes in, about a hundred and twelve miles down, the pressure is twenty-three times Earth's. Galileo's radio goes silent.",
+   "FIFTY-EIGHT MINUTES in, about a HUNDRED and TWELVE MILES DOWN, the PRESSURE is TWENTY-THREE TIMES EARTH'S. GALILEO'S RADIO goes SILENT.",
+   "F",
+   "whispers"
+  ],
+  [
+   "Rest in peace, little buddy.",
+   "REST in PEACE, LITTLE BUDDY.",
+   "M",
+   "sighs"
+  ],
+  [
+   "And deeper down, hydrogen gets squeezed into an ocean of liquid metal.",
+   "And DEEPER DOWN, HYDROGEN gets SQUEEZED into an OCEAN of LIQUID METAL.",
+   "F",
+   "mischievous"
+  ],
+  [
+   "An ocean of metal. I'm not even surprised anymore.",
+   "An OCEAN of METAL. I'm NOT EVEN SURPRISED ANYMORE.",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "What if, on Orbit Gossip. Meanwhile, Galileo? He's part of Jupiter now.",
+   "WHAT IF, on ORBIT GOSSIP. MEANWHILE, GALILEO? He's PART of JUPITER NOW.",
+   "F",
+   "playful"
+  ]
+ ]
+}
