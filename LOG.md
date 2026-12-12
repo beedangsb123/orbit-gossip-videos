@@ -361,3 +361,24 @@
   Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - ElevenLabs credits left after 016: 17,924 (18,175 before; 251 charged). Fair share 18,175 / 9 days / 2 = ~1,010/day -> inside.
 - NEXT RUN (017): Tue 15 Dec — back to final slots (IG + YT 11:00, FB 13:00, TikTok 13:00 Sydney).
+
+## WHAT IF? POV #1 — 2026-12-12 (Bidhan live request) — "What if you jumped into Jupiter?" (79 s format test)
+- Bidhan sent a reference (a ~110 s Nepali POV: a cartoon character jumps through the Earth, big depth/speed/time counters, ring-tunnel shots) and asked for "what if… POV,
+  even 1–2 minutes, add your own spice… just try once". Kept it space (not Earth) so it doesn't overlap How On Earth.
+- Format: WHAT IF? · POV banner; frame 0 = real Juno Jupiter + astronaut on a diving board + "JUMP INTO JUPITER?!"; NASA Galileo probe descent art; probe fireball onto the
+  globe + 0->106,000 MPH; original cartoon astronaut falling through a Jupiter-coloured ring tunnel with a mission HUD (DEPTH / SPEED / HEAT / TIME); NO SOLID SURFACE stamp
+  over real Juno clouds; heat glow 0->28,832°F (16,000°C) + Sun; SPF 50 "NOPE"; parachute POP + speed drops + ×2.4 weight scale; wind streaks; zoom into the real Great Red
+  Spot; Jupiter vs tiny Earth (11× wider); 58:00 MIN / 112 MI / 23× pressure + radio bars to NO SIGNAL; R.I.P. little buddy (probe art); H atoms squeezed -> liquid metal
+  ocean; WHAT IF? ON ORBIT GOSSIP; loop to the hook "PART OF JUPITER NOW".
+- Voices Matilda (F, mission control) + Chris (M, the one falling) — new pair; eleven_v4, stability 0.0, 1,097 spoken chars (1,300 sent), 17 lines, tempo 1.0, tail 0.08;
+  voice_polish.py. 79.27 s (incl. 1.5 s end card), 52.4 MB, check_edges PASS (41/41; first pass failed in the dark deep-tunnel section -> lighter colours + drifting specks).
+  videos/pov001-what-if-you-jumped-into-jupiter.mp4 (pipeline/render_pov001.py, videos/pov001-script.json). Music audio2 default +3, 112 bpm.
+- Images: Jupiter PIA22946 "Jupiter Marble" + PIA21984 "Intricate Clouds of Jupiter" (NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill, CC BY); Galileo probe descent artwork
+  ARC-1989-AC89-0146-2 (NASA Ames); Sun PIA26681 (NASA/SDO). Astronaut, tunnel, HUD, scale, radio, metal ocean, Earth dot = drawn. (Skipped PIA21775/PIA26077: CC NC licences.)
+- Facts: NASA Science "Galileo Jupiter Atmospheric Probe" (7 Dec 1995; 106,000 mph / 170,590 km/h; 28,832°F / 16,000°C; data for 58 min; transmitter failed ~112 mi / 180 km
+  down at 22.7 atm; winds ~640 m/s ≈ half a mile per second); NASA Science FAQ "What was the Galileo probe…" (parachutes; vaporized by the heat hours later); NASA "What is
+  Jupiter? (Grades 5–8)" (≈2.4× Earth gravity at the cloud tops; ocean of liquid metallic hydrogen; Great Red Spot wider than Earth); NASA Science "Jupiter Facts" (no true
+  surface; 11× wider than Earth). Sun's surface ≈10,000°F (5,500°C) -> 28,832°F ≈ 2.9× ("almost three times").
+- Scheduled WED 16 DEC 2026 (final slots): Instagram 11:00 Sydney (Tue 15 Dec 7 pm ET) 464855357; YouTube 11:00 464855421; Facebook 13:00 (Tue 9 pm ET) 464855487;
+  TikTok 13:00 464855562. Next daily run makes 017 for Tue 15 Dec and teases this POV; the run after schedules for Thu 17 Dec.
+- ElevenLabs credits left: 17,404 (17,924 before; 520 charged — over the 400/video cap, OK'd by Bidhan's 1–2 min request; today's total 771 < fair share ~1,010).

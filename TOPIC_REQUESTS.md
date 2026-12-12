@@ -1,5 +1,9 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
+- SCHEDULE NOTE (2026-12-12): WED 16 DEC is taken by WHAT IF? POV #1 (Jupiter). The 017 run (for Tue 15 Dec) ends with "Tomorrow: what if you jumped into Jupiter?" instead of a new
+  Space Scandals topic; the following run schedules for THU 17 DEC (never a second main video on 16 Dec).
+- Bidhan 2026-12-12 (sent a reference: a 1:50 'what if we dug through the Earth' POV with a cartoon character, depth/speed counters): "do what if like POV… even if it's 1–2 minutes…
+  just try once, if it does well we can make it regular". POV #1 made (Jupiter). More POV ideas if it works: fall into a black hole, land on Venus, swim in Titan's lakes, stand on a neutron star.
 - PROMISED on screen in 016: 017 = "the moon where it rains methane" — Titan (verify with NASA Science Titan: methane rain, liquid methane/ethane lakes; Cassini/Huygens imagery), Space Scandals.
 - DONE in 016 (promised in 015): 016 = "the biggest volcano in the solar system" — Olympus Mons on Mars (verify height vs Everest with NASA Science), Space Scandals.
 - DONE in 015 (promised in 014): 015 = "the planet where a day beats a year" — Venus (day ~243 Earth days > year ~225; verify NASA Science Venus), Space Scandals.

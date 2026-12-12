@@ -331,3 +331,7 @@
 - ACTION: next run, record 014 + 015 (IG/FB/YT) and 016 (challenger slot C) + first TikTok views (014, 013); compare 016's IG skip vs 013.
 - ACTION: next run, verify the promised teaser "the moon where it rains methane" (Titan: NASA Science Titan — methane rain, lakes/seas of liquid methane/ethane; Cassini/Huygens).
 - ACTION (every run): run pipeline/voice_polish.py; if Bidhan still hears a voice as "unclear", drop that voice from the rotation (log which one).
+- WHAT IF? POV format test (Bidhan 2026-12-12, live, reference video: cartoon character falling through the Earth with big depth/speed/time counters, ~110 s): made POV #1
+  "What if you jumped into Jupiter?" (79 s, follows NASA's real Galileo probe) — posts Wed 16 Dec (IG+YT 11:00, FB+TikTok 13:00 Sydney). Spice: two hosts (mission-control
+  gossip host + the panicking co-host who is "you"), real Juno/NASA imagery inserts, mission HUD with counters. ACTION: 2–3 days after 16 Dec, compare POV #1's IG views / skip /
+  avg watch (% of 79 s) and FB/YT/TikTok views with the 30–40 s Space Scandals videos; if clearly better, tell Bidhan and propose 1–2 POVs a week.
