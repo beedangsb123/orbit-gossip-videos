@@ -1,5 +1,6 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
+- Bidhan 2026-12-12: FORMAT idea for an upcoming daily video — "corporate jargon" (object talks like a manager; see PLAYBOOK FUN FIRST). Use within the next few runs; log which video used it.
 - SCHEDULE NOTE (2026-12-12): WED 16 DEC is taken by WHAT IF? POV #1 (Jupiter). The 017 run (for Tue 15 Dec) ends with "Tomorrow: what if you jumped into Jupiter?" instead of a new
   Space Scandals topic; the following run schedules for THU 17 DEC (never a second main video on 16 Dec).
 - Bidhan 2026-12-12 (sent a reference: a 1:50 'what if we dug through the Earth' POV with a cartoon character, depth/speed counters): "do what if like POV… even if it's 1–2 minutes…

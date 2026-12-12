@@ -60,6 +60,9 @@ landmarks, geography or mega-builds here.
   religions or accents; no real public figures.
 - Change the FORMAT every video, keep the brand: tabloid exposé, planet dating profile, "real or fake?", star ratings /
   reviews, red-carpet arrivals, breaking-news desk, "who wore it better", horoscope parody, "press the button" what-if.
+  NEW IDEA (Bidhan 2026-12-12, "one with corporate jargon, that would be fun"): **corporate-jargon format** — the space object talks like a manager
+  (e.g. the Moon "quiet quitting" Earth at 1.5 in/yr, Jupiter "circling back" on Galileo's 58-minute "meeting", Saturn "rightsizing" its rings, a black hole
+  "absorbing headcount"). Use it in an upcoming daily 30–40 s video (facts stay exact; jargon only in the jokes). Not a separate extra video.
 - Recurring series (subscriber conversion — Shorts series convert far better): "Planet Reviews", "Space Scandals",
   "Real or Fake?". Put the series name on screen; at the end promise tomorrow's topic ("Tomorrow: the planet made of
   diamonds. Follow so you don't miss it.") — never ask to subscribe in the first 3 s.
