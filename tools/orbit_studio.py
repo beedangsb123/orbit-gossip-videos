@@ -88,13 +88,13 @@ small{color:#cdbfff}
 [mischievous, leaning in] Its outbursts send ripples through the hot gas around it.
 [playful, proud] B-flat. Fifty-seven octaves below middle C.
 [laughing a little] Way too deep for us. So NASA cranked it up fifty-seven octaves.
-[playful, then smug] Tomorrow on Space Scandals: the planet where a day beats a year. Meanwhile, Perseus? Still humming.</textarea>
+[offended, then laughing it off] Rude! Tomorrow on Space Scandals: the planet where a day beats a year. Meanwhile, Perseus? Still humming.</textarea>
   <button id="b_sonia">Record Sonia</button><video id="v_sonia" autoplay playsinline></video><div class="log" id="l_sonia"></div></div>
  <div class="card"><b>Mira — the curious one</b>
-  <textarea id="t_mira">[shocked, laughing] Black holes eat stuff! Since when do they do karaoke?
+  <textarea id="t_mira">[shocked, laughing] Black holes eat stuff! Since when do they do karaoke? Is this a cartoon thing?
 [teasing, curious] Okay, diva. What note?
 [disbelief, laughing] Fifty-seven?! A piano only has about seven!
-[deadpan, then grinning] Deepest voice in the universe, and nobody can hear it. Relatable.</textarea>
+[deadpan, then grinning] Deepest voice in the universe, and nobody can hear it. Still more real than your face.</textarea>
   <button id="b_mira">Record Mira</button><video id="v_mira" autoplay playsinline></video><div class="log" id="l_mira"></div></div>
 </div></main>
 <script src="https://cdn.jsdelivr.net/npm/livekit-client@2.25.0/dist/livekit-client.umd.js"></script>

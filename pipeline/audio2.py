@@ -223,6 +223,9 @@ for kind, at in ev["events"]:
             for f in ch: addn(at + tt_, brass(f, 1.5 if tt_ > 0.8 else 0.6, 0.11))
             addn(at + tt_, timp(45, 1.2, 0.55))
 if np.any(news): news = news / (np.max(np.abs(news)) + 1e-9) * 0.75
+import os
+if os.environ.get("STEMS"):   # 2026-12-12: separate stems so another mixer can treat the voice (Nuance call sample)
+    np.savez("stems.npz", voice=voice[:int(T * SR)], music=music[:int(T * SR)], sfx=sfx[:int(T * SR)], sr=SR)
 mix = voice + music + 0.6 * sfx + news
 mix = mix[:int(T * SR)]
 mix = mix / np.max(np.abs(mix)) * 0.95
