@@ -1,5 +1,7 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
+- Bidhan 2026-12-12: STORYTELLING format (hooks, drama, suspense, nostalgia, music, voice, emotion) for both channels — research doc: https://claude.ai/artifact/NDMJKkdzyYyCGRxwPnz6xX
+  ("Space Stories" pilot = Voyager 1's 2023–24 rescue, 60–90 s). Like the POV: NOT before the Jupiter POV's numbers are in and Bidhan says go.
 - Bidhan 2026-12-12: FORMAT idea for an upcoming daily video — "corporate jargon" (object talks like a manager; see PLAYBOOK FUN FIRST). Use within the next few runs; log which video used it.
 - SCHEDULE NOTE (2026-12-12): WED 16 DEC is taken by WHAT IF? POV #1 (Jupiter). The 017 run (for Tue 15 Dec) ends with "Tomorrow: what if you jumped into Jupiter?" instead of a new
   Space Scandals topic; the following run schedules for THU 17 DEC (never a second main video on 16 Dec).
