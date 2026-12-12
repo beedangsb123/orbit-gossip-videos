@@ -1,0 +1,17 @@
+{
+ "voices": {"F": {"el": "cgSgspJ2msm6clMCkdW9", "name": "Jessica"}, "M": {"el": "cjVigY5qzO86Huf0OWal", "name": "Eric"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.05, "tag_lead": 0.3,
+ "lines": [
+  ["Venus takes longer to spin once than to go around the Sun.", "VENUS takes LONGER to SPIN ONCE than to go AROUND the SUN.", "F", "excited"],
+  ["So her day is longer than her year? That should be illegal.", "So her DAY is LONGER than her YEAR? That should be ILLEGAL.", "M", "surprised"],
+  ["One spin: two hundred forty-three Earth days. One year: two hundred twenty-five.", "ONE SPIN: TWO HUNDRED FORTY-THREE EARTH DAYS. ONE YEAR: TWO HUNDRED TWENTY-FIVE.", "F", "mischievous"],
+  ["So you'd have a birthday before Monday is even over.", "So you'd have a BIRTHDAY before MONDAY is EVEN OVER.", "M", "sarcastic"],
+  ["And she spins backwards. The Sun rises in the west.", "And she SPINS BACKWARDS. The SUN RISES in the WEST.", "F", "playful"],
+  ["Of course she does. Total drama planet.", "Of course she does. TOTAL DRAMA PLANET.", "M", "laughs"],
+  ["Also, it's nearly nine hundred degrees. Hot enough to melt lead.", "ALSO, it's NEARLY NINE HUNDRED DEGREES. HOT enough to MELT LEAD.", "F", "excited"],
+  ["Long days, hot weather, backwards sunrise. Hard pass.", "LONG DAYS, HOT WEATHER, BACKWARDS SUNRISE. HARD PASS.", "M", "sarcastic"],
+  ["Tomorrow on Space Scandals: the biggest volcano in the solar system. Meanwhile, Venus? Still on Monday.", "TOMORROW on SPACE SCANDALS: the BIGGEST VOLCANO in the SOLAR SYSTEM. MEANWHILE, VENUS? STILL on MONDAY.", "F", "playful"]
+ ]
+}
