@@ -314,3 +314,5 @@
 - Nuance Labs experiment (11–12 Dec): two samples made (samples/014-nuance-sample-sonia-mira.mp4, samples/014-call-sample-sonia-mira.mp4) — Bidhan rejected
   ("sound all over the place, sync, excitement") and scrapped the idea. Nuance used 3 of its free daily credits in total; no money spent. Local key copy deleted.
 - How On Earth IG handle: Metricool's How On Earth brand is connected to Instagram **howonearth2026**, so @howonearth2026 (PLAYBOOK) is right.
+- Correction (Bidhan, 2026-12-12): How On Earth's Instagram is now **@thehowonearth** (renamed; Metricool still shows the old username). PLAYBOOK updated; use
+  @thehowonearth for every future Instagram cross-promo.

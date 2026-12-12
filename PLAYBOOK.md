@@ -46,7 +46,7 @@ landmarks, geography or mega-builds here.
   40,000 characters/month, resets monthly). Keep scripts ~850–1,000 characters (50–60 s videos).
 - Don't spend money, change account settings or run ads without asking.
 - **Cross-promotion (Bidhan 2026-11-26):** occasionally (1–2x/week, not daily) Orbit Gossip promotes How On Earth and
-  vice versa — **same platform only**: Facebook→Facebook Page, Instagram→@howonearth2026, TikTok→@the.how.on.earth,
+  vice versa — **same platform only**: Facebook→Facebook Page, Instagram→**@thehowonearth** (renamed from @howonearth2026 — Bidhan 2026-12-12; the daily task prompt still says the old handle: ignore it), TikTok→@the.how.on.earth,
   YouTube→How On Earth channel. Do it as a pinned/first comment or one line in the caption ("Like Earth's wonders too?
   Follow @…"), never a whole video. Log the date in LOG.md so it stays occasional.
 
