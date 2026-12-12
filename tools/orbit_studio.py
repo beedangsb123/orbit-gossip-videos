@@ -19,7 +19,8 @@ KEY = os.environ.get("NUANCE_API_KEY") or getpass.getpass("Nuance API key (nk_..
 
 PROMPT = ("You are {name}, a co-host of Orbit Gossip, a light-hearted comedy show that gossips about true space facts. "
           "Right now you are in a recording booth reading your script lines for a short video. Whenever you are asked to say a line, "
-          "say exactly that line, word for word, in English, with big, lively, playful gossip-show energy, then stop. "
+          "say exactly that line, word for word, in English, like you are chatting with your best friend on a video call: natural, warm, very expressive face and voice, "
+          "real emotion (laugh, gasp, eye-rolls, smiles), then stop. "
           "Never add greetings, comments, questions or extra words, and never speak unless you are asked to say a line.")
 
 
@@ -46,6 +47,8 @@ class H(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/": return self.send(200, PAGE.encode(), "text/html; charset=utf-8")
         if self.path == "/usage": return self.send(*call("/usage", KEY))
+        if self.path.startswith("/transcript/"):   # timed words, ready shortly after the call ends
+            return self.send(*call("/conversation/" + self.path.split("/")[2] + "/transcript", KEY))
         if self.path.startswith("/nuance/"):   # session-token calls, e.g. /nuance/conversation/{id}/events?after=0
             return self.send(*call(self.path[len("/nuance"):], self.headers.get("X-Session", ""), timeout=40))
         self.send(404, b"{}")
@@ -54,7 +57,7 @@ class H(BaseHTTPRequestHandler):
         b = self.body() or {}
         if self.path == "/token":
             pid, name = b.get("persona", "sonia"), b.get("name", "Sonia")
-            return self.send(*call("/session-tokens", KEY, {"end_user_id": "orbitgossip-studio", "expressiveness": 1.4,
+            return self.send(*call("/session-tokens", KEY, {"end_user_id": "orbitgossip-studio", "expressiveness": 2.0,
                                                             "personality": {"persona_id": pid, "system_prompt": PROMPT.format(name=name)},
                                                             "interface_setup": {"video": {"input": {"camera": False}}}}))
         if self.path.startswith("/nuance/"):
@@ -78,20 +81,20 @@ video{width:100%;aspect-ratio:1;background:#000;border-radius:12px;margin-top:10
 small{color:#cdbfff}
 </style></head><body><main>
 <h1>Orbit Gossip Studio</h1>
-<small>One line per row. Record one persona at a time (your plan allows one call at a time). <span id="usage"></span></small>
+<small>One line per row; [words in brackets] say how to deliver it and are not spoken. Record one persona at a time (your plan allows one call at a time). <span id="usage"></span></small>
 <div class="grid">
  <div class="card"><b>Sonia — answers (the host)</b>
-  <textarea id="t_sonia">This black hole sings. And NASA turned it into sound.
-Its outbursts send ripples through the hot gas around it.
-B-flat. Fifty-seven octaves below middle C.
-Way too deep for us. So NASA cranked it up fifty-seven octaves.
-Tomorrow on Space Scandals: the planet where a day beats a year. Meanwhile, Perseus? Still humming.</textarea>
+  <textarea id="t_sonia">[excited, spilling big news] This black hole sings. And NASA turned it into sound.
+[mischievous, leaning in] Its outbursts send ripples through the hot gas around it.
+[playful, proud] B-flat. Fifty-seven octaves below middle C.
+[laughing a little] Way too deep for us. So NASA cranked it up fifty-seven octaves.
+[playful, then smug] Tomorrow on Space Scandals: the planet where a day beats a year. Meanwhile, Perseus? Still humming.</textarea>
   <button id="b_sonia">Record Sonia</button><video id="v_sonia" autoplay playsinline></video><div class="log" id="l_sonia"></div></div>
  <div class="card"><b>Mira — the curious one</b>
-  <textarea id="t_mira">Black holes eat stuff! Since when do they do karaoke?
-Okay, diva. What note?
-Fifty-seven?! A piano only has about seven!
-Deepest voice in the universe, and nobody can hear it. Relatable.</textarea>
+  <textarea id="t_mira">[shocked, laughing] Black holes eat stuff! Since when do they do karaoke?
+[teasing, curious] Okay, diva. What note?
+[disbelief, laughing] Fifty-seven?! A piano only has about seven!
+[deadpan, then grinning] Deepest voice in the universe, and nobody can hear it. Relatable.</textarea>
   <button id="b_mira">Record Mira</button><video id="v_mira" autoplay playsinline></video><div class="log" id="l_mira"></div></div>
 </div></main>
 <script src="https://cdn.jsdelivr.net/npm/livekit-client@2.25.0/dist/livekit-client.umd.js"></script>
@@ -155,9 +158,10 @@ async function record(pid, name){
     await send({type:'session.floor.hold', reason:'Wait for the next script line.', ends_on_speech:false});
     await sleep(1500);
     const out = [];
-    for (const ln of lines) {
+    for (const raw of lines) {
+      const m = raw.match(/^\[([^\]]*)\]\s*(.*)$/); const how = m ? m[1] : 'lively'; const ln = m ? m[2] : raw;
       live.length = 0; const t_send = (performance.now() - T0) / 1000;
-      await send({type:'response.create', response:{instructions: 'Say exactly this script line, word for word, and nothing else: "' + ln + '"'}});
+      await send({type:'response.create', response:{instructions: 'Delivery: ' + how + '. Say exactly this script line, word for word, and nothing else (the delivery note is not spoken): "' + ln + '"'}});
       let said = '', done = null; const end = Date.now() + 40000;
       while (Date.now() < end && !done) { while (live.length) { const e = live.shift();
           if (e.type === 'session.output_transcript.delta') said += e.delta || '';
@@ -167,14 +171,15 @@ async function record(pid, name){
       const t_done = (performance.now() - T0) / 1000;
       out.push({line: ln, said: said.trim(), send: +t_send.toFixed(3), done: +t_done.toFixed(3), reason: done && done.reason});
       log('✓ ' + said.trim());
-      await sleep(800);
+      await sleep(2500);   // quiet "listening" footage between lines
     }
-    await sleep(800); rec.stop(); await new Promise(r => rec.onstop = r);
+    log('recording 10 s of listening…'); await sleep(10000); rec.stop(); await new Promise(r => rec.onstop = r);
     await send({type:'session.close'}); await sleep(1200); await room.disconnect(); ended = true;
+    let words = null; for (let i = 0; i < 10 && !words; i++) { await sleep(2000); try { const r = await (await fetch('/transcript/' + conv.id)).json(); if (r && (r.turns || r.transcript || r.items)) words = r; } catch (e) {} }
     const ext = mime.includes('mp4') ? 'mp4' : 'webm';
     dl(new Blob(chunks, {type: mime}), pid + '.' + ext);
     await sleep(1500);   // browsers block a 2nd instant download; space them out
-    dl(new Blob([JSON.stringify({persona: pid, name, mime, lines: out}, null, 1)], {type:'application/json'}), pid + '-lines.json');
+    dl(new Blob([JSON.stringify({persona: pid, name, mime, lines: out, transcript: words}, null, 1)], {type:'application/json'}), pid + '-lines.json');
     log('done — saved ' + pid + '.' + ext + ' and ' + pid + '-lines.json to your Downloads.');
   } catch (e) {
     log('ERROR: ' + (e && e.message || e));
