@@ -1,0 +1,70 @@
+{
+ "voices": {
+  "F": {
+   "el": "EXAVITQu4vr4xnSDxMaL",
+   "name": "Sarah"
+  },
+  "M": {
+   "el": "bIHbv24MWmeRgasZH58o",
+   "name": "Will"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.08,
+ "tempo": 1.035,
+ "tag_lead": 0.05,
+ "lines": [
+  [
+   "Saturn's moon Titan just sent a company-wide memo. Forecast: methane rain.",
+   "SATURN'S MOON TITAN just sent a COMPANY-WIDE MEMO. FORECAST: METHANE RAIN.",
+   "F",
+   "mischievous"
+  ],
+  [
+   "Methane? Like, natural gas methane?!",
+   "METHANE? Like, NATURAL GAS methane?!",
+   "M",
+   "surprised"
+  ],
+  [
+   "Yep. Besides Earth, it's the only place we know with lakes and seas on the surface. Liquid methane and ethane.",
+   "YEP. Besides EARTH, it's the ONLY PLACE we know with LAKES and SEAS on the SURFACE. LIQUID METHANE and ETHANE.",
+   "F",
+   "playful"
+  ],
+  [
+   "So the moon is basically a gas station with a mission statement.",
+   "So the MOON is basically a GAS STATION with a MISSION STATEMENT.",
+   "M",
+   "laughs"
+  ],
+  [
+   "Its biggest sea is about the Caspian Sea plus Lake Superior. At minus two hundred ninety degrees.",
+   "Its BIGGEST SEA is about the CASPIAN SEA plus LAKE SUPERIOR. At MINUS TWO HUNDRED NINETY DEGREES.",
+   "F",
+   "excited"
+  ],
+  [
+   "Love the synergy. Ice as hard as rock, and rain made of gas.",
+   "Love the SYNERGY. ICE as HARD as ROCK, and RAIN made of GAS.",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "Tomorrow, a What If special: you jump into Jupiter.",
+   "TOMORROW, a WHAT IF SPECIAL: you JUMP into JUPITER.",
+   "F",
+   "playful"
+  ],
+  [
+   "Meanwhile, Titan? Still raining methane.",
+   "MEANWHILE, TITAN? STILL RAINING METHANE.",
+   "M",
+   "sarcastic"
+  ]
+ ],
+ "beat_gap": 0.3
+}
