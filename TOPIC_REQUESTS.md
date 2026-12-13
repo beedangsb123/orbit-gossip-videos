@@ -1,13 +1,14 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
+- PROMISED in 017 (end card + spoken): tomorrow (Wed 16 Dec) = WHAT IF? POV #1 Jupiter (already made/scheduled). Next Space Scandals topic is open (017 promised no new one): pick fresh for 018 (Thu 17 Dec).
 - Bidhan 2026-12-12: STORYTELLING format (hooks, drama, suspense, nostalgia, music, voice, emotion) for both channels — research doc: https://claude.ai/artifact/NDMJKkdzyYyCGRxwPnz6xX
   ("Space Stories" pilot = Voyager 1's 2023–24 rescue, 60–90 s). Like the POV: NOT before the Jupiter POV's numbers are in and Bidhan says go.
-- Bidhan 2026-12-12: FORMAT idea for an upcoming daily video — "corporate jargon" (object talks like a manager; see PLAYBOOK FUN FIRST). Use within the next few runs; log which video used it.
+- USED in 017 (2026-12-13, Titan memo). Bidhan 2026-12-12: FORMAT idea for an upcoming daily video — "corporate jargon" (object talks like a manager; see PLAYBOOK FUN FIRST). Use within the next few runs; log which video used it.
 - SCHEDULE NOTE (2026-12-12): WED 16 DEC is taken by WHAT IF? POV #1 (Jupiter). The 017 run (for Tue 15 Dec) ends with "Tomorrow: what if you jumped into Jupiter?" instead of a new
   Space Scandals topic; the following run schedules for THU 17 DEC (never a second main video on 16 Dec).
 - Bidhan 2026-12-12 (sent a reference: a 1:50 'what if we dug through the Earth' POV with a cartoon character, depth/speed counters): "do what if like POV… even if it's 1–2 minutes…
   just try once, if it does well we can make it regular". POV #1 made (Jupiter). More POV ideas if it works: fall into a black hole, land on Venus, swim in Titan's lakes, stand on a neutron star.
-- PROMISED on screen in 016: 017 = "the moon where it rains methane" — Titan (verify with NASA Science Titan: methane rain, liquid methane/ethane lakes; Cassini/Huygens imagery), Space Scandals.
+- DONE in 017 (promised in 016): 017 = "the moon where it rains methane" — Titan (verify with NASA Science Titan: methane rain, liquid methane/ethane lakes; Cassini/Huygens imagery), Space Scandals.
 - DONE in 016 (promised in 015): 016 = "the biggest volcano in the solar system" — Olympus Mons on Mars (verify height vs Everest with NASA Science), Space Scandals.
 - DONE in 015 (promised in 014): 015 = "the planet where a day beats a year" — Venus (day ~243 Earth days > year ~225; verify NASA Science Venus), Space Scandals.
 - DONE in 014 (promised in 013): 014 = "the black hole that sings" — Perseus galaxy cluster black hole sound waves (NASA Chandra sonification, 2022), Space Scandals.

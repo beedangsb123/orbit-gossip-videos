@@ -382,3 +382,28 @@
 - Scheduled WED 16 DEC 2026 (final slots): Instagram 11:00 Sydney (Tue 15 Dec 7 pm ET) 464855357; YouTube 11:00 464855421; Facebook 13:00 (Tue 9 pm ET) 464855487;
   TikTok 13:00 464855562. Next daily run makes 017 for Tue 15 Dec and teases this POV; the run after schedules for Thu 17 Dec.
 - ElevenLabs credits left: 17,404 (17,924 before; 520 charged — over the 400/video cap, OK'd by Bidhan's 1–2 min request; today's total 771 < fair share ~1,010).
+
+## 017 — 2026-12-13 (daily run, ~15:53 Sydney) — Space Scandals: "THE MEMO" — Titan, the moon where it rains methane (first corporate-jargon video)
+- Format (new, Bidhan's corporate-jargon idea): frame 0 = real Cassini infrared Titan full panel + "IT RAINS METHANE?!", ring pulse 0.25 s, SPACE SCANDALS banner 0.45 s,
+  real Titan-in-front-of-Saturn inset + SATURN'S MOON chip 0.6 s, TITAN chip, @ALL STAFF chip; office MEMO slides in (TO: ALL STAFF / FROM: TITAN (CEO) / RE: WEATHER /
+  FORECAST: METHANE RAIN) with amber methane rain; CH4 molecule -> blue gas burner "NATURAL GAS?!" + SAME STUFF; CONFIRMED over real natural-colour Titan; Earth + Titan
+  "THE ONLY TWO WE KNOW"; real Cassini lakes mosaic "LAKES & SEAS" + LIQUID METHANE + ETHANE; drawn TITAN GAS station + MISSION STATEMENT plaque; zoom to Kraken Mare;
+  Caspian blob + Lake Superior blob = KRAKEN MARE; frost + thermometer 0 -> -290°F / -179°C + BRRR; Q4 SYNERGY slide; real Huygens surface photo + ice cube + ICE = ROCK;
+  cloud raining GAS drops; TOMORROW + WHAT IF? SPECIAL + drawn Jupiter with a falling astronaut "JUMP INTO JUPITER?!"; loop to the hook + rain.
+- Voices Sarah (F, EXAVITQu4vr4xnSDxMaL) + Will (M, bIHbv24MWmeRgasZH58o) — new pair; eleven_v4, stability 0.0, 532 spoken chars (638 sent), 8 lines, tag_lead 0.05,
+  beat_gap 0.3, tempo 1.035, tail 0.08; voice_polish.py; mux loudnorm -14 LUFS (measured -14.0).
+- Repeatable number: -290°F. Loop: "Meanwhile, Titan? Still raining methane." -> hook "IT RAINS METHANE?!". End promise (spoken + card): "Tomorrow, a What If special: you jump into
+  Jupiter." (POV #1 posts Wed 16 Dec).
+- 39.67 s (incl. 1.5 s end card), 26.1 MB, check_edges PASS (21/21). videos/017-titan-methane-memo.mp4 (pipeline/render_017.py, videos/017-script.json). Music audio2 default +3,
+  112 bpm. Rendered in 4 parallel chunks + concat.
+- Images: PIA20016 Titan infrared (NASA/JPL/University of Arizona/University of Idaho, Cassini VIMS); PIA14602 natural-colour Titan, PIA14909 Titan + Saturn, PIA22481 Titan lakes
+  (NASA/JPL-Caltech/Space Science Institute); PIA07232 Huygens surface (ESA/NASA/JPL/University of Arizona); Earth = NASA Goddard Blue Marble (GSFC_20171208_Archive_e002131).
+- Facts: NASA Science "Titan: Facts" (only place besides Earth known to have liquids on its surface; rivers, lakes and seas of liquid methane and ethane; methane clouds drench the
+  surface in methane storms; -290°F / -179°C; pressure ~60 % above Earth's — not used); NASA/JPL PIA17471 caption (Kraken Mare ~ Caspian Sea + Lake Superior put together);
+  NASA Science "Webb's Titan Forecast" (methane falls as rain onto a surface where water ice is hard as rocks).
+- Scheduled TUE 15 DEC 2026 (final slots): Instagram 11:00 Sydney (Mon 14 Dec 7 pm ET) 465894867; YouTube 11:00 465894875; Facebook 13:00 (Mon 9 pm ET) 465894894;
+  TikTok 13:00 465894912 (09:00 TikTok = backlog 009). Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- Cross-promotion #7 (2026-12-13, posts 2026-12-15): one same-platform caption line on all four (IG @thehowonearth, FB "our sister Page How On Earth", YT "our sister channel
+  How On Earth", TikTok @the.how.on.earth). Next one no earlier than ~2026-12-18.
+- ElevenLabs credits left after 017: 16,748 (17,003 before; 255 charged). Fair share 17,003 / 8 days to reset (21 Dec) / 2 = ~1,060/day -> inside.
+- NEXT RUN (018): Thu 17 Dec (16 Dec = POV #1) — IG + YT 11:00, FB 13:00, TikTok 13:00 Sydney. 018 = 4th on final slots after 016 -> 020 is the next challenger (slot C).

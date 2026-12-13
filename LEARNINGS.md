@@ -328,11 +328,30 @@
   made"): line levels in 016 varied by 5 dB (-15.2 to -20.4 dBFS speech RMS) and there was no EQ at all. NEW pipeline/voice_polish.py (run after tts_el.py, before audio2.py):
   same broadcast chain on every line (HPF 85 Hz, -2 dB @220, +3.5 dB @3.8 kHz, +1.5 dB @9 kHz, 3:1 comp) + every line matched to -20 dBFS speech RMS; final mux with
   loudnorm I=-14. 016 is the first video with it. Old videos left as made (Bidhan).
-- ACTION: next run, record 014 + 015 (IG/FB/YT) and 016 (challenger slot C) + first TikTok views (014, 013); compare 016's IG skip vs 013.
-- ACTION: next run, verify the promised teaser "the moon where it rains methane" (Titan: NASA Science Titan — methane rain, lakes/seas of liquid methane/ethane; Cassini/Huygens).
+- DONE (2026-12-13: 014 IG 177 / FB 199; 015 ~5 h old, 016 posts 14 Dec -> carried; TikTok 014 = 0 views after ~26 h, 013 no row yet) next run, record 014 + 015 (IG/FB/YT) and 016 (challenger slot C) + first TikTok views (014, 013); compare 016's IG skip vs 013.
+- DONE (2026-12-13: NASA Science Titan Facts — only place besides Earth known to have surface liquids, methane/ethane seas, methane storms, -290°F; JPL PIA17471 Kraken = Caspian + Superior) next run, verify the promised teaser "the moon where it rains methane" (Titan: NASA Science Titan — methane rain, lakes/seas of liquid methane/ethane; Cassini/Huygens).
 - ACTION (every run): run pipeline/voice_polish.py; if Bidhan still hears a voice as "unclear", drop that voice from the rotation (log which one).
 - WHAT IF? POV format test (Bidhan 2026-12-12, live, reference video: cartoon character falling through the Earth with big depth/speed/time counters, ~110 s): made POV #1
   "What if you jumped into Jupiter?" (79 s, follows NASA's real Galileo probe) — posts Wed 16 Dec (IG+YT 11:00, FB+TikTok 13:00 Sydney). Spice: two hosts (mission-control
   gossip host + the panicking co-host who is "you"), real Juno/NASA imagery inserts, mission HUD with counters. ACTION: 2–3 days after 16 Dec, compare POV #1's IG views / skip /
   avg watch (% of 79 s) and FB/YT/TikTok views with the 30–40 s Space Scandals videos; if clearly better, tell Bidhan and propose 1–2 POVs a week.
   Bidhan (2026-12-12): WAIT for POV #1's numbers before making any more POVs — daily runs make only the normal 30–40 s video until he decides.
+
+## 2026-12-13 (run for 017)
+- All posts of 013, 014 (IG/FB/YT/TikTok) and 015 (IG Dg3i4gdzsok, FB 1476962620618704, YT y-lv99kE81M, TikTok 7718603205659135240) plus TikTok backlog 013 (7718541226911354119) PUBLISHED. No failed posts.
+- Slot table (Metricool; IG views (reach) / avg watch (share of length) / view rate / skip; FB views / avg watch):
+  | Video | Slot | IG | FB | TikTok |
+  |---|---|---|---|---|
+  | 013 Geminids (40 s) | IG+YT A 11:00 / FB B 13:00 | 68 (60) / 6.4 s (16 %) / 45 % / 55 % (final-ish, ~2.5 days) | 226 / 6 s | backlog post 13 Dec, no row yet |
+  | 014 Black hole sings (39 s) | IG+YT A / FB B | **177 (132) / 14.6 s (37 %) / 65 % / 35 %** (~40 h) | 199 / 4 s | **0 views** (~26 h, published 12 Dec 13:30) |
+  | 015 Venus (40 s) | IG+YT A / FB B (13 Dec) | (~5 h old — next run) | (next run) | (next run) |
+  Followers: FB Page 34 (FBEV17, flat since 8 Dec); IG 0 (IGEV01); YT subs 19 (YTEV01 12 Dec; 15 -> 16 -> 19, best 3-day gain). YT channel views (YTEV02): 1,032 (8 Dec), 235 (9 Dec); 10–12 Dec not in yet.
+- 014 confirms the hook rule: one big bright object (Perseus cluster image) + single wild claim -> skip 35 %, avg watch 37 % (= 011/012 level). 013's small dark night-sky hook = 55 % skip.
+  017 again uses one big bright real globe (Cassini infrared Titan, full panel) + "IT RAINS METHANE?!".
+- Views-ceiling verdict: IG 014 = 177 (2nd best short after 011's 325); FB flat ~200; still NOT consistently beating ~300.
+- TikTok: 014 shows 0 views ~26 h after publishing (001–003 had 1–3). Metricool TikTok stats lagged before; if 014/013/015 still show 0 next run, TikTok distribution is blocked again -> tell Bidhan (he can check the TikTok app for a notice).
+- 017 = Titan (promised in 016), FIRST corporate-jargon video (Bidhan 2026-12-12): Titan sends a company-wide memo ("FORECAST: METHANE RAIN"), "gas station with a mission
+  statement", "Love the synergy". New pair Sarah (F) + Will (M) on eleven_v4; 532 spoken chars -> 40.25 s raw at tag_lead 0.3 -> tag_lead 0.05 + beat_gap 0.3 (--reuse, free)
+  -> 39.46 s -> tempo 1.035 -> 38.14 s + 1.5 s card = 39.64 s. Lesson: ~530 chars with Sarah/Will is ~1 s too long at tempo 1.0 -> aim ~490 chars for this pace.
+- ACTION: next run, record 015 (IG/FB/YT/TikTok) + 016 (challenger slot C 09:00) + 014/013 TikTok views; compare 016 IG skip vs 014 (35 %).
+- ACTION: 2–3 days after 15 Dec, compare 017 (corporate-jargon format) IG skip / avg watch with 014–016; if better, use the jargon format again (log it).
