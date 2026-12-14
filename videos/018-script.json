@@ -1,0 +1,17 @@
+{
+ "voices": {"F": {"el": "XrExE9yKIg1WjnnlVkGX", "name": "Matilda"}, "M": {"el": "cjVigY5qzO86Huf0OWal", "name": "Eric"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.03, "tag_lead": 0.05, "beat_gap": 0.3,
+ "lines": [
+  ["Feeling smaller lately? Mercury is. It lost up to four miles off its radius.", "FEELING SMALLER lately? MERCURY IS. It LOST up to FOUR MILES off its RADIUS.", "F", "excited"],
+  ["A planet on a diet?! What's the secret?", "A PLANET on a DIET?! What's the SECRET?", "M", "surprised"],
+  ["Its insides cooled, so the whole planet shrank and wrinkled, like a raisin.", "Its INSIDES COOLED, so the WHOLE PLANET SHRANK and WRINKLED, like a RAISIN.", "F", "playful"],
+  ["The smallest planet in the solar system... got even smaller.", "The SMALLEST PLANET in the SOLAR SYSTEM... got EVEN SMALLER.", "M", "sarcastic"],
+  ["And those wrinkles? Cliffs hundreds of miles long, up to a mile high.", "And those WRINKLES? CLIFFS HUNDREDS OF MILES LONG, up to a MILE HIGH.", "F", "mischievous"],
+  ["Call now! Wrinkle cream, planet size. Operators are standing by!", "CALL NOW! WRINKLE CREAM, PLANET SIZE. OPERATORS are STANDING BY!", "M", "laughs"],
+  ["Too late. Scientists say it's still shrinking today.", "TOO LATE. SCIENTISTS say it's STILL SHRINKING TODAY.", "F", "playful"],
+  ["Tomorrow on Space Scandals: the planet that rolls on its side.", "TOMORROW on SPACE SCANDALS: the PLANET that ROLLS on its SIDE.", "M", "excited"],
+  ["Meanwhile, Mercury? Still shrinking.", "MEANWHILE, MERCURY? STILL SHRINKING.", "F", "sarcastic"]
+ ]
+}
