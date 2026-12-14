@@ -407,3 +407,31 @@
   How On Earth", TikTok @the.how.on.earth). Next one no earlier than ~2026-12-18.
 - ElevenLabs credits left after 017: 16,748 (17,003 before; 255 charged). Fair share 17,003 / 8 days to reset (21 Dec) / 2 = ~1,060/day -> inside.
 - NEXT RUN (018): Thu 17 Dec (16 Dec = POV #1) — IG + YT 11:00, FB 13:00, TikTok 13:00 Sydney. 018 = 4th on final slots after 016 -> 020 is the next challenger (slot C).
+
+## 018 — 2026-12-14 (daily run, ~15:53 Sydney) — Space Scandals: "THE INFOMERCIAL" — Mercury is shrinking (and wrinkling like a raisin)
+- Format (new): late-night infomercial / anti-aging ad — frame 0 = real MESSENGER enhanced-colour Mercury disc (r 430 px) + "THIS PLANET IS SHRINKING?!" at 0.0 s,
+  ring pulse 0.25 s, SPACE SCANDALS banner 0.45 s, planet starts shrinking inside a dashed "old size" ring + inward arrows 0.55–0.6 s; MERCURY chip; "IT LOST..." +
+  0->UP TO 4 MILES (7 KM) + RADIUS line; measuring tape round the waist + bathroom scale "99% SIZE" -> "THE SECRET?" stamp; cut-away with the huge metal core cooling
+  orange->blue (COOLED); SHRANK; real MESSENGER cliffs photo "WRINKLED"; Mercury = grape shrivelling into a RAISIN; planet line-up (others drawn) "SMALLEST PLANET" ->
+  "EVEN SMALLER" + sad trombone; real long scarps "THE WRINKLES?" + HUNDREDS OF MILES LONG bar; zoomed cliff + UP TO A MILE HIGH (≈1.6 km) height bar; CALL NOW! flashing
+  banner + ringing phones + giant WRINKLE CREAM — PLANET SIZE jar + "FITS 1 PLANET"; OPERATORS STANDING BY stamp; TOO LATE stamp -> STILL SHRINKING TODAY; TOMORROW +
+  drawn Uranus rolling "ROLLS ON ITS SIDE?!"; loop to the hook (MEANWHILE... -> hook sticker, planet shrinking). No spoken intro.
+- Voices Matilda (F, XrExE9yKIg1WjnnlVkGX) + Eric (M, cjVigY5qzO86Huf0OWal) — new pair; eleven_v4, stability 0.0, 533 spoken chars (649 sent), 9 lines, tag_lead 0.05,
+  beat_gap 0.3, tempo 1.03 (raw 38.9 s -> 37.77 s, --reuse, free), tail 0.08; voice_polish.py; mux loudnorm -14 LUFS (measured -14.0).
+- Repeatable number: up to four miles (7 km). Loop: "Meanwhile, Mercury? Still shrinking." -> hook "THIS PLANET IS SHRINKING?!".
+  End promise (spoken + card): "Tomorrow on Space Scandals: the planet that rolls on its side." (Uranus, 98° tilt — verify with NASA Science Uranus in the 019 run).
+- 39.30 s (incl. 1.5 s end card), 25.5 MB, check_edges PASS (21/21). videos/018-mercury-is-shrinking.mp4 (pipeline/render_018.py, videos/018-script.json).
+  Music audio2 default +3, 112 bpm. Rendered in 4 parallel chunks + concat.
+- Images (public domain, NASA/Johns Hopkins University APL/Carnegie Institution of Washington, MESSENGER): GSFC_20171208_Archive_e001545 "False Color View of Mercury";
+  PIA10194 "Mercury Long Cliffs"; PIA13477 "Long Scarps on Mercury". Tape, scale, core cut-away, raisin, other planets, jar, phones, Uranus = drawn.
+- Facts: Byrne et al. 2014, Nature Geoscience (via Case Western/EurekAlert 16 Mar 2014: radius contracted 4.6–7 km; 5,934 features mapped) — "up to four miles" = 7 km ≈ 4.3 mi;
+  NASA/JPL PIA18151 "The Incredible Shrinking Mercury" (contraction from the cooling interior formed wrinkle ridges and lobate scarps); NASA Science "Mercury: Facts" (smallest
+  planet, only slightly larger than Earth's Moon; cliffs hundreds of miles long, up to a mile high, rose as the interior cooled and contracted; core ≈85 % of the radius);
+  NASA 2016 "The Incredible Shrinking Mercury is Active After All" (contracting even today).
+- Topic rejected this run: "96 bags of Apollo poop on the Moon" — the number is everywhere in the press but no NASA page states it (NASA's LunaRecycle pages are about
+  non-metabolic waste), so it fails the verify rule.
+- Scheduled THU 17 DEC 2026 (final slots): Instagram 11:00 Sydney (Wed 16 Dec 7 pm ET / 4 pm PT) 467103158; YouTube 11:00 467103179; Facebook 13:00 (Wed 9 pm ET) 467103199;
+  TikTok 13:00 467103212 (09:00 TikTok = backlog 010). No cross-promotion (last 2026-12-13; next no earlier than ~2026-12-18).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits left after 018: 16,005 (16,265 before; 260 charged). Fair share 16,265 / 7 days to reset (21 Dec) / 2 = ~1,160/day -> inside.
+- NEXT RUN (019): Fri 18 Dec — IG + YT 11:00, FB 13:00, TikTok 13:00 Sydney. 020 = challenger (slot C 09:00). Cross-promo allowed again from 019.

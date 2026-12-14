@@ -353,5 +353,28 @@
 - 017 = Titan (promised in 016), FIRST corporate-jargon video (Bidhan 2026-12-12): Titan sends a company-wide memo ("FORECAST: METHANE RAIN"), "gas station with a mission
   statement", "Love the synergy". New pair Sarah (F) + Will (M) on eleven_v4; 532 spoken chars -> 40.25 s raw at tag_lead 0.3 -> tag_lead 0.05 + beat_gap 0.3 (--reuse, free)
   -> 39.46 s -> tempo 1.035 -> 38.14 s + 1.5 s card = 39.64 s. Lesson: ~530 chars with Sarah/Will is ~1 s too long at tempo 1.0 -> aim ~490 chars for this pace.
-- ACTION: next run, record 015 (IG/FB/YT/TikTok) + 016 (challenger slot C 09:00) + 014/013 TikTok views; compare 016 IG skip vs 014 (35 %).
+- DONE (2026-12-14: 015 IG 223 / skip 39 %, FB 188; 014 TikTok 0, 013 TikTok 0, 015 TikTok 0; 016 only ~7 h old -> carried) next run, record 015 (IG/FB/YT/TikTok) + 016 (challenger slot C 09:00) + 014/013 TikTok views; compare 016 IG skip vs 014 (35 %).
 - ACTION: 2–3 days after 15 Dec, compare 017 (corporate-jargon format) IG skip / avg watch with 014–016; if better, use the jargon format again (log it).
+
+## 2026-12-14 (run for 018)
+- All posts of 015 (IG/FB/YT/TikTok), 016 (IG Dg555HbsqAM, FB 2415267759308583, YT tQvBjyUccm8, TikTok 7718974297359813896) and TikTok backlog 013 + 011
+  (7718912831608868103) PUBLISHED. No failed posts. 017 (15 Dec), POV #1 (16 Dec) and backlog 009–004 PENDING as scheduled.
+- Slot table (Metricool; IG views (reach) / avg watch (share of length) / view rate / skip; FB views / avg watch):
+  | Video | Slot | IG | FB | TikTok |
+  |---|---|---|---|---|
+  | 013 Geminids (40 s) | IG+YT A 11:00 / FB B 13:00 | 68 (60) / 6.4 s (16 %) / 45 % / 55 % (final) | 262 / 6 s (grew from 226) | 0 views (backlog, 13 Dec 09:00) |
+  | 014 Black hole sings (39 s) | IG+YT A / FB B | 188 (143) / 13.9 s (36 %) / 62 % / 38 % (~3 days) | 200 / 4 s | 0 views (~2 days) |
+  | 015 Venus (40 s) | IG+YT A / FB B (13 Dec) | **223 (193) / 12.8 s (32 %) / 61 % / 39 %** (~29 h) | 188 / 5 s | 0 views (~27 h) |
+  | 016 Olympus Mons (38 s) | challenger C 09:00 all (14 Dec) | (~7 h old — next run) | (next run) | (TikTok 13:00, ~3 h) |
+  Followers: FB Page 34 (FBEV17, flat since 8 Dec); IG 0 (IGEV01); YT subs 19 (YTEV01 13 Dec, flat vs 12 Dec). YT channel views (YTEV02): 235 (9 Dec), 150 (10 Dec); 11–13 Dec not in yet.
+- 015 = 2nd-best IG short ever after 011 (325) and still growing; its hook = one big bright globe (Mariner 10 Venus) + "1 DAY > 1 YEAR?!". Big-bright-globe hooks now
+  4/4 at skip 35–39 % vs 55–58 % for small/dark ones. 018 uses the same recipe (full-frame MESSENGER Mercury + "THIS PLANET IS SHRINKING?!").
+- Views-ceiling verdict: IG 177–223 for the last two, FB stuck ~190–260, YT subs flat at 19. Still NOT beating ~300 consistently; FB avg watch only 4–6 s (10–15 %).
+- TIKTOK PROBLEM: 013, 014 and 015 all show 0 views in Metricool after 1–2 days (Nov posts had 1–3). Push-notified Bidhan 2026-12-14 to check the TikTok app for a
+  restriction/notice. Kept the schedule (his standing instruction: 2 TikToks a day). ACTION: next run, re-check TikTok views (011 backlog 14 Dec, 016 14 Dec); if still all 0,
+  say so again in the run message and suggest he open one video in the app (views/analytics there) — Metricool may simply not be reading TikTok stats.
+- ACTION: next run, record 016 (challenger slot C 09:00) IG skip/avg watch + FB vs the 11:00/13:00 videos (014, 015); 017 numbers (corporate-jargon) from 16 Dec on.
+- 018 = Mercury shrinking (fresh evergreen pick; no topic was promised by 017). New "infomercial" format (CALL NOW!, wrinkle cream planet-size). New pair Matilda + Eric on
+  eleven_v4: 533 spoken chars -> 38.9 s raw at tempo 1.0 -> tempo 1.03 (--reuse, free) -> 37.8 s + 1.5 s card = 39.3 s. Lesson confirmed: ~490–500 chars fits 40 s at tempo 1.0.
+- Rejected topic: Apollo "96 bags of poop" — viral number, but no NASA source states it -> skipped (verify rule). Don't retry unless a NASA/peer-reviewed source turns up.
+- DONE (2026-12-14: no promise in 017 for a Space Scandals topic) — 019 must verify the new promise "the planet that rolls on its side" (Uranus, NASA Science Uranus: 98° tilt).
