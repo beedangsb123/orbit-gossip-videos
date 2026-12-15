@@ -1,0 +1,18 @@
+{
+ "voices": {"F": {"el": "99Hm6N8psCBzc1JwEVR2", "name": "Riley"}, "M": {"el": "iP95p4xoKVk53GoZ742B", "name": "Chris"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.0, "tag_lead": 0.05, "beat_gap": 0.3,
+ "lines": [
+  ["This planet got knocked over, and it never got back up.", "This PLANET got KNOCKED OVER, and it NEVER got BACK UP.", "F", "excited"],
+  ["Somebody call an ambulance! Who hit it?!", "Somebody CALL an AMBULANCE! WHO HIT IT?!", "M", "surprised"],
+  ["Top suspect: a world at least as big as Earth. Classic hit and run.", "TOP SUSPECT: a WORLD at least as BIG as EARTH. Classic HIT and RUN.", "F", "mischievous"],
+  ["And nobody got the license plate?!", "And NOBODY got the LICENSE PLATE?!", "M", "sarcastic"],
+  ["Now Uranus rolls around the Sun on its side, like a bowling ball.", "Now URANUS ROLLS around the SUN on its SIDE, like a BOWLING BALL.", "F", "playful"],
+  ["And the damage? A dark winter that lasts twenty-one years.", "And the DAMAGE? A DARK WINTER that lasts TWENTY-ONE YEARS.", "F", "mischievous"],
+  ["You'd start winter in diapers, and end it in college!", "You'd START winter in DIAPERS, and END it in COLLEGE!", "M", "laughs"],
+  ["Insurance calls it an act of space. Claim denied.", "INSURANCE calls it an ACT of SPACE. CLAIM DENIED.", "F", "playful"],
+  ["Tomorrow on Space Scandals: the moon shaped like ravioli.", "TOMORROW on SPACE SCANDALS: the MOON shaped like RAVIOLI.", "M", "excited"],
+  ["Meanwhile, Uranus? Still lying down.", "MEANWHILE, URANUS? STILL LYING DOWN.", "F", "sarcastic"]
+ ]
+}
