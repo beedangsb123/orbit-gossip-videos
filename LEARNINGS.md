@@ -308,7 +308,7 @@
   computer (local key server + browser recorder; Sonia = answering host, Mira = curious one). Any video with these AI people needs the platforms' AI labels ON.
 - 2026-12-12: Nuance Labs scrapped by Bidhan after the video-call sample (sound/sync/excitement not good enough). Stay on ElevenLabs.
 - 2026-12-12: TikTok RESUMED — 2 posts/day (new video 13:00 Sydney, backlog 09:00 Sydney through 22 Dec). Track TikTok views per post from now on (Metricool TikTok
-  posts connector). ACTION (by 2026-12-21): ask Bidhan what fills the 09:00 TikTok slot from 23 Dec (options: a 2nd new short each day; or pause to 1/day). ASKED in the 016 run message (2026-12-12) — waiting for his answer; until then post only the new video from 23 Dec.
+  posts connector). CLOSED (2026-12-16: Bidhan paused TikTok) ACTION (by 2026-12-21): ask Bidhan what fills the 09:00 TikTok slot from 23 Dec (options: a 2nd new short each day; or pause to 1/day). ASKED in the 016 run message (2026-12-12) — waiting for his answer; until then post only the new video from 23 Dec.
 - DONE (2026-12-12: 013 IG 53 / FB 163; 014 + 015 too young — 014 ~5 h, 015 posts 13 Dec; TikTok 014 published, no analytics row yet -> carried to next run) next run (016 for Mon 14 Dec), record 013 (1st on final slots), 014 and 015 IG/FB views + IG skip/avg watch, plus the first TikTok views (014 12 Dec, 013 13 Dec).
 - DONE (2026-12-12: NASA PIA03763 caption — 26 km above the plains, three times taller than Everest, 585 km wide, wider than Arizona; PIA00300 — scarp up to 6 km) next run, verify the promised teaser "the biggest volcano in the solar system" (NASA Science Olympus Mons: ~16 mi / 25 km high, ~2.5x Everest; ~Arizona-sized base).
 
@@ -402,3 +402,6 @@
 - ACTION: next run (020), verify the promised teaser "the moon shaped like ravioli" = Pan (NASA Science Cassini page "Cassini Reveals Strange Shape of Saturn's Moon Pan", alt text "a ravioli shaped moon"; PIA21436;
   size and ridge origin still to verify on science.nasa.gov/saturn/moons/pan/). PIA21436 is small (535x357), upscaled fine at ~560 px wide; look for PIA21449 etc. for more views.
 - Tooling: Wikimedia Commons was rate-limiting (429) hard today -> keep requests few. Webb Uranus came as the labelled STScI version; label lines removed with cv2.inpaint.
+
+## 2026-12-16 (Bidhan live): TikTok paused
+- Bidhan: "Leave tiktok for now" -> pause posting. 9 waiting TikTok posts set to draft. Skip TikTok scheduling, TikTok view checks and TikTok cross-promos until he says resume.

@@ -454,3 +454,8 @@
 - Cross-promotion #8 (2026-12-15, posts 2026-12-18): one same-platform caption line on all four (IG @thehowonearth, FB Page, YT channel, TikTok @the.how.on.earth). Next one no earlier than ~2026-12-21.
 - ElevenLabs credits left after 019: 14,920 (15,178 before; 258 charged). Fair share 15,178 / 6 days to reset (21 Dec) / 2 = ~1,260/day -> inside.
 - NEXT RUN (020): Sat 19 Dec — CHALLENGER slot C: IG + YT + FB 09:00, TikTok 13:00 Sydney. No cross-promo.
+
+## 2026-12-16 09:33 Sydney — TikTok PAUSED by Bidhan (live)
+- 9 waiting TikTok posts changed to DRAFT in Metricool (new ids): POV #1 470279879, 010 470279886, 018 470279897, 008 470279908, 019 470279924, 007 470279934, 006-short 470279946, 005 470279964,
+  004 470280034. 012 had already gone out at 09:00 today (7719654914992901384). IG/FB/YT posts unchanged.
+- NEXT RUN (020) correction: Sat 19 Dec, IG + YT + FB 09:00 Sydney — no TikTok.

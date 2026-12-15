@@ -1,12 +1,9 @@
 # Orbit Gossip — PLAYBOOK (read fully every run, follow exactly)
 
-> **TIKTOK RESUMED (Bidhan, 2026-12-12: "i can access it now… 2 videos everyday in tiktok at different times").** TikTok (@orbit.gossip,
-> connected in Metricool brand 8377975) gets **2 posts a day**:
-> - **13:00 Sydney (9 pm ET): the day's NEW video** — every daily run schedules it on TikTok too (with IG/YT 11:00, FB 13:00). Short caption + #fyp, tiktokData.title, AI label off.
-> - **09:00 Sydney (5 pm ET): one OLDER video never posted on TikTok.** Backlog queue scheduled 2026-12-12 (Metricool ids in LOG): 13 Dec 013, 14 Dec 011, 15 Dec 009,
->   16 Dec 012, 17 Dec 010, 18 Dec 008, 19 Dec 007, 20 Dec 006-short, 21 Dec 005, 22 Dec 004. (014 went out 12 Dec 13:30; 001–003 were posted in Nov.)
->   **From 23 Dec the backlog is empty** — see LEARNINGS for what fills the 09:00 slot (Bidhan to decide; until then, post only the new video).
-> 004's old TikTok draft (Metricool 446143566) stays a draft — never publish it (004 has its own 22 Dec post).
+> **TIKTOK PAUSED (Bidhan, 2026-12-16: "Leave tiktok for now" -> confirmed "Pause posting").** Do NOT schedule any TikTok post (new video or backlog) and don't raise the 0-views
+> or 09:00-slot questions again until Bidhan says to resume. Daily videos go to Instagram, YouTube and Facebook only.
+> All waiting TikTok posts are DRAFTS in Metricool (ids in LOG, 2026-12-16) — never publish them without his OK. When he resumes: they need new future dates.
+> Before the pause the plan was: new video 13:00 Sydney + one older video 09:00 Sydney per day. 004's old draft 446143566 is a duplicate — never publish it.
 
 > **WHAT IF? POV (Bidhan 2026-12-12):** one test POV made (pov001, Jupiter, posts Wed 16 Dec). Make NO more POVs until its numbers are in and Bidhan
 > decides (LEARNINGS ACTION: compare ~2–3 days after posting and report to him). Daily runs keep making the normal 30–40 s video.
@@ -123,7 +120,7 @@ landmarks, geography or mega-builds here.
   **FINAL SLOT PICK (2026-12-08, after 3 videos per slot A–C):** from video 013 on, post each video on the NEXT Sydney day with **Instagram + YouTube at 11:00 (slot A,
   7 pm ET)** and **Facebook at 13:00 (slot B, 9 pm ET)**. Every 4th video (016, 020, …) is the challenger: all three at 09:00 (slot C). Avoid 07:00 (slot D: worst on FB).
   Log per-platform times in LOG.md; re-check the pick every ~8 videos and after the US/AU daylight-saving changes.
-  **IG TEST (2026-12-15):** 016 got 1,313 IG views at 09:00 Sydney, so 019 posts on Instagram at 09:00 (YT 11:00, FB + TikTok 13:00). 020 = all at 09:00 (challenger). Then decide IG's slot from the numbers.
+  **IG TEST (2026-12-15):** 016 got 1,313 IG views at 09:00 Sydney, so 019 posts on Instagram at 09:00 (YT 11:00, FB 13:00). 020 = all at 09:00 (challenger). Then decide IG's slot from the numbers.
 - TikTok: short caption + #fyp, tiktokData.title. Instagram: REEL, caption + #reels, firstCommentText = engagement question.
   Facebook: REEL + title + #facebookreels. YouTube: type short, title with #shorts, tags, category SCIENCE_TECHNOLOGY,
   madeForKids false. Captions open with a question, 1 emoji, the key number, 5–6 hashtags, image credit line.
