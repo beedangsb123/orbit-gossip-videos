@@ -299,7 +299,7 @@
   ~500 chars at tempo 1.0 is the sweet spot for 9 lines.
 - Credits: 941 dropped for 612 sent (previous v4 videos: ~260 for ~650 sent). Either How On Earth generated at the same time or Alice/Brian v4 billed differently.
 - Rendering note: Poppins has no ♪ / 𝄢 / ♭ glyphs (they render as boxes) — draw music symbols instead (render_014.py staff()).
-- ACTION: next run (015), record 013 (1st on final slots) and 014 IG/FB views + IG skip/avg watch; YT daily views 8–11 Dec.
+- DONE (2026-12-12/13) next run (015), record 013 (1st on final slots) and 014 IG/FB views + IG skip/avg watch; YT daily views 8–11 Dec.
 - DONE (2026-12-12: 015 cost 270 for 675 sent -> v4 bills ~0.4/char; 014's 941 drop was How On Earth too) next run (015), compare the ElevenLabs credit drop with the chars sent (is v4 billing ~1.5x?); if one video costs > 400, switch to eleven_v4_turbo or shorten.
 - DONE (2026-12-12: NASA Science Venus facts — 243 vs 225 Earth days, Sun rises in the west, 872°F) next run (015), verify the promised teaser "the planet where a day beats a year" (NASA Science Venus: rotation ~243 Earth days > orbit ~225 Earth days; spins backwards).
 - NUANCE LABS (2026-12-11, Bidhan connected nuancelabs.ai, key kept out of the repo): API = live LiveKit video calls with stock personas only (sam, sonia, mira;
@@ -371,10 +371,34 @@
   4/4 at skip 35–39 % vs 55–58 % for small/dark ones. 018 uses the same recipe (full-frame MESSENGER Mercury + "THIS PLANET IS SHRINKING?!").
 - Views-ceiling verdict: IG 177–223 for the last two, FB stuck ~190–260, YT subs flat at 19. Still NOT beating ~300 consistently; FB avg watch only 4–6 s (10–15 %).
 - TIKTOK PROBLEM: 013, 014 and 015 all show 0 views in Metricool after 1–2 days (Nov posts had 1–3). Push-notified Bidhan 2026-12-14 to check the TikTok app for a
-  restriction/notice. Kept the schedule (his standing instruction: 2 TikToks a day). ACTION: next run, re-check TikTok views (011 backlog 14 Dec, 016 14 Dec); if still all 0,
+  restriction/notice. Kept the schedule (his standing instruction: 2 TikToks a day). DONE (2026-12-15: still 0 on all five, said again in the run message) ACTION: next run, re-check TikTok views (011 backlog 14 Dec, 016 14 Dec); if still all 0,
   say so again in the run message and suggest he open one video in the app (views/analytics there) — Metricool may simply not be reading TikTok stats.
-- ACTION: next run, record 016 (challenger slot C 09:00) IG skip/avg watch + FB vs the 11:00/13:00 videos (014, 015); 017 numbers (corporate-jargon) from 16 Dec on.
+- DONE (2026-12-15: 016 = IG 1,313, skip 26 %; 017 only ~5 h old -> carried) next run, record 016 (challenger slot C 09:00) IG skip/avg watch + FB vs the 11:00/13:00 videos (014, 015); 017 numbers (corporate-jargon) from 16 Dec on.
 - 018 = Mercury shrinking (fresh evergreen pick; no topic was promised by 017). New "infomercial" format (CALL NOW!, wrinkle cream planet-size). New pair Matilda + Eric on
   eleven_v4: 533 spoken chars -> 38.9 s raw at tempo 1.0 -> tempo 1.03 (--reuse, free) -> 37.8 s + 1.5 s card = 39.3 s. Lesson confirmed: ~490–500 chars fits 40 s at tempo 1.0.
 - Rejected topic: Apollo "96 bags of poop" — viral number, but no NASA source states it -> skipped (verify rule). Don't retry unless a NASA/peer-reviewed source turns up.
-- DONE (2026-12-14: no promise in 017 for a Space Scandals topic) — 019 must verify the new promise "the planet that rolls on its side" (Uranus, NASA Science Uranus: 98° tilt).
+- DONE (2026-12-14: no promise in 017 for a Space Scandals topic) — DONE (2026-12-15) 019 must verify the new promise "the planet that rolls on its side" (Uranus, NASA Science Uranus: 98° tilt).
+
+## 2026-12-15 (run for 019)
+- All posts of 016 and 017 (IG Dg8sy4EzpGt, FB 1142991821969700, YT 0zRWfM6EPnU, TikTok 7719345319607127317) and TikTok backlog 009 (7719283887293107508) PUBLISHED. No failed posts.
+- Slot table (Metricool; IG views (reach) / avg watch (share of length) / view rate / skip; FB views / avg watch):
+  | Video | Slot | IG | FB | TikTok |
+  |---|---|---|---|---|
+  | 013 Geminids (40 s) | IG+YT 11:00 / FB 13:00 | 73 (65) / 6.8 s (17 %) / 47 % / 53 % | 263 / 6 s | 0 |
+  | 014 Black hole sings (39 s) | IG+YT 11:00 / FB 13:00 | 193 (148) / 14.2 s (37 %) / 63 % / 38 % | 201 / 4 s | 0 |
+  | 015 Venus (40 s) | IG+YT 11:00 / FB 13:00 | 245 (214) / 12.6 s (32 %) / 60 % / 40 % | 244 / 5 s | 0 |
+  | **016 Olympus Mons (38 s)** | **challenger C 09:00 all** | **1,313 (1,105) / 21.1 s (56 %) / 74 % / 26 %**, 16 likes, 1 share (~31 h) | **270 / 7 s** | 0 |
+  | 017 Titan memo (40 s) | IG+YT 11:00 / FB 13:00 (15 Dec) | (~5 h old, no row — next run) | (~3 h — next run) | no row yet |
+  Followers: FB Page 34 (flat since 8 Dec); IG 0 (IGEV01 showed 1 on 13 Dec, 0 the other days; 14 Dec empty); YT subs 19 (flat 12–14 Dec). YT channel views (YTEV02): 150 (10 Dec), 1,197 (11 Dec); 12–14 Dec not in yet.
+- VIEWS CEILING BROKEN ON INSTAGRAM: 016 = 1,313 views, 4x the old best (011: 325), and the first video to meet BOTH goals (skip < 30 %, avg watch > 50 %). FB 270 = best FB short too.
+  It is one video, so not proof yet. What 016 had that the others did not: (a) a direct size comparison with things every US viewer knows (Everest, Arizona), (b) one very short, concrete
+  number ("three Everests"), (c) 09:00 Sydney slot, (d) first video with voice_polish. Cannot separate these from one data point.
+- SLOT RE-CHECK (IG): the two best IG shorts ever (016 1,313 and 011 325) were both posted at 09:00 Sydney (5 pm ET); but 003 (169) and 007 (42) were 09:00 too. 11:00 videos: 183/121/163/73/193/245.
+  -> 019 goes to IG at 09:00 as an extra test (YT 11:00, FB 13:00 unchanged); 020 is the all-09:00 challenger anyway. ACTION: after 019 + 020 have ~48 h, decide whether IG moves to 09:00 for good (PLAYBOOK).
+- 019 reuses 016's recipe on purpose: relatable comparisons (bowling ball, diapers -> college, license plate), one number (21 years), big bright real photo (Webb Uranus with rings) and motion from
+  frame 0 (rock flies in, planet tips over at 0.9 s). 514 spoken chars with Riley + Chris -> 34.87 s raw at tempo 1.0 -> 36.4 s total: this pair is fast, ~530 chars would still fit.
+- TIKTOK STILL BLOCKED: 011, 013, 014, 015 and 016 all show 0 views (1–3 days old). Told Bidhan again. Nothing we can fix from Metricool; posts keep publishing on schedule.
+- ACTION: next run, record 017 (corporate-jargon) IG/FB + compare with 014–016; POV #1 from 18–19 Dec; 018 from 18 Dec; check whether 016 keeps growing.
+- ACTION: next run (020), verify the promised teaser "the moon shaped like ravioli" = Pan (NASA Science Cassini page "Cassini Reveals Strange Shape of Saturn's Moon Pan", alt text "a ravioli shaped moon"; PIA21436;
+  size and ridge origin still to verify on science.nasa.gov/saturn/moons/pan/). PIA21436 is small (535x357), upscaled fine at ~560 px wide; look for PIA21449 etc. for more views.
+- Tooling: Wikimedia Commons was rate-limiting (429) hard today -> keep requests few. Webb Uranus came as the labelled STScI version; label lines removed with cv2.inpaint.

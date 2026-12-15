@@ -123,6 +123,7 @@ landmarks, geography or mega-builds here.
   **FINAL SLOT PICK (2026-12-08, after 3 videos per slot A–C):** from video 013 on, post each video on the NEXT Sydney day with **Instagram + YouTube at 11:00 (slot A,
   7 pm ET)** and **Facebook at 13:00 (slot B, 9 pm ET)**. Every 4th video (016, 020, …) is the challenger: all three at 09:00 (slot C). Avoid 07:00 (slot D: worst on FB).
   Log per-platform times in LOG.md; re-check the pick every ~8 videos and after the US/AU daylight-saving changes.
+  **IG TEST (2026-12-15):** 016 got 1,313 IG views at 09:00 Sydney, so 019 posts on Instagram at 09:00 (YT 11:00, FB + TikTok 13:00). 020 = all at 09:00 (challenger). Then decide IG's slot from the numbers.
 - TikTok: short caption + #fyp, tiktokData.title. Instagram: REEL, caption + #reels, firstCommentText = engagement question.
   Facebook: REEL + title + #facebookreels. YouTube: type short, title with #shorts, tags, category SCIENCE_TECHNOLOGY,
   madeForKids false. Captions open with a question, 1 emoji, the key number, 5–6 hashtags, image credit line.

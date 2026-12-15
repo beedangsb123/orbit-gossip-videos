@@ -435,3 +435,22 @@
   Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - ElevenLabs credits left after 018: 16,005 (16,265 before; 260 charged). Fair share 16,265 / 7 days to reset (21 Dec) / 2 = ~1,160/day -> inside.
 - NEXT RUN (019): Fri 18 Dec — IG + YT 11:00, FB 13:00, TikTok 13:00 Sydney. 020 = challenger (slot C 09:00). Cross-promo allowed again from 019.
+
+## 019 — 2026-12-15 (daily run, ~15:53 Sydney) — Space Scandals: "THE INSURANCE CLAIM" — Uranus got knocked over and still lies on its side
+- Format (new): hit-and-run insurance claim — frame 0 = real Webb Uranus + rings turned "upright" + "KNOCKED OVER?!" + rock flying in; POW at 0.92 s, planet tips to its real sideways position (REAL WEBB PHOTO),
+  tries to get up and flops (NEVER GOT BACK UP); ambulance + band-aid, WHO HIT IT?!; mugshot of a masked rocky world next to the real Earth (AT LEAST EARTH-SIZED), HIT AND RUN skid marks; MILKY WAY license plate
+  "?????" + magnifier, ZERO WITNESSES; Uranus rolling round the real Sun (TILTED 98°), bowling lane STRIKE!; claim form THE DAMAGE?; Voyager 2 Uranus half dark, 0->21 YEARS; diaper AGE 0 -> grad cap AGE 21;
+  claim form "Act of SPACE" -> CLAIM DENIED; TOMORROW + real Cassini Pan on a plate "A RAVIOLI MOON?!"; loop STILL LYING DOWN + Zzz. No spoken intro.
+- Voices Riley (F, 99Hm6N8psCBzc1JwEVR2) + Chris (M, iP95p4xoKVk53GoZ742B) — new pair; eleven_v4, stability 0.0, 514 spoken chars (646 sent), 10 lines, tag_lead 0.05, beat_gap 0.3, tempo 1.0
+  (raw 34.87 s), tail 0.08; voice_polish.py; mux loudnorm (measured -14.4 LUFS).
+- Repeatable number: 21 years. Loop: "Meanwhile, Uranus? Still lying down." -> hook. End promise: "Tomorrow on Space Scandals: the moon shaped like ravioli." (Pan)
+- 36.40 s (incl. 1.5 s end card), 24.1 MB, check_edges PASS (20/20). videos/019-uranus-insurance-claim.mp4 (pipeline/render_019.py, videos/019-script.json). Music audio2 default +3, 112 bpm. 2 parallel chunks.
+- Images: Webb NIRCam Uranus 2023 "STScI-Uranus-NIRCam.png" (NASA, ESA, CSA, STScI; PD via Commons; labels removed); PIA18182 (NASA/JPL-Caltech, Voyager 2); GSFC_20171208_Archive_e002131 (NASA Goddard);
+  PIA26681 (NASA/SDO); PIA21436 Pan (NASA/JPL-Caltech/Space Science Institute). Rock, ambulance, plate, alley, forms, diaper, cap, plate + fork = drawn.
+- Facts: NASA Science "Uranus: Facts" (tilt 97.77°; "orbiting the Sun like a rolling ball"; tilt "may be the result of a collision with an Earth-sized object long ago"; "21-year-long, dark winter");
+  Kegerreis et al. 2018 (Durham/NASA Ames, via ScienceDaily 2 Jul 2018: impactor roughly twice Earth's size, ~4 billion years ago) -> worded "top suspect" / "at least as big as Earth" because it is the leading theory, not proven.
+- Scheduled FRI 18 DEC 2026: Instagram **09:00** Sydney (Thu 17 Dec 5 pm ET; IG slot test) 468889740; YouTube 11:00 (7 pm ET) 468889755; Facebook 13:00 (9 pm ET) 468889769; TikTok 13:00 468889779
+  (09:00 TikTok = backlog 008). Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- Cross-promotion #8 (2026-12-15, posts 2026-12-18): one same-platform caption line on all four (IG @thehowonearth, FB Page, YT channel, TikTok @the.how.on.earth). Next one no earlier than ~2026-12-21.
+- ElevenLabs credits left after 019: 14,920 (15,178 before; 258 charged). Fair share 15,178 / 6 days to reset (21 Dec) / 2 = ~1,260/day -> inside.
+- NEXT RUN (020): Sat 19 Dec — CHALLENGER slot C: IG + YT + FB 09:00, TikTok 13:00 Sydney. No cross-promo.
