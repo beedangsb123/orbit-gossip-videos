@@ -68,6 +68,7 @@ landmarks, geography or mega-builds here.
 ## Voices (ElevenLabs eleven_v3 Text-to-Dialogue, stability 0.0) — pipeline/tts_el.py
 - **VOICE POLISH (Bidhan 2026-12-12: some voices sounded crisp, others downgraded/unclear = not professional):** ALWAYS run pipeline/voice_polish.py in the work dir after
   tts_el.py and before audio2.py (same EQ/compression on every line + every line matched to the same speech level), and mux with `-af loudnorm=I=-14:TP=-1.5:LRA=9`.
+  After tts_el.py check every line's first word starts at ~0.15 s in meta.json (0.0 = bad cut; v4 cutter fixed 2026-12-16).
   Keep tempo at 1.0 (shorten the script instead of speeding up). Don't re-edit already-made videos.
 - Video 001 used Laura (F, FGY2WhTYpPnrIDTdsKH5) + Liam (M, TX3LPaxmHKxFdv7VOQHJ). Use a DIFFERENT lively pair each
   video (premade voices: Jessica cgSgspJ2msm6clMCkdW9, Sarah EXAVITQu4vr4xnSDxMaL, Alice Xb7hH8MSUJpSbSDYk0k2, Matilda

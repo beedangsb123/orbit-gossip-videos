@@ -398,10 +398,35 @@
 - 019 reuses 016's recipe on purpose: relatable comparisons (bowling ball, diapers -> college, license plate), one number (21 years), big bright real photo (Webb Uranus with rings) and motion from
   frame 0 (rock flies in, planet tips over at 0.9 s). 514 spoken chars with Riley + Chris -> 34.87 s raw at tempo 1.0 -> 36.4 s total: this pair is fast, ~530 chars would still fit.
 - TIKTOK STILL BLOCKED: 011, 013, 014, 015 and 016 all show 0 views (1–3 days old). Told Bidhan again. Nothing we can fix from Metricool; posts keep publishing on schedule.
-- ACTION: next run, record 017 (corporate-jargon) IG/FB + compare with 014–016; POV #1 from 18–19 Dec; 018 from 18 Dec; check whether 016 keeps growing.
-- ACTION: next run (020), verify the promised teaser "the moon shaped like ravioli" = Pan (NASA Science Cassini page "Cassini Reveals Strange Shape of Saturn's Moon Pan", alt text "a ravioli shaped moon"; PIA21436;
+- DONE (2026-12-16: 017 IG only 8 views at last sync / FB 234, 016 still growing: IG 1,330, FB 937; POV #1 + 018 carried) ACTION: next run, record 017 (corporate-jargon) IG/FB + compare with 014–016; POV #1 from 18–19 Dec; 018 from 18 Dec; check whether 016 keeps growing.
+- DONE (2026-12-16, see LOG 020) ACTION: next run (020), verify the promised teaser "the moon shaped like ravioli" = Pan (NASA Science Cassini page "Cassini Reveals Strange Shape of Saturn's Moon Pan", alt text "a ravioli shaped moon"; PIA21436;
   size and ridge origin still to verify on science.nasa.gov/saturn/moons/pan/). PIA21436 is small (535x357), upscaled fine at ~560 px wide; look for PIA21449 etc. for more views.
 - Tooling: Wikimedia Commons was rate-limiting (429) hard today -> keep requests few. Webb Uranus came as the labelled STScI version; label lines removed with cv2.inpaint.
 
 ## 2026-12-16 (Bidhan live): TikTok paused
 - Bidhan: "Leave tiktok for now" -> pause posting. 9 waiting TikTok posts set to draft. Skip TikTok scheduling, TikTok view checks and TikTok cross-promos until he says resume.
+
+## 2026-12-16 (run for 020)
+- All posts of 017 and POV #1 (IG Dg_Rih0hBN3, YT fQZtOkkl87c, FB 1511552904267991) PUBLISHED. No failed posts. 018 (17 Dec) and 019 (18 Dec) PENDING as scheduled. TikTok still paused (9 drafts untouched).
+- Slot table (Metricool; IG views (reach) / avg watch (share of length) / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 014 Black hole sings (39 s) | IG+YT 11:00 / FB 13:00 | 193 (148) / 14.2 s (36 %) / 63 % / 38 % | 201 / 4 s | 1,262 / 18 s |
+  | 015 Venus (40 s) | IG+YT 11:00 / FB 13:00 | 245 (214) / 12.6 s (31 %) / 60 % / 40 % | 244 / 5 s | 1,054 / 16 s |
+  | **016 Olympus Mons (38 s)** | **challenger C 09:00 all** | **1,330 (1,114) / 20.9 s (55 %) / 73 % / 27 %** | **937 / 6 s** (270 yesterday) | 1,286 / 16 s |
+  | 017 Titan memo (40 s) | IG+YT 11:00 / FB 13:00 (15 Dec) | 8 (8) / 12.9 s / 50 % / 50 % (last sync, ~29 h after posting; may lag) | 234 / 7 s (~27 h) | no row yet |
+  | POV #1 Jupiter (79 s) | IG+YT 11:00 / FB 13:00 (16 Dec) | (~5 h old, no row) | (~3 h, no row) | no row yet |
+  Followers: FB Page 35 (+1, first gain since 8 Dec); IG 1 (IGEV01 13 + 14 Dec); YT subs 19 (flat 12–15 Dec). YT channel views (YTEV02): 1,197 (11 Dec), 1,184 (12 Dec); 13–15 Dec not in yet.
+- NEW DATA: YouTube per-video views now work (connector "videos published in range": YTVP02 date, YTVP17 title, YTVP06 views, YTVP08 avg view s, YTVP09 likes). Use them every run.
+  YouTube is NOT stuck at ~300: 11 of 16 Shorts have 1,000–1,440 views (best: 006 Saturn 1,438, 011 diamonds 1,404, 003 neutron star 1,383). Weak ones: 013 Geminids 125, 005 Io 143, 010 space smell 216,
+  001 340, 004 Uranus 492. So YT's own plateau is ~1,000–1,400, and the next lever there is avg view (14–18 s of ~38 s) and subs (~1 per 1,000 views).
+- Views-ceiling verdict: 016 beat ~300 on IG (1,330), FB (937) and YT (1,286) at once. It remains the only one on IG/FB. FB's jump came on day 2–3, so judge FB at 72 h, not 24 h.
+  016 was also the only recent video where all networks posted at 09:00 Sydney. 019 (IG 09:00) + 020 (all 09:00) test that.
+- 020 reuses 016's recipe: one big bright real object filling frame 0, US comparison (Manhattan), one number (17 miles), an everyday-object gag (ravioli) that needs no science knowledge.
+- AUDIO BUG FOUND + FIXED (pipeline/tts_el.py split_at): with eleven_v4 the line cutter looked FORWARD for silence and could move the first words of a line ("And I'd", "And Pan", "So") onto the end of the
+  previous line, so captions/visuals changed late and words at the cut could be clipped. Now it takes the quietest 60 ms just before the boundary for v4. Videos 008–019 were cut the old way (left as made). May also have
+  been part of "unclear voices". Rule: after tts_el.py, check that every line's first word starts at ~0.15 s in meta.json (0.0 = wrong cut).
+- ACTION: next run, record 018 (posts 17 Dec), POV #1 and 017's settled IG number (8 = real or lag?); if 017 stays < 50 on IG, don't repeat the corporate-jargon format there.
+- ACTION: next run (021), write the promised "planet hiding three baby moons" = STORM 58 (trending, 9 Dec 2026). It is three CANDIDATE exomoons, so keep the "?" and say "candidates"/"maybe": Webb, ApJ Letters,
+  ~8 Jupiter masses, ~1,500 light-years (Orion Nebula), ~1 million years old, moons likely 3–7x Earth's size, orbits from under 1 to ~5 days; 2 transits for one, 1 each for the others; dust clumps not ruled out.
+  Sources: EurekAlert 1154656; arXiv 2612.13877; Smithsonian (SAO) 15 Dec 2026. Re-verify in the paper.

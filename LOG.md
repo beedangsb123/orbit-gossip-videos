@@ -459,3 +459,21 @@
 - 9 waiting TikTok posts changed to DRAFT in Metricool (new ids): POV #1 470279879, 010 470279886, 018 470279897, 008 470279908, 019 470279924, 007 470279934, 006-short 470279946, 005 470279964,
   004 470280034. 012 had already gone out at 09:00 today (7719654914992901384). IG/FB/YT posts unchanged.
 - NEXT RUN (020) correction: Sat 19 Dec, IG + YT + FB 09:00 Sydney — no TikTok.
+
+## 020 — 2026-12-16 (daily run, ~15:53 Sydney) — Space Scandals: "TODAY'S SPECIAL" — Pan, Saturn's moon shaped like ravioli
+- Format (new): restaurant / recipe — frame 0 = real Cassini Pan (985 px wide) + "RAVIOLI MOON?!" at 0.0 s, ring pulse, fork jabs in at 0.42 s, SPACE SCANDALS 0.6 s, REAL PHOTO chip; Pan turns pasta-coloured on a
+  plate with sauce + basil "TODAY'S SPECIAL"; parmesan shaker; HELLO MY NAME IS PAN tag -> tossed in a frying pan; real ISS night photo of New York with Pan to rough scale (MANHATTAN 13 MILES vs 17 MILES WIDE);
+  order ticket x1 -> x2; recipe card, ball of ice, parked in real Saturn's rings, crumbs raining on the waist (ridge grows), DOUGH BELT; Saturn under parmesan; Pan with a face licking the plate -> LICKED CLEAN;
+  real photo of Pan in its gap, 0->200 MILES, ≈ NEW YORK TO D.C.; TOMORROW + cartoon planet + 3 baby moons with pacifiers; loop: fork CLINK, STILL AL DENTE. No spoken intro.
+- Voices Jessica (F, cgSgspJ2msm6clMCkdW9) + Liam (M, TX3LPaxmHKxFdv7VOQHJ) — new pair; eleven_v4, stability 0.0, 522 spoken chars (648 sent), 10 lines, tag_lead 0.05, beat_gap 0.3, tempo 1.0, tail 0.08;
+  voice_polish.py; loudnorm (measured -14.3 LUFS). Line cutter fixed for v4 (see LEARNINGS).
+- Repeatable number: 17 miles. Loop: "Meanwhile, Pan? Still al dente." -> hook. End promise: "Tomorrow on Space Scandals: a planet hiding three baby moons?!" (STORM 58, candidates).
+- 38.27 s (incl. 1.5 s end card), 25.4 MB, check_edges PASS (21/21). videos/020-pan-ravioli-moon.mp4 (pipeline/render_020.py, imports helpers from render_019.py; videos/020-script.json). Music audio2 default +3, 112 bpm.
+- Images: PIA21436 Pan and PIA11141 Saturn, PIA08317 Pan in the Encke Gap (NASA/JPL-Caltech/Space Science Institute, Cassini); iss035e008051 New York at night (NASA). Pan upscaled 5x (cubic + bilateral + sharpen),
+  cut out on its own contour, pasta tint = multiply. Rest drawn.
+- Facts: NASA Science "Pan" (mean radius 8.8 mi / 14.1 km -> 17.6 mi across; Encke Gap 200 mi / 325 km); NASA/JPL PIA21436 caption (ring material accreted on a denser icy core; after Pan cleared its gap, material "raining
+  down" on the equator built the thin ridge); JPL 2007 release on Porter et al. (Science). Manhattan ~13.4 mi long. On-screen note that the rings are mostly water ice (parmesan = joke). NASA's own alt text calls Pan ravioli-shaped.
+- Scheduled SAT 19 DEC 2026, all 09:00 Sydney (challenger slot C; Fri 18 Dec 5 pm ET / 2 pm PT): Instagram 470595028; YouTube 470595040; Facebook 470595058. No TikTok (paused by Bidhan). No cross-promotion.
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits left after 020: 11,934 (12,193 before; 259 charged). Fair share 12,193 / 5 days to reset (21 Dec) / 2 = ~1,220/day -> inside.
+- NEXT RUN (021): Sun 20 Dec — IG per 019's 09:00 test result (else 11:00), YT 11:00, FB 13:00 Sydney; no TikTok. Cross-promo allowed again from 21 Dec.
