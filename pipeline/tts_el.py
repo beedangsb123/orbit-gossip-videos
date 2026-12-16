@@ -198,6 +198,13 @@ if __name__ == "__main__":
     W10 = int(0.01 * sr); NW = len(a) // W10
     R = np.sqrt((a[:NW * W10].reshape(NW, W10) ** 2).mean(1))
     def split_at(b):
+        # 2026-12-16 (video 020): eleven_v4 segment starts sit ON the next line's voice onset and v4 has room tone above the
+        # 0.008 threshold, so the forward search cut the next line's first words off ("And I'd", "And Pan"). For v4 take the
+        # quietest 60 ms in the window just before the boundary instead.
+        if str(S.get("model_id", "")).startswith("eleven_v4"):
+            qa, qb = max(0, int((b - 0.35) * 100)), min(NW - 8, int((b + 0.06) * 100))
+            m = [R[q:q + 6].mean() for q in range(qa, qb)]
+            return (qa + int(np.argmin(m)) + 3) / 100
         q0 = int(b * 100); q1 = min(NW - 8, q0 + 80)
         for q in range(q0, q1):
             if (R[q:q + 8] < 0.008).all(): return (q + 4) / 100

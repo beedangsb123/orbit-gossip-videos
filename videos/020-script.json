@@ -1,0 +1,82 @@
+{
+ "voices": {
+  "F": {
+   "el": "cgSgspJ2msm6clMCkdW9",
+   "name": "Jessica"
+  },
+  "M": {
+   "el": "TX3LPaxmHKxFdv7VOQHJ",
+   "name": "Liam"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.08,
+ "tempo": 1.0,
+ "tag_lead": 0.05,
+ "beat_gap": 0.3,
+ "lines": [
+  [
+   "This is a real moon, and it's shaped like ravioli.",
+   "This is a REAL MOON, and it's shaped like RAVIOLI.",
+   "F",
+   "excited"
+  ],
+  [
+   "Somebody pass the parmesan!",
+   "Somebody PASS the PARMESAN!",
+   "M",
+   "surprised"
+  ],
+  [
+   "Its name is Pan. Yes, like the thing you cook in.",
+   "Its NAME is PAN. YES, like the THING you COOK in.",
+   "F",
+   "playful"
+  ],
+  [
+   "And this ravioli is longer than Manhattan. Seventeen miles wide!",
+   "And this RAVIOLI is LONGER than MANHATTAN. SEVENTEEN MILES wide!",
+   "F",
+   "excited"
+  ],
+  [
+   "And I'd still order seconds!",
+   "And I'd STILL order SECONDS!",
+   "M",
+   "laughs"
+  ],
+  [
+   "The recipe? Take a ball of ice, park it in Saturn's rings, and let the crumbs rain down around its waist.",
+   "The RECIPE? Take a BALL of ICE, park it in SATURN'S RINGS, and let the CRUMBS RAIN DOWN around its WAIST.",
+   "F",
+   "mischievous"
+  ],
+  [
+   "So Saturn's rings are just parmesan?!",
+   "So SATURN'S RINGS are JUST PARMESAN?!",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "And Pan licked its plate clean. It left a gap two hundred miles wide!",
+   "And PAN LICKED its PLATE CLEAN. It left a GAP TWO HUNDRED MILES wide!",
+   "F",
+   "playful"
+  ],
+  [
+   "Tomorrow on Space Scandals: a planet hiding three baby moons?!",
+   "TOMORROW on SPACE SCANDALS: a PLANET hiding THREE BABY MOONS?!",
+   "M",
+   "excited"
+  ],
+  [
+   "Meanwhile, Pan? Still al dente.",
+   "MEANWHILE, PAN? STILL AL DENTE.",
+   "F",
+   "sarcastic"
+  ]
+ ]
+}
