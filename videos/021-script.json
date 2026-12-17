@@ -1,0 +1,15 @@
+{"voices":{"F":{"el":"FGY2WhTYpPnrIDTdsKH5","name":"Laura"},"M":{"el":"iP95p4xoKVk53GoZ742B","name":"Chris"}},
+"model_id":"eleven_v4","settings":{"stability":0.0},"tail":0.08,"tempo":1.0,"tag_lead":0.05,"beat_gap":0.3,
+"lines":[
+["This giant planet may be hiding three babies!","This GIANT PLANET may be HIDING THREE BABIES!","F","excited"],
+["Three?! Who's the father?!","THREE?! WHO'S the FATHER?!","M","surprised"],
+["NASA's Webb watched it for thirty-six hours, and the light kept dipping.","NASA'S WEBB WATCHED it for 36 HOURS, and the LIGHT kept DIPPING.","F","mischievous"],
+["Somebody keeps walking past the lamp!","SOMEBODY keeps WALKING past the LAMP!","M","playful"],
+["The suspects? Newborn moons. A million years old, and up to seven times as wide as Earth.","The SUSPECTS? NEWBORN MOONS. A MILLION years old, and UP TO SEVEN TIMES as WIDE as EARTH.","F","excited"],
+["A million, and still living at home?!","A MILLION, and STILL LIVING at HOME?!","M","sarcastic"],
+["And they're quick. L.A. to New York in ninety seconds!","And they're QUICK. L.A. to NEW YORK in NINETY SECONDS!","F","excited"],
+["My luggage would take three days.","My LUGGAGE would take THREE DAYS.","M","sarcastic"],
+["It's not proven yet, though. It could just be dust.","It's NOT PROVEN yet, though. It COULD just be DUST.","F","playful"],
+["Dust?! I already bought three strollers!","DUST?! I ALREADY bought THREE STROLLERS!","M","surprised"],
+["Tomorrow on Space Scandals: the doomed moon of Mars.","TOMORROW on SPACE SCANDALS: the DOOMED MOON of MARS.","F","mischievous"],
+["Meanwhile, the planet? No comment.","MEANWHILE, the PLANET? NO COMMENT.","M","playful"]]}

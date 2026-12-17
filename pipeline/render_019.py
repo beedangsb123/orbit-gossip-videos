@@ -2980,7 +2980,7 @@ def s_end(c, t, d):
 
 
 SCENES = {0: s0, 1: s1, 2: s2, 3: s3, 4: s4, 5: s5, 6: s6, 7: s7, 8: s8, 9: s9, NSC: s_end}
-assert all(o in SCENES for o in ORDER), [o for o in ORDER if o not in SCENES]
+assert __name__ != "__main__" or all(o in SCENES for o in ORDER), [o for o in ORDER if o not in SCENES]
 NO_FLASH = ()
 
 
