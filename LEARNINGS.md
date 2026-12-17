@@ -457,3 +457,10 @@
 - ACTION: next run (022), write the promised "doomed moon of Mars" = Phobos. NASA Goddard "Phobos is Falling Apart": ~3,700 mi (6,000 km) above Mars, pulled in ~6.6 ft (2 m) per century, expected to be torn apart in
   30–50 million years, grooves = possible "stretch marks". So say "torn apart / maybe a ring", not "will definitely crash". Image PIA10368.
 - ACTION: next run, record 018 (IG/FB/YT), 019 (IG 09:00 test, posts 18 Dec) and POV #1 at 48–72 h (esp. FB); give Bidhan the final POV comparison and ask nothing else.
+
+## 2026-12-17 (Bidhan live, after 021): clipped last words
+- Cause: tts_el.py ended each line at about -32 dB, so soft endings (dust, Earth, comment) were cut, and the music/effects covered the rest. FIXED in the pipeline: v4 lines now run down to -56 dB and get real silence after them;
+  voice_polish.py lifts the end of the last word (max +5 dB); audio2.py turns effects down while someone speaks. Use tail 0.14. "L.A." now stays one word.
+- Check every run: send the final mp4's audio to ElevenLabs speech-to-text; every word must match the script (021 v1 was heard as "More on Space Scandals" instead of "Tomorrow").
+- 019 and 020 were made before this fix and may have the same clipped endings.
+- 0.95x speech was used for 021 v2. OPEN: asked Bidhan whether every future video should be 0.95x (then aim for ~470 characters to stay under 40 s); until he answers keep tempo 1.0.

@@ -495,3 +495,8 @@
   Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - ElevenLabs credits left after 021: 11,220 (11,510 before; 290 charged). Fair share 11,510 / 4 days to reset (21 Dec) / 2 = ~1,440/day -> inside.
 - NEXT RUN (022): Mon 21 Dec — IG + YT 11:00, FB 13:00 Sydney unless 019/020 show 09:00 is better; no TikTok. Cross-promo allowed again.
+
+### 021 v2 — 2026-12-17 ~17:03 Sydney (Bidhan live: "No comment or no commitment? … the last word of sentences are incomplete sometimes … you can go 0.95x")
+- Re-cut from the same recording with full word endings, tempo 0.95, tail 0.14; last line re-recorded ("No... comment.", take spliced in by hand). 43.0 s (over the 40 s rule because of the slower speech; nothing cut).
+  check_edges PASS, -14.7 LUFS, speech-to-text reads every word correctly. File: videos/021-planet-three-secret-babies-v2.mp4 (v1 removed).
+- Posts updated in place, same times: Instagram 472317555, YouTube 472317575, Facebook 472317592 (replace the ids above). ElevenLabs credits left: 11,148.
