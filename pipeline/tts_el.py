@@ -77,7 +77,7 @@ def words_from_alignment(al):
             continue
         # 2026-11-25: v3 dialogue alignment can join two lines with NO space ("snacks.No") -> the next line's first word
         # was glued to the previous line's last word (wrong caption timing). Split at [.?!…] + capital/digit.
-        if cur and cur[-1] in ".?!…" and (c.isupper() or c.isdigit()):
+        if cur and len(cur.replace(".", "")) > 1 and cur[-1] in ".?!…" and (c.isupper() or c.isdigit()):   # not inside initials (L.A.)
             out.append((cur, t0, t1, ci)); cur = ""
         if not cur: t0 = a_; ci = k
         cur += c; t1 = b_
@@ -229,12 +229,17 @@ if __name__ == "__main__":
         cut = max(0.0, on - lead)
         # end: last sustained voice, never before the last word's end
         last = len(x) / sr
+        # 2026-12-17 (Bidhan: "the last word of sentences is incomplete sometimes"): thr is ~-32 dB, so soft endings (dust, comment, Earth) were cut.
+        # v4 silence is ~-87 dB, so follow the voice down to -56 dB there.
+        thr_end = 0.0016 if str(S.get("model_id", "")).startswith("eleven_v4") else thr
         for q in range(nw - 1, 0, -1):
-            if rms[q] > thr: last = (q + 1) * win / sr; break
+            if rms[q] > thr_end: last = (q + 1) * win / sr; break
         if ws: last = max(last, ws[-1][1] - w0 + 0.25)      # v3 stretches the last word's END over the pause: trust energy
         if ws: ws[0][1] = max(ws[0][1], w0 + on - 0.02)      # ...and the first word's START over the lead-in silence
         if ws: ws[-1][2] = min(ws[-1][2], w0 + last)
         x = x[int(cut * sr):int(min(len(x) / sr, last + TAIL) * sr)]
+        want = int((last + TAIL - cut) * sr)                  # the boundary may sit closer than TAIL -> pad with real silence
+        if len(x) < want: x = np.concatenate([x * np.r_[np.ones(len(x) - 200), np.linspace(1, 0, 200)], np.zeros(want - len(x))])
         fade = int(0.012 * sr); x[:fade] *= np.linspace(0, 1, fade); x[-fade:] *= np.linspace(1, 0, fade)
         ws = [[w, max(0.0, t0 - w0 - cut), max(0.0, t1 - w0 - cut)] for w, t0, t1 in ws]
         if i == NL - 1 and len(x) > sr // 10 and np.sqrt((x[-int(0.05 * sr):] ** 2).mean()) > 0.02:

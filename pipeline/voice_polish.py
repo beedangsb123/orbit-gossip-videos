@@ -14,6 +14,14 @@ for i in range(len(meta)):
     if not os.path.exists(f"raw_lines/l{i}.wav"): shutil.copy(f"l{i}.wav", f"raw_lines/l{i}.wav")
     subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", f"raw_lines/l{i}.wav", "-af", CH, "-ar", "44100", "-ac", "1", f"_c{i}.wav"])
     x, sr = sf.read(f"_c{i}.wav")
+    # 2026-12-17: lift the soft ending of the LAST word (up to +5 dB, towards 9 dB under the line's loudness) so "comment", "dust", "Earth" stay audible over the music
+    ws = meta[i].get("words") or []
+    if ws:
+        q = int(0.01 * sr); n = len(x) // q; e = np.sqrt(np.convolve((x[:n * q].reshape(n, q) ** 2).mean(1), np.ones(6) / 6, mode="same")); ref = np.sqrt((e[e > 10 ** (-40 / 20)] ** 2).mean()) * 10 ** (-9 / 20)
+        a0 = int(max(0, ws[-1][1]) * 100); gdb = np.zeros(n)
+        for k in range(a0, n):
+            if e[k] > 10 ** (-54 / 20): gdb[k] = np.clip(20 * np.log10(ref / e[k]), 0, 5)
+        gdb = np.convolve(gdb, np.ones(7) / 7, mode="same"); x = x.copy(); x[:n * q] *= 10 ** (np.interp(np.arange(n * q) / q, np.arange(n) + .5, gdb) / 20)
     w = int(0.02 * sr); fr = x[:len(x) // w * w].reshape(-1, w); r = np.sqrt((fr ** 2).mean(1)); act = r[r > 10 ** (-45 / 20)]
     rms = np.sqrt((act ** 2).mean()) if len(act) else 1e-3; g = 10 ** (-20 / 20) / rms
     sf.write(f"l{i}.wav", np.clip(x * g, -0.98, 0.98), sr); os.remove(f"_c{i}.wav")

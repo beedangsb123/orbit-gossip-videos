@@ -226,7 +226,9 @@ if np.any(news): news = news / (np.max(np.abs(news)) + 1e-9) * 0.75
 import os
 if os.environ.get("STEMS"):   # 2026-12-12: separate stems so another mixer can treat the voice (Nuance call sample)
     np.savez("stems.npz", voice=voice[:int(T * SR)], music=music[:int(T * SR)], sfx=sfx[:int(T * SR)], sr=SR)
-mix = voice + music + 0.6 * sfx + news
+# 2026-12-17: effects also step back while someone talks (a ding hid the start of "Tomorrow")
+vk = np.convolve(np.clip(env / 0.03, 0, 1), np.ones(6615) / 6615, mode="same")
+mix = voice + music + 0.6 * (1 - 0.45 * vk[:len(sfx)]) * sfx + news
 mix = mix[:int(T * SR)]
 mix = mix / np.max(np.abs(mix)) * 0.95
 sf.write("mix.wav", np.stack([mix, mix], 1), SR)
