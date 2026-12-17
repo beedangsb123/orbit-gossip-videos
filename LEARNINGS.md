@@ -354,7 +354,7 @@
   statement", "Love the synergy". New pair Sarah (F) + Will (M) on eleven_v4; 532 spoken chars -> 40.25 s raw at tag_lead 0.3 -> tag_lead 0.05 + beat_gap 0.3 (--reuse, free)
   -> 39.46 s -> tempo 1.035 -> 38.14 s + 1.5 s card = 39.64 s. Lesson: ~530 chars with Sarah/Will is ~1 s too long at tempo 1.0 -> aim ~490 chars for this pace.
 - DONE (2026-12-14: 015 IG 223 / skip 39 %, FB 188; 014 TikTok 0, 013 TikTok 0, 015 TikTok 0; 016 only ~7 h old -> carried) next run, record 015 (IG/FB/YT/TikTok) + 016 (challenger slot C 09:00) + 014/013 TikTok views; compare 016 IG skip vs 014 (35 %).
-- ACTION: 2–3 days after 15 Dec, compare 017 (corporate-jargon format) IG skip / avg watch with 014–016; if better, use the jargon format again (log it).
+- DONE (2026-12-17: IG 11 / skip 55 %, YT 2, FB 378 -> worse than 014–016 on IG + YT) ACTION: 2–3 days after 15 Dec, compare 017 (corporate-jargon format) IG skip / avg watch with 014–016; if better, use the jargon format again (log it).
 
 ## 2026-12-14 (run for 018)
 - All posts of 015 (IG/FB/YT/TikTok), 016 (IG Dg555HbsqAM, FB 2415267759308583, YT tQvBjyUccm8, TikTok 7718974297359813896) and TikTok backlog 013 + 011
@@ -426,7 +426,34 @@
 - AUDIO BUG FOUND + FIXED (pipeline/tts_el.py split_at): with eleven_v4 the line cutter looked FORWARD for silence and could move the first words of a line ("And I'd", "And Pan", "So") onto the end of the
   previous line, so captions/visuals changed late and words at the cut could be clipped. Now it takes the quietest 60 ms just before the boundary for v4. Videos 008–019 were cut the old way (left as made). May also have
   been part of "unclear voices". Rule: after tts_el.py, check that every line's first word starts at ~0.15 s in meta.json (0.0 = wrong cut).
-- ACTION: next run, record 018 (posts 17 Dec), POV #1 and 017's settled IG number (8 = real or lag?); if 017 stays < 50 on IG, don't repeat the corporate-jargon format there.
-- ACTION: next run (021), write the promised "planet hiding three baby moons" = STORM 58 (trending, 9 Dec 2026). It is three CANDIDATE exomoons, so keep the "?" and say "candidates"/"maybe": Webb, ApJ Letters,
+- DONE (2026-12-17: 017 IG stayed at 11 -> real flop, jargon format not repeated; POV #1 interim recorded; 018 only ~5 h old -> carried) ACTION: next run, record 018 (posts 17 Dec), POV #1 and 017's settled IG number (8 = real or lag?); if 017 stays < 50 on IG, don't repeat the corporate-jargon format there.
+- DONE (2026-12-17, video 021) ACTION: next run (021), write the promised "planet hiding three baby moons" = STORM 58 (trending, 9 Dec 2026). It is three CANDIDATE exomoons, so keep the "?" and say "candidates"/"maybe": Webb, ApJ Letters,
   ~8 Jupiter masses, ~1,500 light-years (Orion Nebula), ~1 million years old, moons likely 3–7x Earth's size, orbits from under 1 to ~5 days; 2 transits for one, 1 each for the others; dust clumps not ruled out.
   Sources: EurekAlert 1154656; arXiv 2612.13877; Smithsonian (SAO) 15 Dec 2026. Re-verify in the paper.
+
+## 2026-12-17 (run for 021)
+- All posts of 018 (IG DhB2T7VBd_L, YT RhHhM313bZ0, FB 29498321949825752) PUBLISHED. No failed posts. 019 (18 Dec) and 020 (19 Dec) PENDING as scheduled. TikTok still paused (9 drafts untouched).
+- Slot table (Metricool; IG views (reach) / avg watch (share of length) / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 013 Geminids (40 s) | IG+YT 11:00 / FB 13:00 | 73 (65) / 6.8 s (17 %) / 47 % / 53 % (final) | 263 / 6 s | 125 / 13 s |
+  | 014 Black hole sings (39 s) | IG+YT 11:00 / FB 13:00 | 194 (149) / 14.1 s (36 %) / 62 % / 38 % (final) | 201 / 4 s | 1,301 / 17 s |
+  | 015 Venus (40 s) | IG+YT 11:00 / FB 13:00 | 246 (215) / 12.6 s (31 %) / 60 % / 40 % (final) | 244 / 5 s | 1,053 / 16 s |
+  | 016 Olympus Mons (38 s) | challenger 09:00 all | 1,331 (1,114) / 20.9 s (56 %) / 73 % / 27 % (final) | 940 / 7 s | 1,324 / 16 s |
+  | 017 Titan memo (40 s) | IG+YT 11:00 / FB 13:00 | **11 (10)** / 12.0 s (30 %) / 46 % / 55 % (~53 h: real, not lag) | 378 / 6 s | **2** / 17 s |
+  | **POV #1 Jupiter (79 s)** | IG+YT 11:00 / FB 13:00 (16 Dec) | **1,446 (1,184) / 36.6 s (46 %) / 73 % / 28 %, 28 likes** (~29 h) | 219 / 9 s (~27 h) | **1,312 / 34 s** (~29 h) |
+  | 018 Mercury shrinking (39 s) | IG+YT 11:00 / FB 13:00 (17 Dec) | (~5 h old, no row) | (~3 h, no row) | no row yet |
+  Followers: FB Page 36 (34 -> 35 -> 36); IG 4 (IGEV01 15 Dec; 1 on 14 Dec); YT subs 21 (19 -> 21 on 16 Dec). YT channel views (YTEV02): 1,184 (12 Dec), 1,325 (13 Dec); 14–16 Dec not in yet.
+- POV #1 INTERIM (~29 h): best IG reel ever (1,446, beats 016), twice the watch time of any other video on IG (36.6 s) and YT (34 s vs 14–18 s), most likes, and the best follower movement so far on all three
+  (dates overlap, so not proof it was the POV). FB only 219 yet, but FB grew on day 2–3 for 016. Told Bidhan; NO new POV until he says go.
+- SLOT: POV #1 got 1,446 on IG at 11:00, so 09:00 is not what made 016 work. Content/hook decides. 021 stays on 11:00; decide the IG slot after 019 (09:00) + 020 (all 09:00).
+- What the two IG breakouts (016, POV #1) share: one big bright real planet photo in frame 0, a plain-English "could YOU / could Everest" comparison, numbers that count up on screen. 017 (memo, office jokes, dim orange
+  haze) flopped on IG AND YouTube -> don't use the corporate-jargon memo format again unless Bidhan asks.
+- Views-ceiling verdict: the ~300 ceiling is broken by 2 of the last 5 measured videos on IG (1,331 and 1,446), not yet consistently.
+- 021 = STORM 58 (promised in 020). New format "paparazzi stakeout". Planet = Hubble's Jupiter photo tinted as a STAND-IN (tagged on screen) because no photo of STORM 58 exists; background = real Webb Orion Nebula.
+  Everything worded "may be"/candidate and "could just be dust" is spoken. Distance not spoken (papers ~1,300 ly, press release ~1,500 ly).
+- Tooling: render_019.py's scene assert only runs when it is the main script (so 12-line scripts can import it). "L.A." is cut into two words by tts_el.py -> merged in meta.json by hand; avoid dotted initials.
+  ESASky screenshots have a pink crosshair in the middle -> inpaint. render_021.py has deco() (diagonal stripes) so flat rooms pass check_edges.
+- ACTION: next run (022), write the promised "doomed moon of Mars" = Phobos. NASA Goddard "Phobos is Falling Apart": ~3,700 mi (6,000 km) above Mars, pulled in ~6.6 ft (2 m) per century, expected to be torn apart in
+  30–50 million years, grooves = possible "stretch marks". So say "torn apart / maybe a ring", not "will definitely crash". Image PIA10368.
+- ACTION: next run, record 018 (IG/FB/YT), 019 (IG 09:00 test, posts 18 Dec) and POV #1 at 48–72 h (esp. FB); give Bidhan the final POV comparison and ask nothing else.

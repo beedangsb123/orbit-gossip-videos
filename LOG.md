@@ -477,3 +477,21 @@
   Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - ElevenLabs credits left after 020: 11,934 (12,193 before; 259 charged). Fair share 12,193 / 5 days to reset (21 Dec) / 2 = ~1,220/day -> inside.
 - NEXT RUN (021): Sun 20 Dec — IG per 019's 09:00 test result (else 11:00), YT 11:00, FB 13:00 Sydney; no TikTok. Cross-promo allowed again from 21 Dec.
+
+## 021 — 2026-12-17 (daily run, ~15:53 Sydney) — Space Scandals: "THE STAKEOUT" — STORM 58, the giant planet that may be hiding three newborn moons
+- Format (new): paparazzi stakeout / paternity gossip — frame 0 = real Webb Orion Nebula full bleed + huge glowing planet with nervous eyes + "3 SECRET BABIES?!" at 0.0 s, baby moon peeks out at 0.38 s, banner 0.6 s, all three
+  on "three" + CAUGHT!; birth certificate FATHER: ???; Webb with binoculars, 0->36 HOURS; light curve drawing 4 dips as the babies cross; planet as a floor lamp, moon walks past and it dims; police line-up; birthday cake
+  AGE 1,000,000; 7 real Earths across one moon; couch + RENT DUE; 0->28 MILES A SECOND; L.A. -> New York over NASA night lights, 0->90 SECONDS; baggage claim 3 DAYS LATER; case file NOT PROVEN; moons turn into dust bunnies;
+  three strollers NO REFUNDS; TOMORROW + real Phobos over real Mars; loop: mics, sunglasses, NO COMMENT. No spoken intro.
+- Voices Laura (F, FGY2WhTYpPnrIDTdsKH5) + Chris (M, iP95p4xoKVk53GoZ742B) — new pair; eleven_v4, stability 0.0, 570 spoken chars (725 sent), 12 lines, tag_lead 0.05, beat_gap 0.3, tempo 1.0 (36.89 s), tail 0.08;
+  voice_polish.py; loudnorm (measured -14.5 LUFS).
+- Repeatable number: ninety seconds (L.A. to New York). Loop: "Meanwhile, the planet? No comment." -> hook. End promise: "Tomorrow on Space Scandals: the doomed moon of Mars." (Phobos)
+- 38.40 s (incl. 1.5 s end card), 26.3 MB, check_edges PASS (21/21). videos/021-planet-three-secret-babies.mp4 (pipeline/render_021.py, imports render_019 + render_020; videos/021-script.json). Music audio2 default +3, 112 bpm.
+- Images: ann2301b Orion Nebula, Webb NIRCam (NASA, ESA, CSA; M. McCaughrean, S. Pearson; crosshair removed); GSFC_20171208_Archive_e000103 Jupiter (NASA/ESA Hubble, tinted stand-in); GSFC_20171208_Archive_e001590 US city lights;
+  GSFC_20171208_Archive_e002131 Earth; PIA00407 Mars (NASA/JPL/USGS); PIA10368 Phobos (NASA/JPL-Caltech/Univ. of Arizona). Moons, Webb, lamp, props = drawn.
+- Facts: Vanderburg et al. 2026, ApJL (arXiv 2612.13875): ~8.5 Jupiter masses, two 18 h Webb visits, four dips, three candidate moons, ~1 million years, dust clumps not excluded; Center for Astrophysics release 9 Dec 2026: moons
+  3–7x Earth's size, up to 45 km/s (28 mi/s). 2,450 mi / 28 = 88 s.
+- Scheduled SUN 20 DEC 2026: Instagram 11:00 Sydney (Sat 19 Dec 7 pm ET / 4 pm PT) 472275773; YouTube 11:00 472275788; Facebook 13:00 (Sat 9 pm ET) 472275797. No TikTok (paused by Bidhan). No cross-promotion (last posts 18 Dec).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits left after 021: 11,220 (11,510 before; 290 charged). Fair share 11,510 / 4 days to reset (21 Dec) / 2 = ~1,440/day -> inside.
+- NEXT RUN (022): Mon 21 Dec — IG + YT 11:00, FB 13:00 Sydney unless 019/020 show 09:00 is better; no TikTok. Cross-promo allowed again.

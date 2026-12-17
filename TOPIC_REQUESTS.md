@@ -1,6 +1,7 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
-- PROMISED in 020 (spoken + end card): 021 (Sun 20 Dec) = "a planet hiding three baby moons?!" — STORM 58, three CANDIDATE exomoons seen by Webb (facts + sources in LEARNINGS 2026-12-16). Space Scandals.
+- PROMISED in 021 (spoken + end card): 022 (Mon 21 Dec) = "the doomed moon of Mars" — Phobos (facts + source in LEARNINGS 2026-12-17). Space Scandals.
+- DONE in 021 (promised in 020) (spoken + end card): 021 (Sun 20 Dec) = "a planet hiding three baby moons?!" — STORM 58, three CANDIDATE exomoons seen by Webb (facts + sources in LEARNINGS 2026-12-16). Space Scandals.
 - DONE in 020 (promised in 019) (spoken + end card): 020 (Sat 19 Dec) = "the moon shaped like ravioli" — Saturn's moon Pan (Cassini, 7 Mar 2017; verify size + ridge with NASA Science Pan). Space Scandals.
 - DONE in 019 (promised in 018) (spoken + end card): 019 (Fri 18 Dec) = "the planet that rolls on its side" — Uranus (verify NASA Science Uranus: tilted ~98°, rolls around the Sun on its side; each pole ~42 years of sunlight then ~42 of darkness). Space Scandals. Uranus clouds (004) used a different fact.
 - USED in 018 (2026-12-14): Mercury is shrinking (evergreen pick; 017 promised no Space Scandals topic).
