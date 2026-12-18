@@ -333,7 +333,7 @@
 - ACTION (every run): run pipeline/voice_polish.py; if Bidhan still hears a voice as "unclear", drop that voice from the rotation (log which one).
 - WHAT IF? POV format test (Bidhan 2026-12-12, live, reference video: cartoon character falling through the Earth with big depth/speed/time counters, ~110 s): made POV #1
   "What if you jumped into Jupiter?" (79 s, follows NASA's real Galileo probe) — posts Wed 16 Dec (IG+YT 11:00, FB+TikTok 13:00 Sydney). Spice: two hosts (mission-control
-  gossip host + the panicking co-host who is "you"), real Juno/NASA imagery inserts, mission HUD with counters. ACTION: 2–3 days after 16 Dec, compare POV #1's IG views / skip /
+  gossip host + the panicking co-host who is "you"), real Juno/NASA imagery inserts, mission HUD with counters. DONE (2026-12-18, final comparison sent to Bidhan) ACTION: 2–3 days after 16 Dec, compare POV #1's IG views / skip /
   avg watch (% of 79 s) and FB/YT/TikTok views with the 30–40 s Space Scandals videos; if clearly better, tell Bidhan and propose 1–2 POVs a week.
   Bidhan (2026-12-12): WAIT for POV #1's numbers before making any more POVs — daily runs make only the normal 30–40 s video until he decides.
 
@@ -454,9 +454,9 @@
   Everything worded "may be"/candidate and "could just be dust" is spoken. Distance not spoken (papers ~1,300 ly, press release ~1,500 ly).
 - Tooling: render_019.py's scene assert only runs when it is the main script (so 12-line scripts can import it). "L.A." is cut into two words by tts_el.py -> merged in meta.json by hand; avoid dotted initials.
   ESASky screenshots have a pink crosshair in the middle -> inpaint. render_021.py has deco() (diagonal stripes) so flat rooms pass check_edges.
-- ACTION: next run (022), write the promised "doomed moon of Mars" = Phobos. NASA Goddard "Phobos is Falling Apart": ~3,700 mi (6,000 km) above Mars, pulled in ~6.6 ft (2 m) per century, expected to be torn apart in
+- DONE (2026-12-18, video 022) ACTION: next run (022), write the promised "doomed moon of Mars" = Phobos. NASA Goddard "Phobos is Falling Apart": ~3,700 mi (6,000 km) above Mars, pulled in ~6.6 ft (2 m) per century, expected to be torn apart in
   30–50 million years, grooves = possible "stretch marks". So say "torn apart / maybe a ring", not "will definitely crash". Image PIA10368.
-- ACTION: next run, record 018 (IG/FB/YT), 019 (IG 09:00 test, posts 18 Dec) and POV #1 at 48–72 h (esp. FB); give Bidhan the final POV comparison and ask nothing else.
+- DONE (2026-12-18: 018 + POV #1 recorded, POV comparison sent; 019 only ~7 h old -> carried) ACTION: next run, record 018 (IG/FB/YT), 019 (IG 09:00 test, posts 18 Dec) and POV #1 at 48–72 h (esp. FB); give Bidhan the final POV comparison and ask nothing else.
 
 ## 2026-12-17 (Bidhan live, after 021): clipped last words
 - Cause: tts_el.py ended each line at about -32 dB, so soft endings (dust, Earth, comment) were cut, and the music/effects covered the rest. FIXED in the pipeline: v4 lines now run down to -56 dB and get real silence after them;
@@ -464,3 +464,22 @@
 - Check every run: send the final mp4's audio to ElevenLabs speech-to-text; every word must match the script (021 v1 was heard as "More on Space Scandals" instead of "Tomorrow").
 - 019 and 020 were made before this fix and may have the same clipped endings.
 - 0.95x speech was used for 021 v2. OPEN: asked Bidhan whether every future video should be 0.95x (then aim for ~470 characters to stay under 40 s); until he answers keep tempo 1.0.
+
+## 2026-12-18 (run for 022)
+- All posts of 018 (IG/YT/FB) and 019 (IG DhENQkwsKxn 09:00, YT QkJr1eH_PUw 11:00, FB 2517518378775794 13:00) PUBLISHED. No failed posts. 020 (19 Dec) and 021 v2 (20 Dec) PENDING. TikTok still paused (drafts untouched).
+- Slot table (Metricool; IG views (reach) / avg watch (share of length) / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 017 Titan memo (40 s) | IG+YT 11:00 / FB 13:00 | 11 (10) / 12.0 s / 46 % / 55 % (final) | 382 / 6 s | 2 / 17 s |
+  | POV #1 Jupiter (79 s) | IG+YT 11:00 / FB 13:00 | **1,450 (1,187) / 36.5 s (46 %) / 72 % / 28 %, 34 likes** (~53 h) | 257 / 10 s | 1,312 / 34 s (no new YT row) |
+  | **018 Mercury shrinking (39 s)** | IG+YT 11:00 / FB 13:00 (17 Dec) | **1,282 (1,105) / 16.0 s (41 %) / 72 % / 28 %, 25 likes** (~29 h) | 163 / 9 s (~27 h) | no row yet |
+  | 019 Uranus (36 s) | IG 09:00 / YT 11:00 / FB 13:00 (18 Dec) | (~7 h, no row) | (no row) | (no row) |
+  Followers: FB Page 36 (flat); IG 4 (IGEV01 15 Dec; 16 Dec 4, 17 Dec n/a); YT subs 23 (21 -> 23 on 17 Dec). YT channel views (YTEV02) for 14–17 Dec not in yet.
+- 018 is the 3rd IG breakout (after 016 and POV #1): ceiling now beaten by 3 of the last 6 measured videos on IG, and by the last 2 in a row at 11:00 -> the slot is not the reason; hook recipe is.
+  All three: one big bright real body filling frame 0 + a short shocking claim ("THIS PLANET IS SHRINKING?!") + a concrete everyday comparison (raisin / Everest / you falling). 022 follows it (big real Phobos + "FALLING FOR MARS?!").
+- FB lags: 018 163 at ~27 h (016 also started low and tripled by day 3). Judge FB at 72 h.
+- POV #1 final-ish: best IG reel (1,450, avg watch 36.5 s = 2x any short) and YT avg view 34 s; FB 257. Comparison sent to Bidhan; still NO new POV until he says go.
+- 022 = Phobos (promised in 021). New "reality dating show" format; ring = engagement ring joke; "Phobos means fear" -> "fear of commitment". 471 chars with Riley + Eric = 35.9 s of speech at tempo 1.0 + tail 0.14.
+- Pipeline: tts_el.py now never cuts a line inside its first word (backs up to silence). Check every run: speech-to-text of the final mp4 must match the script (it caught "Meanwhile" -> "Well" today).
+- ACTION: next run (023), write the promised "Saturn's two-faced moon" = Iapetus: verify with NASA/JPL (Cassini "two-face moon": one hemisphere dark, one bright; dark dust + runaway ice migration; equatorial ridge). Better image than PIA12604 (460 px): look for a larger Cassini global view.
+- ACTION: next run, record 019 (IG 09:00), 020 (all 09:00, 19 Dec) and 018 at 48–72 h (esp. FB + YT); after 019 + 020 have ~48 h, decide IG's slot (open ACTION 2026-12-15).

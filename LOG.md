@@ -500,3 +500,25 @@
 - Re-cut from the same recording with full word endings, tempo 0.95, tail 0.14; last line re-recorded ("No... comment.", take spliced in by hand). 43.0 s (over the 40 s rule because of the slower speech; nothing cut).
   check_edges PASS, -14.7 LUFS, speech-to-text reads every word correctly. File: videos/021-planet-three-secret-babies-v2.mp4 (v1 removed).
 - Posts updated in place, same times: Instagram 472317555, YouTube 472317575, Facebook 472317592 (replace the ids above). ElevenLabs credits left: 11,148.
+
+## 022 — 2026-12-18 (daily run, ~15:53 Sydney) — Space Scandals: "LOVE IN ORBIT" — Phobos, the moon that is literally falling for Mars
+- Format (new): reality dating show — frame 0 = real HiRISE Phobos (760 px wide) over the real Viking Mars + "FALLING FOR MARS?!" at 0.0 s, ring pulse, heart eyes at 0.35 s, REAL PHOTO chip, SPACE SCANDALS 0.6 s,
+  floating hearts + down arrow on "falling"; LOVE IN ORBIT show logo + contestants (CRUSH ALERT!); Phobos orbiting Mars, LAPS TODAY 1->3, "3 TIMES A DAY"; dashed old position + yellow tape 0->6.5 FT, "EVERY 100 YEARS";
+  phone chat "hi again / hi again!! / me again :)" -> Seen -> CLINGY.; Mars's gravity arrows stretching Phobos; zoom on the real grooves with pink lines "STRETCH MARKS?!"; 0->50,000,000 YEARS; OPTION A crash (BOOM!);
+  OPTION B debris ring round a blushing Mars "A RING!"; ring box with Phobos as the diamond "PROPOSING?!" + flashes; dictionary card "Phobos (Greek, noun) = FEAR"; Phobos runs from the ring box "FEAR OF COMMITMENT!";
+  TOMORROW + real Iapetus "TWO-FACED MOON?!"; loop: back to the hook shot, "STILL FALLING...". No spoken intro.
+- Voices Riley (F, 99Hm6N8psCBzc1JwEVR2) + Eric (M, cjVigY5qzO86Huf0OWal) — new pair; eleven_v4, stability 0.0, 471 spoken chars (607 sent), 10 lines, tag_lead 0.05, tempo 1.0, tail 0.14; voice_polish.py;
+  loudnorm (measured -14.2 LUFS). Speech-to-text (ElevenLabs scribe) of the final mp4 matches every word.
+- Repeatable number: six and a half feet per century. Loop: "Meanwhile, Phobos? Still falling." -> hook "FALLING FOR MARS?!". End promise: "Tomorrow on Space Scandals: Saturn's two-faced moon." (Iapetus)
+- 37.43 s (incl. 1.5 s end card), 24.3 MB, check_edges PASS (20/20). videos/022-phobos-falling-for-mars.mp4 (pipeline/render_022.py, imports render_019 + render_021; videos/022-script.json). Music audio2 default +3, 112 bpm.
+  4 parallel chunks + concat; mux -b:v 5200k.
+- Pipeline fix: tts_el.py could start a line inside its first word (tag_lead trusted a late alignment time) -> first pass STT heard "Well" for "Meanwhile". Cut now backs up to real silence (max 0.4 s). Re-cut with --reuse (free).
+- Images (public domain): PIA10368 Phobos (NASA/JPL-Caltech/University of Arizona, MRO HiRISE), PIA00407 Mars (NASA/JPL/USGS, Viking), PIA12604 Iapetus (NASA/JPL/Space Science Institute, Cassini; small source, upscaled).
+  Eyes, hearts, phone, ring box, tape, dictionary, logo = drawn.
+- Facts: NASA Goddard "Phobos is Falling Apart" (2015: ~3,700 mi / 6,000 km above Mars; pulled in ~6.6 ft / 2 m every 100 years; pulled apart in 30–50 million years; grooves may be "stretch marks" from tidal forces);
+  NASA Science "Mars Moons: Facts" (whips around Mars three times a day; within 50 million years it will either crash into Mars or break up and form a ring; Phobos means fear, Deimos dread). Teaser: JPL "Cassini exposes Saturn's two-face moon" (Iapetus).
+- Scheduled MON 21 DEC 2026 (final slots; 019/020 09:00 data not in yet): Instagram 11:00 Sydney (Sun 20 Dec 7 pm ET / 4 pm PT) 473946945; YouTube 11:00 473946956; Facebook 13:00 (Sun 9 pm ET) 473946964. No TikTok (paused).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- Cross-promotion #9 (2026-12-18, posts 2026-12-21): IG caption line "Follow @thehowonearth", FB "our sister Page How On Earth", YT "our sister channel How On Earth". Next one no earlier than ~2026-12-24.
+- ElevenLabs credits left after 022: 10,261 (10,525 before; 264 used incl. two short speech-to-text checks). Fair share 10,525 / 3 days to reset (21 Dec) / 2 = ~1,750/day -> inside.
+- NEXT RUN (023): Tue 22 Dec — Iapetus (promised). IG + YT 11:00, FB 13:00 unless 019 (IG 09:00) / 020 (all 09:00) win clearly; no TikTok. 024 = next challenger (slot C 09:00).
