@@ -1,0 +1,82 @@
+{
+ "voices": {
+  "F": {
+   "el": "99Hm6N8psCBzc1JwEVR2",
+   "name": "Riley"
+  },
+  "M": {
+   "el": "cjVigY5qzO86Huf0OWal",
+   "name": "Eric"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.14,
+ "tempo": 1.0,
+ "tag_lead": 0.05,
+ "beat_gap": 0.3,
+ "lines": [
+  [
+   "This moon is literally falling for Mars.",
+   "This MOON is LITERALLY FALLING for MARS.",
+   "F",
+   "excited"
+  ],
+  [
+   "Aww! Phobos has a crush?!",
+   "AWW! PHOBOS has a CRUSH?!",
+   "M",
+   "playful"
+  ],
+  [
+   "It circles Mars three times a day, and slips six and a half feet closer every century.",
+   "It CIRCLES MARS THREE TIMES a DAY, and SLIPS SIX AND A HALF FEET CLOSER every CENTURY.",
+   "F",
+   "mischievous"
+  ],
+  [
+   "Three dates a day? Clingy.",
+   "THREE DATES a DAY? CLINGY.",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "And Mars pulls so hard, Phobos is getting stretch marks! Within fifty million years, it crashes into Mars, or breaks up into a ring.",
+   "And MARS PULLS so HARD, PHOBOS is getting STRETCH MARKS! WITHIN FIFTY MILLION YEARS, it CRASHES into MARS, or BREAKS UP into a RING.",
+   "F",
+   "mischievous"
+  ],
+  [
+   "A ring?! Is Phobos proposing?!",
+   "A RING?! Is PHOBOS PROPOSING?!",
+   "M",
+   "surprised"
+  ],
+  [
+   "Fun fact: Phobos means fear.",
+   "FUN FACT: PHOBOS means FEAR.",
+   "F",
+   "playful"
+  ],
+  [
+   "Fear of commitment!",
+   "FEAR of COMMITMENT!",
+   "M",
+   "laughs"
+  ],
+  [
+   "Tomorrow on Space Scandals: Saturn's two-faced moon.",
+   "TOMORROW on SPACE SCANDALS: SATURN'S TWO-FACED MOON.",
+   "F",
+   "mischievous"
+  ],
+  [
+   "Meanwhile, Phobos? Still falling.",
+   "MEANWHILE, PHOBOS? STILL FALLING.",
+   "M",
+   "playful"
+  ]
+ ]
+}

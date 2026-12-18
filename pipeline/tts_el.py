@@ -227,6 +227,11 @@ if __name__ == "__main__":
         lead = 0.03 if i == 0 else LEAD
         if S.get("tag_lead") is not None and ws and (ws[0][1] - w0) - on > S["tag_lead"]: on = ws[0][1] - w0 - S["tag_lead"]
         cut = max(0.0, on - lead)
+        # 2026-12-18 (022): tag_lead trusted the alignment's first-word time, which can sit 0.1 s AFTER the real voice onset ->
+        # "Meanwhile" started mid-word and speech-to-text heard "Well". Never cut inside voice: back up to real silence (<= 0.4 s).
+        q = int(cut * 100); q0 = q
+        while q > 0 and q0 - q < 40 and rms[min(q, nw - 1)] > 0.0056: q -= 1
+        cut = q / 100 if q < q0 else cut
         # end: last sustained voice, never before the last word's end
         last = len(x) / sr
         # 2026-12-17 (Bidhan: "the last word of sentences is incomplete sometimes"): thr is ~-32 dB, so soft endings (dust, comment, Earth) were cut.
