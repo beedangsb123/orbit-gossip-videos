@@ -1,5 +1,6 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
+- PROMISED in 022 (spoken + end card): 023 (Tue 22 Dec) = "Saturn's two-faced moon" — Iapetus (dark/bright hemispheres; NASA/JPL Cassini). Space Scandals.
 - DONE in 022 (promised in 021) (spoken + end card): 022 (Mon 21 Dec) = "the doomed moon of Mars" — Phobos (facts + source in LEARNINGS 2026-12-17). Space Scandals.
 - DONE in 021 (promised in 020) (spoken + end card): 021 (Sun 20 Dec) = "a planet hiding three baby moons?!" — STORM 58, three CANDIDATE exomoons seen by Webb (facts + sources in LEARNINGS 2026-12-16). Space Scandals.
 - DONE in 020 (promised in 019) (spoken + end card): 020 (Sat 19 Dec) = "the moon shaped like ravioli" — Saturn's moon Pan (Cassini, 7 Mar 2017; verify size + ridge with NASA Science Pan). Space Scandals.
