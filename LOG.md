@@ -522,3 +522,24 @@
 - Cross-promotion #9 (2026-12-18, posts 2026-12-21): IG caption line "Follow @thehowonearth", FB "our sister Page How On Earth", YT "our sister channel How On Earth". Next one no earlier than ~2026-12-24.
 - ElevenLabs credits left after 022: 10,261 (10,525 before; 264 used incl. two short speech-to-text checks). Fair share 10,525 / 3 days to reset (21 Dec) / 2 = ~1,750/day -> inside.
 - NEXT RUN (023): Tue 22 Dec — Iapetus (promised). IG + YT 11:00, FB 13:00 unless 019 (IG 09:00) / 020 (all 09:00) win clearly; no TikTok. 024 = next challenger (slot C 09:00).
+
+## 023 — 2026-12-19 (daily run, ~15:53 Sydney) — Space Scandals: "MY GOOD SIDE" — Iapetus, Saturn's two-faced moon
+- Format (new): celebrity photo shoot / "my good side" — frame 0 = real Cassini Iapetus (PIA08384, radius 430) + "TWO-FACED MOON?!" at 0.0 s, ring pulse, camera flashes 0.35 s, REAL PHOTO chip, SPACE SCANDALS 0.6 s;
+  GOOD SIDE chip + sparkles on the bright half, BAD SIDE red tint on the dark half; camera viewfinder REC zooming into the dark side (THE BAD SIDE); real Cassini close-up of Cassini Regio + drawn coal lump (DARK AS COAL!);
+  brightness meter 1X -> 10X+ next to the bright side (10X BRIGHTER); space tanning salon, spray gun tanning the dark half (HALF A SPRAY TAN); old telescope eyepiece with real Saturn, Iapetus dot visible only on the WEST side,
+  fades on the east, 1671 stamp (ONLY ON ONE SIDE?!); red carpet + flashes, moon flips to pose (GOOD SIDE ONLY!); dust streaks hitting the dark side, SPLAT! (HEAD-ON!); windshield with bug splats + wiper;
+  grumpy moon dodging a sponge (NEVER WASHES ITS FACE); TOMORROW + drawn black planet (ILLUSTRATION) + coal (DARKER THAN COAL?!); loop: hook shot + flashes, STILL POSING... No spoken intro.
+- Voices Sarah (F, EXAVITQu4vr4xnSDxMaL) + Brian (M, nPczCjzI2devNBz1zQrb) — new pair; eleven_v4, stability 0.0, 506 spoken chars (636 sent), 10 lines, tag_lead 0.05, tempo 1.0, tail 0.14; voice_polish.py;
+  loudnorm (measured -14.1 LUFS). Speech-to-text (scribe) of the final mp4 matches every word (incl. "Iapetus").
+- Repeatable number: over ten times brighter. Loop: "Meanwhile, Iapetus? Still posing from its good side." -> hook. End promise: "Tomorrow on Space Scandals: the planet darker than coal." (TrES-2b)
+- 39.20 s (incl. 1.5 s end card), 24.9 MB, check_edges PASS (21/21; eyepiece vignette lightened + no flash on scene 9 to pass). videos/023-iapetus-two-faced-moon.mp4 (pipeline/render_023.py, imports render_019 + render_021;
+  videos/023-script.json). Music audio2 default +3, 112 bpm. 4 parallel chunks + concat; mux -b:v 5200k.
+- Images (public domain): PIA08384 Iapetus trailing hemisphere (NASA/JPL/Space Science Institute, Cassini 10 Sep 2007; cut out as a disc), PIA06167 Cassini Regio close-up (NASA/JPL/SSI), PIA11141 Saturn (NASA/JPL/SSI).
+  Coal, spray gun, eyepiece, windshield, bugs, faces, sponge, black planet = drawn.
+- Facts: NASA Science "Iapetus" (leading side albedo 0.03-0.05 "as dark as coal", trailing 0.5-0.6 -> over 10x; Cassini discovered it 25 Oct 1671 and "could only see Iapetus on the west side of Saturn"; may sweep up particles from Phoebe);
+  NASA/JPL "Cassini is on the trail of a runaway mystery" (Denk: "Dusty material spiraling in from outer moons hits Iapetus head-on"); JPL "Cassini exposes Saturn's two-face moon" (2004: ~50 % vs 3-4 % reflectivity).
+  Teaser source: Harvard CfA "Alien world is blacker than coal" (2011, TrES-2b reflects less than 1 % of light).
+- Scheduled TUE 22 DEC 2026 (final slots; IG 09:00 test lost): Instagram 11:00 Sydney (Mon 21 Dec 7 pm ET / 4 pm PT) 475499803; YouTube 11:00 475499818; Facebook 13:00 (Mon 9 pm ET) 475499833. No TikTok (paused).
+  No cross-promotion (last one 18 Dec, next from ~24 Dec). Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits left after 023: 9,574 (9,839 before; 254 for the dialogue + 11 for the speech-to-text check). Fair share 9,839 / 2 days to reset (21 Dec) / 2 = ~2,460/day -> inside.
+- NEXT RUN (024): Wed 23 Dec — TrES-2b "the planet darker than coal" (promised). 024 = challenger (slot C 09:00 all) per the every-4th rule; no TikTok. Cross-promo allowed again from 24 Dec posts.

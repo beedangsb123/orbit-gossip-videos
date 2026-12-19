@@ -394,7 +394,7 @@
   It is one video, so not proof yet. What 016 had that the others did not: (a) a direct size comparison with things every US viewer knows (Everest, Arizona), (b) one very short, concrete
   number ("three Everests"), (c) 09:00 Sydney slot, (d) first video with voice_polish. Cannot separate these from one data point.
 - SLOT RE-CHECK (IG): the two best IG shorts ever (016 1,313 and 011 325) were both posted at 09:00 Sydney (5 pm ET); but 003 (169) and 007 (42) were 09:00 too. 11:00 videos: 183/121/163/73/193/245.
-  -> 019 goes to IG at 09:00 as an extra test (YT 11:00, FB 13:00 unchanged); 020 is the all-09:00 challenger anyway. ACTION: after 019 + 020 have ~48 h, decide whether IG moves to 09:00 for good (PLAYBOOK).
+  -> 019 goes to IG at 09:00 as an extra test (YT 11:00, FB 13:00 unchanged); 020 is the all-09:00 challenger anyway. DONE (2026-12-19: no — 019 at 09:00 got 146 IG views vs 1,282–1,450 for the last 11:00 videos; IG stays 11:00) ACTION: after 019 + 020 have ~48 h, decide whether IG moves to 09:00 for good (PLAYBOOK).
 - 019 reuses 016's recipe on purpose: relatable comparisons (bowling ball, diapers -> college, license plate), one number (21 years), big bright real photo (Webb Uranus with rings) and motion from
   frame 0 (rock flies in, planet tips over at 0.9 s). 514 spoken chars with Riley + Chris -> 34.87 s raw at tempo 1.0 -> 36.4 s total: this pair is fast, ~530 chars would still fit.
 - TIKTOK STILL BLOCKED: 011, 013, 014, 015 and 016 all show 0 views (1–3 days old). Told Bidhan again. Nothing we can fix from Metricool; posts keep publishing on schedule.
@@ -481,5 +481,28 @@
 - POV #1 final-ish: best IG reel (1,450, avg watch 36.5 s = 2x any short) and YT avg view 34 s; FB 257. Comparison sent to Bidhan; still NO new POV until he says go.
 - 022 = Phobos (promised in 021). New "reality dating show" format; ring = engagement ring joke; "Phobos means fear" -> "fear of commitment". 471 chars with Riley + Eric = 35.9 s of speech at tempo 1.0 + tail 0.14.
 - Pipeline: tts_el.py now never cuts a line inside its first word (backs up to silence). Check every run: speech-to-text of the final mp4 must match the script (it caught "Meanwhile" -> "Well" today).
-- ACTION: next run (023), write the promised "Saturn's two-faced moon" = Iapetus: verify with NASA/JPL (Cassini "two-face moon": one hemisphere dark, one bright; dark dust + runaway ice migration; equatorial ridge). Better image than PIA12604 (460 px): look for a larger Cassini global view.
-- ACTION: next run, record 019 (IG 09:00), 020 (all 09:00, 19 Dec) and 018 at 48–72 h (esp. FB + YT); after 019 + 020 have ~48 h, decide IG's slot (open ACTION 2026-12-15).
+- DONE (2026-12-19, video 023; PIA08384 4100 px used) ACTION: next run (023), write the promised "Saturn's two-faced moon" = Iapetus: verify with NASA/JPL (Cassini "two-face moon": one hemisphere dark, one bright; dark dust + runaway ice migration; equatorial ridge). Better image than PIA12604 (460 px): look for a larger Cassini global view.
+- DONE (2026-12-19: 018 + 019 recorded; IG stays 11:00; 020 only ~7 h old -> carried) ACTION: next run, record 019 (IG 09:00), 020 (all 09:00, 19 Dec) and 018 at 48–72 h (esp. FB + YT); after 019 + 020 have ~48 h, decide IG's slot (open ACTION 2026-12-15).
+
+## 2026-12-19 (run for 023)
+- All posts of 019 (IG DhENQkwsKxn, YT QkJr1eH_PUw, FB 2517518378775794) and 020 (IG DhGyCJRyeG8, YT 2ttlZCX2mTM, FB 1199513122583389; all 09:00 today) PUBLISHED. No failed posts. 021 v2 (20 Dec) and 022 (21 Dec) PENDING.
+  TikTok still paused (drafts untouched).
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | POV #1 Jupiter (79 s) | IG+YT 11:00 / FB 13:00 | 1,450 (1,187) / 36.5 s / 72 % / 28 % (final) | 258 / 10 s | 1,371 / 34 s |
+  | 018 Mercury shrinking (39 s) | IG+YT 11:00 / FB 13:00 (17 Dec) | **1,295 (1,119) / 16.0 s (41 %) / 72 % / 28 %, 22 likes** (~53 h) | 164 / 10 s (~51 h) | **1,090 / 14 s** |
+  | 019 Uranus (36 s) | **IG 09:00** / YT 11:00 / FB 13:00 (18 Dec) | **146 (125)** / 35.3 s (as reported) / 71 % / 29 % (~31 h) | 202 / 4 s (~27 h) | no row yet |
+  | 020 Pan (38 s) | all 09:00 (19 Dec) | (~7 h, no row) | (no row) | (no row) |
+  Followers: FB Page 36 (flat since 16 Dec); IG 4 (IGEV01 to 17 Dec; 18 Dec n/a); YT subs 25 (23 -> 25 on 18 Dec). YT channel views (YTEV02) for 16–18 Dec not in yet.
+- IG SLOT DECIDED: 019 at 09:00 = 146 views at ~31 h despite a good skip rate (29 %), while the last two 11:00 videos (018, POV #1) got 1,295 / 1,450. 09:00 is not better -> IG stays at 11:00 (PLAYBOOK pick unchanged).
+  Re-check with 020's numbers next run (all 09:00).
+- Views-ceiling verdict: IG beat ~300 with 3 of the last 5 measured videos (016 1,331, POV #1 1,450, 018 1,295); 017 (11) and 019 (146) did not. YouTube holds ~1,000–1,400 on most Shorts. FB stays ~160–380 except 016 (942).
+- Odd data: YT row for 014 (black hole) now shows 181 views (1,301 on 17 Dec) — Metricool row mix-up or YouTube recount; watch it, don't act on it.
+- 023 = Iapetus (promised). New "celebrity photo shoot / my good side" format; jokes all hang on "good side vs bad side". Followed the breakout hook recipe: big bright real moon filling frame 0 + 3-word claim + everyday comparisons
+  (coal, spray tan, bugs on a windshield). 506 chars with Sarah + Brian = 37.7 s of speech at tempo 1.0 + tail 0.14 -> 39.2 s total (upper edge: aim ~480 chars with this pair).
+- Tooling: check_edges fails on dark full-frame vignettes (telescope eyepiece) and on the white transition flash if a sample lands on it -> keep vignettes at ~50 % with deco() stripes; R.NO_FLASH = (scene,) skips a flash.
+  JPEG planets on black: paint with cairo OPERATOR_LIGHTEN so the black box disappears on the nebula background.
+- ACTION: next run (024), write the promised "planet darker than coal" = TrES-2b: verify with Harvard CfA "Alien world is blacker than coal" (Kipping & Spiegel 2011, Kepler: reflects < 1 % of light, ~750 light-years,
+  hot Jupiter ~1,800 °F / 1,000 °C) and a NASA source if possible. No photo exists -> drawn/illustration, tagged. 024 = challenger slot (09:00 all).
+- ACTION: next run, record 019 (YT + FB at 72 h), 020 (all 09:00) and 021 v2 (20 Dec); confirm the IG slot stays 11:00.
