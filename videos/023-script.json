@@ -1,0 +1,18 @@
+{
+ "voices": {"F": {"el": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah"}, "M": {"el": "nPczCjzI2devNBz1zQrb", "name": "Brian"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.14, "tempo": 1.0, "tag_lead": 0.05, "beat_gap": 0.3,
+ "lines": [
+  ["This moon has a good side... and a really bad side.", "This MOON has a GOOD SIDE... and a REALLY BAD SIDE.", "F", "mischievous"],
+  ["Ooh. Show me the bad side.", "OOH. SHOW me the BAD SIDE.", "M", "curious"],
+  ["Dark as coal! And the other half? Over ten times brighter.", "DARK as COAL! And the OTHER HALF? OVER TEN TIMES BRIGHTER.", "F", "excited"],
+  ["So Iapetus got half a spray tan.", "So IAPETUS got HALF a SPRAY TAN.", "M", "sarcastic"],
+  ["In sixteen seventy-one, astronomers could only spot it on one side of Saturn.", "In SIXTEEN SEVENTY-ONE, ASTRONOMERS could ONLY SPOT it on ONE SIDE of SATURN.", "F", "playful"],
+  ["Because it only posed from its good side!", "Because it ONLY POSED from its GOOD SIDE!", "M", "laughs"],
+  ["Its dark side? Dust from other moons hits it head-on, like bugs on a windshield.", "Its DARK SIDE? DUST from OTHER MOONS HITS it HEAD-ON, like BUGS on a WINDSHIELD.", "F", "mischievous"],
+  ["So it just never washes its face.", "So it JUST NEVER WASHES its FACE.", "M", "sarcastic"],
+  ["Tomorrow on Space Scandals: the planet darker than coal.", "TOMORROW on SPACE SCANDALS: the PLANET DARKER than COAL.", "F", "excited"],
+  ["Meanwhile, Iapetus? Still posing from its good side.", "MEANWHILE, IAPETUS? STILL POSING from its GOOD SIDE.", "M", "playful"]
+ ]
+}
