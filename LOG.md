@@ -543,3 +543,22 @@
   No cross-promotion (last one 18 Dec, next from ~24 Dec). Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - ElevenLabs credits left after 023: 9,574 (9,839 before; 254 for the dialogue + 11 for the speech-to-text check). Fair share 9,839 / 2 days to reset (21 Dec) / 2 = ~2,460/day -> inside.
 - NEXT RUN (024): Wed 23 Dec — TrES-2b "the planet darker than coal" (promised). 024 = challenger (slot C 09:00 all) per the every-4th rule; no TikTok. Cross-promo allowed again from 24 Dec posts.
+
+## 024 — 2026-12-20 (daily run, ~15:53 Sydney) — Space Scandals: "THE GOTH PHASE" — TrES-2b, the planet blacker than coal
+- Format (new): goth phase / paint-swatch test — frame 0 = REAL Kepler first-light zoom (PIA11985) with the real TrES-2 host star circled + a huge drawn near-black planet with an ember-red rim + "BLACKER THAN COAL?!" at 0.0 s,
+  REAL KEPLER PHOTO: ITS STAR chip 0.2 s, coal lump 0.42 s, SPACE SCANDALS 0.6 s, BLACKER stamp, COAL LOOKS SHINY; PAINT DEPT. grey-to-black chart, arrow slides off the bottom ("???"); star -> rays -> planet with LIGHT BOUNCED BACK
+  100% -> <1%; SWATCH TEST coal vs black paint, TrES-2b swatch with crown rises; planet with eyes, NOT A PLANET? stamp -> goth makeover (eyeliner, spiked choker) "IT'S NOT A PHASE, MOM"; thermometer 0 -> 1,800°F (1,000°C), planet glows
+  red; electric stove coil glowing; GOTH STARTER PACK checklist (ALL BLACK / RED GLOW / REFLECTS NOTHING / 1,800°F ATTITUDE); suspect tiles Na / K / TiO crossed out, "?" -> STILL A MYSTERY; goth planet "..." -> KEEP OUT door SLAM!;
+  TOMORROW + mystery silhouette -> real Voyager Neptune with wind streaks (WINDIEST PLANET?!); loop: hook shot with the goth face, STILL GOTH... No spoken intro.
+- Voices Matilda (F, XrExE9yKIg1WjnnlVkGX) + Will (M, bIHbv24MWmeRgasZH58o) — new pair; eleven_v4, stability 0.0, 515 spoken chars (652 sent), 10 lines, tag_lead 0.05, tempo 1.0, tail 0.14; voice_polish.py;
+  loudnorm (measured -14.1 LUFS). Speech-to-text (scribe) of the final mp4 matches every word (incl. "TrES-2b").
+- Repeatable number: less than one percent. Loop: "Meanwhile, TrES-2b? Still in its goth phase." -> hook. End promise: "Tomorrow on Space Scandals: the windiest planet in the solar system." (Neptune)
+- 38.17 s (incl. 1.5 s end card), 26.3 MB, check_edges PASS (21/21). videos/024-tres2b-blacker-than-coal.mp4 (pipeline/render_024.py, imports render_019 + render_021; videos/024-script.json). Music audio2 default +3, 112 bpm.
+  4 parallel chunks + concat; mux -b:v 5200k.
+- Images (public domain): PIA11985 "Host to Hot Jupiter" (NASA/JPL-Caltech, Kepler, 8 Apr 2009; TrES-2 at the centre), PIA01492 Neptune (NASA/JPL, Voyager 2). Planet, coal, swatches, stove, door, faces = drawn (no photo of TrES-2b exists; tagged).
+- Facts: Harvard CfA "Alien world is blacker than coal" (Kipping & Spiegel 2011; Kepler): reflects less than 1 % of light, "considerably less reflective than black acrylic paint", more than 1,800 °F, "faint red glow, much like a burning ember
+  or the coils on an electric stove", sodium/potassium/titanium oxide may absorb light but "none of these chemicals fully explain" it, ~750 light-years; NASA Science exoplanet catalog TrES-2 b (1.49 Jupiter masses, 2.5-day orbit).
+- Scheduled WED 23 DEC 2026, all 09:00 Sydney (challenger slot C; Tue 22 Dec 5 pm ET / 2 pm PT): Instagram 476635743; YouTube 476635751; Facebook 476635764. No TikTok (paused). No cross-promotion (next allowed from 24 Dec posts).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits left after 024: 8,755 (9,016 before; 261 used; scribe check free). Fair share 9,016 / 1 day to reset (21 Dec ~20:53 Sydney) / 2 = ~4,500/day -> inside. Monthly reset tomorrow.
+- NEXT RUN (025): Thu 24 Dec — Neptune "windiest planet" (promised). IG + YT 11:00, FB 13:00 Sydney; no TikTok. Cross-promo allowed (last 18 Dec). 028 = next challenger.

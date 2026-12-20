@@ -503,6 +503,29 @@
   (coal, spray tan, bugs on a windshield). 506 chars with Sarah + Brian = 37.7 s of speech at tempo 1.0 + tail 0.14 -> 39.2 s total (upper edge: aim ~480 chars with this pair).
 - Tooling: check_edges fails on dark full-frame vignettes (telescope eyepiece) and on the white transition flash if a sample lands on it -> keep vignettes at ~50 % with deco() stripes; R.NO_FLASH = (scene,) skips a flash.
   JPEG planets on black: paint with cairo OPERATOR_LIGHTEN so the black box disappears on the nebula background.
-- ACTION: next run (024), write the promised "planet darker than coal" = TrES-2b: verify with Harvard CfA "Alien world is blacker than coal" (Kipping & Spiegel 2011, Kepler: reflects < 1 % of light, ~750 light-years,
+- DONE (2026-12-20, video 024) ACTION: next run (024), write the promised "planet darker than coal" = TrES-2b: verify with Harvard CfA "Alien world is blacker than coal" (Kipping & Spiegel 2011, Kepler: reflects < 1 % of light, ~750 light-years,
   hot Jupiter ~1,800 °F / 1,000 °C) and a NASA source if possible. No photo exists -> drawn/illustration, tagged. 024 = challenger slot (09:00 all).
-- ACTION: next run, record 019 (YT + FB at 72 h), 020 (all 09:00) and 021 v2 (20 Dec); confirm the IG slot stays 11:00.
+- DONE (2026-12-20: 019 FB + 020 recorded; YT rows for 019/020 and 021 v2 (~5 h old) not in -> carried) ACTION: next run, record 019 (YT + FB at 72 h), 020 (all 09:00) and 021 v2 (20 Dec); confirm the IG slot stays 11:00.
+
+## 2026-12-20 (run for 024)
+- All posts of 020 (IG DhGyCJRyeG8, YT 2ttlZCX2mTM, FB 1199513122583389; 19 Dec 09:00) and 021 v2 (IG DhJkg8IBSuM, YT MFtg7-V1rXc 11:00; FB 2037214720308418 13:00; today) PUBLISHED. No failed posts.
+  022 (21 Dec) and 023 (22 Dec) PENDING. TikTok still paused (drafts untouched).
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | POV #1 Jupiter (79 s) | IG+YT 11:00 / FB 13:00 | 1,450 (1,187) / 36.5 s / 72 % / 28 % (final) | 258 / 10 s | **59 / 32 s** (was 1,371 on 19 Dec — same odd recount as 014) |
+  | 018 Mercury shrinking (39 s) | IG+YT 11:00 / FB 13:00 (17 Dec) | 1,298 (1,124) / 16.0 s (41 %) / 72 % / 28 % (final) | 164 / 10 s | 1,090 / 14 s |
+  | 019 Uranus (36 s) | IG 09:00 / YT 11:00 / FB 13:00 (18 Dec) | 146 (125) / 35.3 s / 71 % / 29 % (~55 h, flat) | 202 / 4 s (~51 h) | no row yet |
+  | **020 Pan (38 s)** | **all 09:00** (19 Dec, challenger) | **1,237 (1,050) / 18.1 s (47 %) / 80 % / 19.6 % skip (best ever), 9 likes** (~31 h) | 197 / 6 s (~31 h) | no row yet |
+  | 021 v2 STORM 58 (43 s) | IG+YT 11:00 / FB 13:00 (20 Dec) | (~5 h, no row) | (no row) | (no row) |
+  Followers: FB Page 36 (flat since 16 Dec); IG 4 (IGEV01 to 18 Dec); YT subs 25 (flat 18 -> 19 Dec). YT channel views (YTEV02) for 17–19 Dec not in yet.
+- SLOT: 09:00 on IG is now 1 hit (020: 1,237, record-low skip 19.6 %) and 1 miss (019: 146). 11:00 has 3 hits in a row (016*, POV, 018). Not a clear winner either way -> IG stays 11:00 per PLAYBOOK, 024 is the
+  scheduled challenger (all 09:00) and gives a third 09:00 data point. Skip rate tracks the hook, not the slot: 020's frame 0 (big bright real Pan + fork jab at 0.42 s) had the best skip yet.
+- Views-ceiling verdict: IG beat ~300 with 4 of the last 6 measured videos (016 1,331, POV 1,450, 018 1,298, 020 1,237); 017 (11) and 019 (146) did not. YouTube ~1,000+ on Shorts that have rows; FB stuck ~160–260.
+- 024 = TrES-2b (promised). New "goth phase" format (paint-swatch test, goth makeover, starter pack, KEEP OUT door slam). No photo of the planet exists, so frame 0 = the REAL Kepler first-light zoom PIA11985 with the actual
+  TrES-2 host star circled ("REAL KEPLER PHOTO: ITS STAR") + a drawn black planet, tagged illustration. Matilda + Will: 515 spoken chars = 36.6 s of speech -> 38.2 s total (this pair ~14 chars/s).
+- Speech-to-text (scribe) read "TrES-2b" correctly from the spoken spelling "Tress-two-B"; scribe calls did not reduce the credit count today.
+- Tooling: render_024.py kepler() places a chosen pixel of a photo (the host star) at a chosen screen point (_kfit) — reuse for any "the star is right here" shot.
+- ACTION: next run (025), write the promised "windiest planet in the solar system" = Neptune: verify NASA Science Neptune (winds over 1,200 mph / 2,000 km/h; Voyager 2 1989 the only visit). Real Voyager image PIA01492
+  is ready (used in the 024 teaser). Cross-promotion allowed again (last one 18 Dec).
+- ACTION: next run, record 019 + 020 YT, 021 v2 (IG/FB/YT at ~72 h) and 022; compare 020 vs 024 (both 09:00) once 024 has ~48 h.

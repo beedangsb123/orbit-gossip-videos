@@ -1,6 +1,7 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
-- PROMISED in 023 (spoken + end card): 024 (Wed 23 Dec) = "the planet darker than coal" — TrES-2b (Harvard CfA 2011, Kepler: reflects < 1 % of light). Space Scandals.
+- PROMISED in 024 (spoken + end card): 025 (Thu 24 Dec) = "the windiest planet in the solar system" — Neptune (NASA Science: winds > 1,200 mph / 2,000 km/h; Voyager 2 PIA01492). Space Scandals.
+- DONE in 024 (promised in 023) (spoken + end card): 024 (Wed 23 Dec) = "the planet darker than coal" — TrES-2b (Harvard CfA 2011, Kepler: reflects < 1 % of light). Space Scandals.
 - DONE in 023 (promised in 022) (spoken + end card): 023 (Tue 22 Dec) = "Saturn's two-faced moon" — Iapetus (dark/bright hemispheres; NASA/JPL Cassini). Space Scandals.
 - DONE in 022 (promised in 021) (spoken + end card): 022 (Mon 21 Dec) = "the doomed moon of Mars" — Phobos (facts + source in LEARNINGS 2026-12-17). Space Scandals.
 - DONE in 021 (promised in 020) (spoken + end card): 021 (Sun 20 Dec) = "a planet hiding three baby moons?!" — STORM 58, three CANDIDATE exomoons seen by Webb (facts + sources in LEARNINGS 2026-12-16). Space Scandals.
