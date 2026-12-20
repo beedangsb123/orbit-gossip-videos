@@ -1,0 +1,18 @@
+{
+ "voices": {"F": {"el": "XrExE9yKIg1WjnnlVkGX", "name": "Matilda"}, "M": {"el": "bIHbv24MWmeRgasZH58o", "name": "Will"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.14, "tempo": 1.0, "tag_lead": 0.05, "beat_gap": 0.3,
+ "lines": [
+  ["This planet is blacker than coal.", "This PLANET is BLACKER than COAL.", "F", "mischievous"],
+  ["How black are we talking?", "HOW BLACK are we TALKING?", "M", "curious"],
+  ["It reflects less than one percent of its starlight. Darker than black paint!", "It REFLECTS LESS than ONE PERCENT of its STARLIGHT. DARKER than BLACK PAINT!", "F", "excited"],
+  ["So it's not a planet. It's a goth phase.", "So it's NOT a PLANET. It's a GOTH PHASE.", "M", "sarcastic"],
+  ["It's over eighteen-hundred degrees Fahrenheit, so it glows faint red, like a stove coil.", "It's OVER 1,800 DEGREES FAHRENHEIT, so it GLOWS FAINT RED, like a STOVE COIL.", "F", "playful"],
+  ["All black, plus a red glow? Full goth starter pack!", "ALL BLACK, plus a RED GLOW? FULL GOTH STARTER PACK!", "M", "laughs"],
+  ["And scientists still can't fully explain why it's so dark.", "And SCIENTISTS STILL CAN'T FULLY EXPLAIN WHY it's SO DARK.", "F", "mischievous"],
+  ["Classic goth. Won't explain itself.", "CLASSIC GOTH. WON'T EXPLAIN ITSELF.", "M", "sarcastic"],
+  ["Tomorrow on Space Scandals: the windiest planet in the solar system.", "TOMORROW on SPACE SCANDALS: the WINDIEST PLANET in the SOLAR SYSTEM.", "F", "excited"],
+  ["Meanwhile, Tress-two-B? Still in its goth phase.", "MEANWHILE, TrES-2b? STILL in its GOTH PHASE.", "M", "playful"]
+ ]
+}
