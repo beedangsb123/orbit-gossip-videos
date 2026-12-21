@@ -526,6 +526,29 @@
   TrES-2 host star circled ("REAL KEPLER PHOTO: ITS STAR") + a drawn black planet, tagged illustration. Matilda + Will: 515 spoken chars = 36.6 s of speech -> 38.2 s total (this pair ~14 chars/s).
 - Speech-to-text (scribe) read "TrES-2b" correctly from the spoken spelling "Tress-two-B"; scribe calls did not reduce the credit count today.
 - Tooling: render_024.py kepler() places a chosen pixel of a photo (the host star) at a chosen screen point (_kfit) — reuse for any "the star is right here" shot.
-- ACTION: next run (025), write the promised "windiest planet in the solar system" = Neptune: verify NASA Science Neptune (winds over 1,200 mph / 2,000 km/h; Voyager 2 1989 the only visit). Real Voyager image PIA01492
+- DONE (2026-12-21, video 025) ACTION: next run (025), write the promised "windiest planet in the solar system" = Neptune: verify NASA Science Neptune (winds over 1,200 mph / 2,000 km/h; Voyager 2 1989 the only visit). Real Voyager image PIA01492
   is ready (used in the 024 teaser). Cross-promotion allowed again (last one 18 Dec).
-- ACTION: next run, record 019 + 020 YT, 021 v2 (IG/FB/YT at ~72 h) and 022; compare 020 vs 024 (both 09:00) once 024 has ~48 h.
+- DONE (2026-12-21: 019 + 020 YT and 021 v2 at ~29 h recorded; 022 only ~5 h old, 024 not posted yet -> carried) ACTION: next run, record 019 + 020 YT, 021 v2 (IG/FB/YT at ~72 h) and 022; compare 020 vs 024 (both 09:00) once 024 has ~48 h.
+
+## 2026-12-21 (run for 025)
+- All posts of 022 (IG DhMJNgpMRvB, YT ZC9WRaHvyZw 11:00; FB 1510194824407836 13:00; today) PUBLISHED. No failed posts. 023 (22 Dec) and 024 (23 Dec) PENDING. TikTok still paused (drafts untouched).
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | POV #1 Jupiter (79 s) | IG+YT 11:00 / FB 13:00 | 1,452 (1,189) / 36.5 s / 72 % / 28 % (final) | 259 / 10 s | 1,369 / 34 s (the "59" of 20 Dec was a Metricool glitch) |
+  | 018 Mercury (39 s) | IG+YT 11:00 / FB 13:00 | 1,300 (1,124) / 16.0 s / 72 % / 28 % (final) | 164 / 10 s | 1,265 / 14 s |
+  | 019 Uranus (36 s) | IG 09:00 / YT 11:00 / FB 13:00 | 148 (127) / 35.1 s / 71 % / 29 % (final) | 203 / 4 s | **1,305 / 14 s** |
+  | 020 Pan (38 s) | all 09:00 | 1,267 (1,085) / 18.0 s (47 %) / 80 % / 19.7 % (~55 h) | 197 / 6 s | **1,219 / 18 s** |
+  | **021 v2 STORM 58 (43 s)** | IG+YT 11:00 / FB 13:00 (20 Dec) | **1,244 (1,040) / 19.5 s (45 %) / 71 % / 29 %, 12 likes** (~29 h) | 195 / 5 s (~27 h) | no row yet |
+  | 022 Phobos (37 s) | IG+YT 11:00 / FB 13:00 (21 Dec) | (~5 h, no row) | (no row) | (no row) |
+  Followers: FB Page 36 (flat since 15 Dec); IG 4 (to 19 Dec); YT subs 25 (flat 18-20 Dec). YT channel views (YTEV02): 51 (14 Dec), 1,354 (15 Dec), 1,162 (16 Dec), 1,236 (17 Dec); 18-20 Dec not in yet.
+- Views-ceiling verdict: IG beat ~300 with 5 of the last 7 measured videos (016, POV, 018, 020, 021; ~1,240-1,450 each); 017 (13) and 019 (148) did not. YouTube ~1,050-1,370 on 6 of the last 7 with rows (only 017 failed).
+  The ~300 wall is gone on IG + YT, but a new one shows at ~1,200-1,450. FB stays ~160-260. Views are not turning into followers (IG 4, YT 25) -> follower conversion is the next problem to work on.
+- SLOT: IG 11:00 hits 018, POV, 021; miss 017. IG 09:00 hits 016, 020; miss 019. No slot effect visible -> keep the PLAYBOOK pick; 024 (all 09:00) is the next data point.
+- 025 = Neptune (promised). New "traffic stop / speeding ticket" format; every joke hangs on speeding (school zone, a real cloud nicknamed Scooter, a storm that fled the scene). Jessica + Brian: 486 chars = 34 s of speech -> 35.5 s (~14.3 chars/s).
+  Wording checks: Earth comparison = WMO record cyclone gust 253 mph, not "Earth's fastest wind" (tornadoes are faster); storm "about as big as Earth" (JPL: nearly Earth-sized; NASA Science: could contain Earth).
+- Tooling: check_edges failed on the white transition flash again (scene 5) -> R.NO_FLASH = (5,). `stills` names files with the time exactly as typed (28 -> s_28.png). render_025.py has reusable cop(), radar(), lights(), scooter(), poster(), wrong_way().
+- ACTION: next run (026), write the promised "moon going the wrong way" = Triton: NASA Science Triton (only large moon that orbits opposite to its planet's rotation; probably a captured Kuiper Belt object; geysers; -391 F).
+  Real image PIA00317 (4500 px) ready. Not another police format: keep the traffic jokes to a callback.
+- ACTION: next run, record 021 v2 YT + FB at 72 h, 022 and 023 (IG/FB/YT); compare 020 vs 024 (both 09:00) once 024 has ~48 h.
+- ACTION: next run, try one follower-conversion idea that costs nothing (e.g. a reason to follow in the last line: "Follow to see if it gets caught") and compare followers per 1,000 views before/after.

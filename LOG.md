@@ -562,3 +562,23 @@
   Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - ElevenLabs credits left after 024: 8,755 (9,016 before; 261 used; scribe check free). Fair share 9,016 / 1 day to reset (21 Dec ~20:53 Sydney) / 2 = ~4,500/day -> inside. Monthly reset tomorrow.
 - NEXT RUN (025): Thu 24 Dec — Neptune "windiest planet" (promised). IG + YT 11:00, FB 13:00 Sydney; no TikTok. Cross-promo allowed (last 18 Dec). 028 = next challenger.
+
+## 025 — 2026-12-21 (daily run, ~15:53 Sydney) — Space Scandals: "PULLED OVER" — Neptune, the windiest planet
+- Format (new): traffic stop / speeding ticket — frame 0 = real Voyager 2 Neptune (radius 440) with wind streaks + "1,200 MPH WINDS?!" at 0.0 s, radar sign 0 -> 1,200 pops at 0.4 s, SPACE SCANDALS 0.6 s, SPEEDING! stamp + police lights;
+  original moon-cop (cap, sunglasses, mustache) with flashlight, CLOCKED: 1,200+ MPH, PULLED OVER!; Neptune overtakes SOUND, BOOM!; real hurricane from the ISS, radar 0 -> 253, bars EARTH 253 vs NEPTUNE 1,200+;
+  SCHOOL ZONE sign (SPEED LIMIT 250) + planet kids on the crossing; real photo zoom to the cloud Scooter, HI, I'M SCOOTER, cartoon cloud on a kick scooter; LICENSE & REGISTRATION (NAME SCOOTER / CLASS CLOUD / HAIR FLUFFY, EXPIRED: 1989);
+  real Great Dark Spot with Earth sliding over it; Hubble + magnifier over the real 1994 photo, GONE!; WANTED poster, FLED THE SCENE?!; TOMORROW + real Triton + WRONG WAY sign; loop: hook shot, STILL SPEEDING... No spoken intro.
+- Voices Jessica (F, cgSgspJ2msm6clMCkdW9) + Brian (M, nPczCjzI2devNBz1zQrb) — new pair; eleven_v4, stability 0.0, 486 spoken chars (615 sent), 10 lines, tag_lead 0.05, tempo 1.0, tail 0.14; voice_polish.py;
+  loudnorm (measured -14.3 LUFS). Speech-to-text (scribe) of the mp4 matches every word.
+- Repeatable number: 1,200 mph. Loop: "Meanwhile, Neptune? Still speeding." -> hook. End promise: "Tomorrow on Space Scandals: the moon going the wrong way." (Triton)
+- 35.47 s (incl. 1.5 s end card), 24.0 MB, check_edges PASS (19/19). videos/025-neptune-pulled-over.mp4 (pipeline/render_025.py, imports render_019 + render_021; videos/025-script.json). Music audio2 default +3, 112 bpm. 2 parallel chunks + concat.
+- Images (public domain): PIA01492 Neptune (brightened), PIA01142 Neptune Scooter, PIA00052 Great Dark Spot, PIA00317 Triton (NASA/JPL, Voyager 2); PIA01285 Neptune 1994 (NASA/JPL/STScI, Hubble); ISS007-E-14883 Hurricane Isabel (NASA);
+  GSFC_20171208_Archive_e002131 Earth (NASA). Cop, signs, scooter, license, poster, telescope = drawn.
+- Facts: NASA Science "Neptune: Facts" (windiest world, supersonic winds, more than 1,200 mph; Great Dark Spot could contain Earth, "has since disappeared"); NASA SVS 11349 (faster than the speed of sound); NASA/JPL PIA01492 caption
+  ("fast moving bright feature called Scooter"); JPL "Neptune's Stormy Disposition" (Hubble found the spot had vanished); WMO record gust 253 mph (Cyclone Olivia, Barrow Island, 10 Apr 1996). Teaser: NASA Science "Triton".
+- Scheduled THU 24 DEC 2026 (next free Sydney day; final slots): Instagram 11:00 Sydney (Wed 23 Dec 7 pm ET / 4 pm PT) 477917069; YouTube 11:00 477917085; Facebook 13:00 (Wed 9 pm ET) 477917097. No TikTok (paused).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- Cross-promotion #10 (posts 2026-12-24): IG caption line "Follow @thehowonearth", FB "our sister Page, How On Earth", YT "our sister channel, How On Earth". Next one no earlier than ~2026-12-28.
+- ElevenLabs credits left after 025: 7,381 (7,627 before; 246 used). Monthly reset tonight 20:53 Sydney -> back to 40,000.
+- NEXT RUN (026): Fri 25 Dec (Christmas Day Sydney) — Triton "the moon going the wrong way" (promised). IG + YT 11:00, FB 13:00 Sydney; no TikTok; no cross-promo. 028 = next challenger (all 09:00).
+
