@@ -1,0 +1,18 @@
+{
+ "voices": {"F": {"el": "cgSgspJ2msm6clMCkdW9", "name": "Jessica"}, "M": {"el": "nPczCjzI2devNBz1zQrb", "name": "Brian"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.14, "tempo": 1.0, "tag_lead": 0.05, "beat_gap": 0.3,
+ "lines": [
+  ["This planet has winds over twelve-hundred miles an hour.", "This PLANET has WINDS over 1,200 MILES an HOUR.", "F", "mischievous"],
+  ["Sir, do you know how fast you were going?", "SIR, do you KNOW how FAST you were GOING?", "M", "sarcastic"],
+  ["Faster than sound! Earth's wildest hurricane gust was about two-fifty.", "FASTER than SOUND! EARTH'S WILDEST HURRICANE GUST was ABOUT 250.", "F", "excited"],
+  ["Two-fifty? On Neptune, that's a school zone.", "250? On NEPTUNE, that's a SCHOOL ZONE.", "M", "sarcastic"],
+  ["One speedy cloud is even nicknamed Scooter.", "One SPEEDY CLOUD is EVEN NICKNAMED SCOOTER.", "F", "playful"],
+  ["Scooter?! License and registration!", "SCOOTER?! LICENSE and REGISTRATION!", "M", "surprised"],
+  ["Then there's a storm about as big as Earth. But when Hubble went looking, it was gone!", "Then there's a STORM about as BIG as EARTH. But when HUBBLE went LOOKING, it was GONE!", "F", "excited"],
+  ["It fled the scene?!", "It FLED the SCENE?!", "M", "surprised"],
+  ["Tomorrow on Space Scandals: the moon going the wrong way.", "TOMORROW on SPACE SCANDALS: the MOON going the WRONG WAY.", "F", "excited"],
+  ["Meanwhile, Neptune? Still speeding.", "MEANWHILE, NEPTUNE? STILL SPEEDING.", "M", "playful"]
+ ]
+}
