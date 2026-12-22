@@ -548,7 +548,31 @@
 - 025 = Neptune (promised). New "traffic stop / speeding ticket" format; every joke hangs on speeding (school zone, a real cloud nicknamed Scooter, a storm that fled the scene). Jessica + Brian: 486 chars = 34 s of speech -> 35.5 s (~14.3 chars/s).
   Wording checks: Earth comparison = WMO record cyclone gust 253 mph, not "Earth's fastest wind" (tornadoes are faster); storm "about as big as Earth" (JPL: nearly Earth-sized; NASA Science: could contain Earth).
 - Tooling: check_edges failed on the white transition flash again (scene 5) -> R.NO_FLASH = (5,). `stills` names files with the time exactly as typed (28 -> s_28.png). render_025.py has reusable cop(), radar(), lights(), scooter(), poster(), wrong_way().
-- ACTION: next run (026), write the promised "moon going the wrong way" = Triton: NASA Science Triton (only large moon that orbits opposite to its planet's rotation; probably a captured Kuiper Belt object; geysers; -391 F).
+- DONE (2026-12-22, video 026) ACTION: next run (026), write the promised "moon going the wrong way" = Triton: NASA Science Triton (only large moon that orbits opposite to its planet's rotation; probably a captured Kuiper Belt object; geysers; -391 F).
   Real image PIA00317 (4500 px) ready. Not another police format: keep the traffic jokes to a callback.
-- ACTION: next run, record 021 v2 YT + FB at 72 h, 022 and 023 (IG/FB/YT); compare 020 vs 024 (both 09:00) once 024 has ~48 h.
-- ACTION: next run, try one follower-conversion idea that costs nothing (e.g. a reason to follow in the last line: "Follow to see if it gets caught") and compare followers per 1,000 views before/after.
+- DONE (2026-12-22: 021 v2 FB + 022 IG/FB recorded; 021 v2/022 YT rows and 023 (~5 h) not in; 024 not posted yet -> carried) ACTION: next run, record 021 v2 YT + FB at 72 h, 022 and 023 (IG/FB/YT); compare 020 vs 024 (both 09:00) once 024 has ~48 h.
+- DONE (2026-12-22, video 026: spoken "Follow Space Scandals! Tomorrow: ..." as the 2nd-last line) ACTION: next run, try one follower-conversion idea that costs nothing (e.g. a reason to follow in the last line: "Follow to see if it gets caught") and compare followers per 1,000 views before/after.
+
+## 2026-12-22 (run for 026)
+- All posts of 022 (21 Dec) and 023 (IG DhOuaY7gBIi, YT gevepNy-CR8 11:00; FB 1720686029779362 13:00; today) PUBLISHED. No failed posts. 024 (23 Dec 09:00) and 025 (24 Dec) PENDING. TikTok still paused (2 drafts untouched).
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 020 Pan (38 s) | all 09:00 (19 Dec) | 1,267 (1,085) / 18.0 s / 80 % / 19.7 % (final) | 198 / 6 s | 1,219 / 18 s |
+  | 021 v2 STORM 58 (43 s) | IG+YT 11:00 / FB 13:00 (20 Dec) | 1,276 (1,068) / 19.6 s (45 %) / 71 % / 28.7 %, 15 likes (~53 h) | 197 / 5 s (~51 h) | no row yet |
+  | **022 Phobos (37 s)** | IG+YT 11:00 / FB 13:00 (21 Dec) | **247 (196) / 20.3 s (54 %) / 74.5 % / 25.5 %** (~29 h) | 221 / 5 s (~27 h) | no row yet |
+  | 023 Iapetus (39 s) | IG+YT 11:00 / FB 13:00 (22 Dec) | (~5 h, no row) | (no row) | (no row) |
+  Followers: FB Page 36 (flat); IG 4 (to 20 Dec); YT subs 26 (25 -> 26 on 21 Dec). YT channel views (YTEV02): 1,162 (16 Dec), 1,236 (17 Dec), 1,487 (18 Dec); 19-21 Dec not in yet.
+  Odd data: YT row QkJr1eH_PUw (019) now 159 views (was 1,305 on 21 Dec) — third Metricool YT recount glitch (014, POV, 019). Don't act on single YT rows that drop.
+- 022 on IG: good retention (avg watch 54 % of length, skip 25.5 %) but only 247 views at ~29 h -> the miss is distribution, not the hook (same pattern as 017/019: IG sometimes just doesn't push one). Re-check at ~55 h.
+- Views-ceiling verdict: IG beat ~300 with 5 of the last 8 measured videos (016, POV, 018, 020, 021 ~1,240-1,450); 017, 019, 022 (so far) did not. YouTube ~1,050-1,370 on most Shorts. FB ~200. Followers barely move -> 026 tests a spoken follow line.
+- 026 = Triton (promised). New "sat-nav / RECALCULATING" format with a light Christmas layer (posts 7 pm ET on Christmas Eve): Santa goes the right way, snow-globe "white Christmas", Santa hat on the loop shot.
+  Kept the traffic jokes from 025 out (GPS, not police). Sarah + Liam (new pair): 528 spoken chars = 36.7 s speech -> 38.2 s total (~14.4 chars/s).
+- Follower-conversion test (ACTION done): 2nd-last line is now "Follow Space Scandals! Tomorrow: <topic>." (reason to follow = tomorrow's tease, spoken + FOLLOW sticker). Baseline before 026: IG 4 followers, YT 26 subs, FB 36.
+- Tooling: eleven_v4 added an UNASKED extra segment after the last line ("[laughs] Mm-hmm") -> its start sat inside the last word and the v4 backward split cut "way" off the loop line. tts_el.py now searches FORWARD to
+  silence for that final boundary (split_fwd). Always speech-to-text the final mp4 and check the LAST word. Triton mosaic: make an alpha cutout (alpha from brightness) instead of OPERATOR_LIGHTEN — LIGHTEN washed it out on the nebula.
+  White transition flash failed check_edges again (scene 6) -> R.NO_FLASH = (6,).
+- ACTION: next run (027), write the promised "the moon hiding more water than Earth" = Europa: verify NASA Science "Europa: Water World" infographic / Europa facts (ocean ~2x Earth's oceans' water; ice shell; Europa Clipper launched Oct 2024, arrives 2030).
+  Real image PIA19048 used in the 026 teaser.
+- ACTION: next run, record 022 (IG at ~55 h), 023, 021 v2/022 YT; compare 020 vs 024 (both 09:00) once 024 has ~48 h.
+- ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.

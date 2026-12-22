@@ -582,3 +582,24 @@
 - ElevenLabs credits left after 025: 7,381 (7,627 before; 246 used). Monthly reset tonight 20:53 Sydney -> back to 40,000.
 - NEXT RUN (026): Fri 25 Dec (Christmas Day Sydney) — Triton "the moon going the wrong way" (promised). IG + YT 11:00, FB 13:00 Sydney; no TikTok; no cross-promo. 028 = next challenger (all 09:00).
 
+
+## 026 — 2026-12-22 (daily run, ~15:53 Sydney) — Space Scandals: "RECALCULATING" — Triton, the wrong-way moon (Christmas edition)
+- Format (new): sat-nav / GPS + light Christmas layer — frame 0 = real Voyager 2 Triton mosaic (PIA00317, alpha cutout, 1,000 px wide) + "WRONG-WAY MOON?!" at 0.0 s, red ring pulse, REAL PHOTO chip 0.2 s, WRONG WAY sign 0.35 s,
+  SPACE SCANDALS 0.6 s, red reverse arrows circling on "wrong way", real Neptune slides in on "planet"; GPS screen RECALCULATING... -> MAKE A U-TURN + U-turn sign; orbit diagram (real Neptune, NEPTUNE SPINS THIS WAY, Triton with eyes
+  orbiting the other way, THE ONLY BIG ONE!, BACKWARDS! stamp); Christmas lights + flying sleigh with presents, Triton passing the other way, RIGHT WAY sign; thermometer 0 -> -391°F over real Triton + frost; real Voyager PIA00059
+  plume-streak terrain + drawn geyser + 5 MILES bar; snow globe with real Triton + Santa hat (WHITE CHRISTMAS!); Triton spiralling in, CLOSER... CLOSER..., MILLIONS OF YEARS clock, RIP! -> debris ring round Neptune, A RING?!;
+  GPS "ROUTE ENDED: RING" (SHOULD'VE FOLLOWED THE GPS!); FOLLOW + SPACE SCANDALS -> TOMORROW + real Galileo Europa, 2X EARTH'S OCEANS?; loop: hook shot with face + Santa hat, STILL GOING THE WRONG WAY... No spoken intro.
+- Voices Sarah (F, EXAVITQu4vr4xnSDxMaL) + Liam (M, TX3LPaxmHKxFdv7VOQHJ) — new pair; eleven_v4, stability 0.0, 528 spoken chars (661 sent), 10 lines, tag_lead 0.05, tempo 1.0, tail 0.08; voice_polish.py;
+  loudnorm (measured -14.2 LUFS). Speech-to-text (scribe) of the final mp4 matches every word (after re-cutting the last line, see LEARNINGS).
+- Repeatable number: minus 391 degrees. Follow line (test): "Follow Space Scandals! Tomorrow: the moon hiding more water than Earth." Loop: "Meanwhile, Triton? Still going the wrong way." -> hook "WRONG-WAY MOON?!".
+- 38.20 s (incl. 1.5 s end card), 25.7 MB, check_edges PASS (21/21; R.NO_FLASH = (6,)). videos/026-triton-wrong-way-moon.mp4 (pipeline/render_026.py, imports render_019 + render_021; videos/026-script.json).
+  Music audio2 default +3, 112 bpm. 4 parallel chunks + concat; mux -b:v 5200k.
+- Images (public domain): PIA00317 Triton global mosaic (NASA/JPL/USGS, Voyager 2), PIA01492 Neptune (NASA/JPL, Voyager 2, brightened), PIA00059 Triton south polar terrain with plume streaks (NASA/JPL, Voyager 2),
+  PIA19048 Europa (NASA/JPL-Caltech/SETI Institute, Galileo). GPS, signs, sleigh, snow globe, hat, faces = drawn.
+- Facts: NASA Science "Triton" (only large moon in our solar system that orbits opposite to its planet's rotation; probably a captured Kuiper Belt object; -391 °F / -235 °C; active geysers; nitrogen frost);
+  NASA Solar System "Neptune Moons: In Depth" (retrograde orbit makes it "drop closer and closer"; "millions of years from now" it may break apart, "possibly forming a ring"; a frosty plume "shooting 5 miles (8 kilometers)").
+  Teaser: NASA Science "Europa: Water World" (about twice the water of Earth's oceans).
+- Scheduled FRI 25 DEC 2026 (final slots): Instagram 11:00 Sydney (Thu 24 Dec 7 pm ET / 4 pm PT, Christmas Eve) 479818054; YouTube 11:00 479818067; Facebook 13:00 (Thu 9 pm ET) 479818080. No TikTok (paused).
+  No cross-promotion (last one on 24 Dec posts; next no earlier than ~28 Dec). Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits left after 026: 36,696 (36,960 before; 264 used; limit this cycle 37,371, resets 21 Jan 2027). Fair share 36,960 / 30 days / 2 = ~616/day -> inside.
+- NEXT RUN (027): Sat 26 Dec — Europa "the moon hiding more water than Earth" (promised). IG + YT 11:00, FB 13:00 Sydney; no TikTok; no cross-promo. 028 = next challenger (all 09:00).
