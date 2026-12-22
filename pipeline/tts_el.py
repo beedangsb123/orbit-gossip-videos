@@ -209,7 +209,14 @@ if __name__ == "__main__":
         for q in range(q0, q1):
             if (R[q:q + 8] < 0.008).all(): return (q + 4) / 100
         return (q0 + int(np.argmin(R[q0:q1 + 1]))) / 100 if q1 > q0 else b
-    BOUND = [0.0] + [split_at(segs[k][0]) for k in range(1, NL)] + [split_at(segs[NL][0]) if n > NL else dur_a]
+    def split_fwd(b):
+        # 2026-12-22 (026): v4 sometimes adds an unasked extra segment after the LAST line (a laugh / "Mm-hmm") whose start sits
+        # inside the last word -> the v4 backward search cut "way" off. For that final boundary search FORWARD to real silence.
+        q0 = int(b * 100); q1 = min(NW - 8, q0 + 100)
+        for q in range(q0, q1):
+            if (R[q:q + 10] < 0.004).all(): return (q + 3) / 100
+        return (q0 + int(np.argmin(R[q0:q1 + 1]))) / 100 if q1 > q0 else b
+    BOUND = [0.0] + [split_at(segs[k][0]) for k in range(1, NL)] + [split_fwd(segs[NL][0]) if n > NL else dur_a]
     for i, line in enumerate(S["lines"]):
         cs, ce = segs[i][2], segs[i][3]
         ws = [[w, t0, t1] for w, t0, t1, ci in WORDS if cs <= ci < ce]

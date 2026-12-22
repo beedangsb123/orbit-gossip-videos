@@ -1,0 +1,18 @@
+{
+ "voices": {"F": {"el": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah"}, "M": {"el": "TX3LPaxmHKxFdv7VOQHJ", "name": "Liam"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.0, "tag_lead": 0.05, "beat_gap": 0.3,
+ "lines": [
+  ["This moon drives the wrong way around its planet.", "This MOON DRIVES the WRONG WAY around its PLANET.", "F", "mischievous"],
+  ["Recalculating! Please make a U-turn.", "RECALCULATING! PLEASE make a U-TURN.", "M", "sarcastic"],
+  ["Triton is the only big moon in our solar system that orbits backwards.", "TRITON is the ONLY BIG MOON in our SOLAR SYSTEM that ORBITS BACKWARDS.", "F", "excited"],
+  ["Even Santa goes the right way!", "EVEN SANTA goes the RIGHT WAY!", "M", "playful"],
+  ["It's minus three-ninety-one degrees, with ice volcanoes shooting five miles high.", "It's MINUS 391 DEGREES, with ICE VOLCANOES SHOOTING FIVE MILES HIGH.", "F", "excited"],
+  ["Now that's a white Christmas.", "NOW that's a WHITE CHRISTMAS.", "M", "sarcastic"],
+  ["And going backwards drags it closer. In millions of years, Neptune may rip it into a ring!", "And GOING BACKWARDS DRAGS it CLOSER. In MILLIONS of YEARS, NEPTUNE may RIP it into a RING!", "F", "mischievous"],
+  ["Should've followed the GPS!", "SHOULD'VE FOLLOWED the GPS!", "M", "surprised"],
+  ["Follow Space Scandals! Tomorrow: the moon hiding more water than Earth.", "FOLLOW SPACE SCANDALS! TOMORROW: the MOON HIDING MORE WATER than EARTH.", "F", "excited"],
+  ["Meanwhile, Triton? Still going the wrong way.", "MEANWHILE, TRITON? STILL GOING the WRONG WAY.", "M", "playful"]
+ ]
+}
