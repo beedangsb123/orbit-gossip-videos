@@ -1,0 +1,18 @@
+{
+ "voices": {"F": {"el": "FGY2WhTYpPnrIDTdsKH5", "name": "Laura"}, "M": {"el": "cjVigY5qzO86Huf0OWal", "name": "Eric"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.0, "tag_lead": 0.05, "beat_gap": 0.3,
+ "lines": [
+  ["This moon is hiding more water than Earth.", "THIS MOON is HIDING MORE WATER than EARTH.", "F", "mischievous"],
+  ["Unboxing time! It's... a giant ice ball.", "UNBOXING TIME! It's... a GIANT ICE BALL.", "M", "sarcastic"],
+  ["That's just the wrapping. Europa's ice shell is up to fifteen miles thick.", "That's JUST the WRAPPING. EUROPA'S ICE SHELL is UP TO 15 MILES THICK.", "F", "excited"],
+  ["Who wrapped this, a glacier?", "WHO WRAPPED THIS, a GLACIER?", "M", "sarcastic"],
+  ["Underneath: a salty ocean up to a hundred miles deep, with maybe twice the water of all Earth's oceans!", "UNDERNEATH: a SALTY OCEAN UP TO 100 MILES DEEP, with MAYBE TWICE the WATER of ALL EARTH'S OCEANS!", "F", "excited"],
+  ["Twice?! I got socks.", "TWICE?! I GOT SOCKS.", "M", "surprised"],
+  ["And NASA's Europa Clipper is on the way. It arrives in twenty thirty.", "And NASA'S EUROPA CLIPPER is ON the WAY. It ARRIVES in 2030.", "F", "playful"],
+  ["Five and a half years shipping?!", "FIVE and a HALF YEARS SHIPPING?!", "M", "sarcastic"],
+  ["Follow Space Scandals! Tomorrow: the planet where it snows sunscreen.", "FOLLOW SPACE SCANDALS! TOMORROW: the PLANET where it SNOWS SUNSCREEN.", "F", "excited"],
+  ["Meanwhile, Europa? Still hiding the good stuff.", "MEANWHILE, EUROPA? STILL HIDING the GOOD STUFF.", "M", "playful"]
+ ]
+}
