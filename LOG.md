@@ -603,3 +603,22 @@
   No cross-promotion (last one on 24 Dec posts; next no earlier than ~28 Dec). Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - ElevenLabs credits left after 026: 36,696 (36,960 before; 264 used; limit this cycle 37,371, resets 21 Jan 2027). Fair share 36,960 / 30 days / 2 = ~616/day -> inside.
 - NEXT RUN (027): Sat 26 Dec — Europa "the moon hiding more water than Earth" (promised). IG + YT 11:00, FB 13:00 Sydney; no TikTok; no cross-promo. 028 = next challenger (all 09:00).
+
+
+## 027 — 2026-12-23 (daily run, ~15:53 Sydney) — Space Scandals: "UNBOXING" — Europa, the moon hiding more water than Earth (Christmas/Boxing Day)
+- Format (new): Christmas-present unboxing — frame 0 = real Galileo Europa (PIA19048 alpha cutout, radius 520) + "MORE WATER THAN EARTH?!" at 0.0 s, cyan ring pulse, REAL PHOTO chip 0.2 s, red ribbon + bow wraps the moon 0.35 s, SPACE SCANDALS 0.6 s,
+  water drops + OCEAN INSIDE?! on "water", real Earth slides in on "Earth"; shaking gift box -> lid pops, Europa rises + confetti, frost on "ice ball"; THE WRAPPING arrow -> cutaway wedge (ice / ocean / rock / core, drawn, not to scale) with ICE SHELL + 0 -> 15 MILES bar;
+  Europa wrapped in tape + original glacier character with a tape dispenser; ocean layer glowing + salt shaker, 0 -> 100 MILES; water volumes to scale (EUROPA'S OCEAN vs ALL EARTH'S OCEANS, 2X!); TWICE?! burst -> striped socks + gift tag TO: ME;
+  real Clipper-over-basketball-court art (PIA26433) + BIGGER THAN A BASKETBALL COURT! -> parcel-tracking card ARRIVES 2030; tracking IN TRANSIT + year calendar 2024 -> 2030 + 1.8 BILLION MILES + SLOW SHIPPING! stamp; FOLLOW + SPACE SCANDALS -> TOMORROW + drawn planet with snow + SPF bottle;
+  loop: hook shot with face + bow, STILL HIDING THE GOOD STUFF... No spoken intro.
+- Voices Laura (F, FGY2WhTYpPnrIDTdsKH5) + Eric (M, cjVigY5qzO86Huf0OWal) — new pair; eleven_v4, stability 0.0, 524 spoken chars (653 sent), 10 lines, tag_lead 0.05, tempo 1.0, tail 0.08; voice_polish.py; loudnorm (measured -14.2 LUFS).
+  Speech-to-text (scribe) of the final mp4 matches every word, last word "stuff" intact.
+- Repeatable number: twice (the water of Earth's oceans). Follow line: "Follow Space Scandals! Tomorrow: the planet where it snows sunscreen." Loop: "Meanwhile, Europa? Still hiding the good stuff." -> hook.
+- 38.53 s (incl. 1.5 s end card), 26.2 MB, check_edges PASS (21/21; no flash skips needed). videos/027-europa-unboxing.mp4 (pipeline/render_027.py, imports render_019 + render_021; videos/027-script.json). Music audio2 default +3, 112 bpm. 4 parallel chunks + concat; mux -b:v 5200k.
+- Images (public domain): PIA19048 Europa (NASA/JPL-Caltech/SETI Institute, Galileo), PIA26433 Europa Clipper over a basketball court (NASA/JPL-Caltech, artist's concept), GSFC_20171208_Archive_e002131 Earth (NASA). Cutaway, box, glacier, socks, tracking card, teaser planet = drawn.
+- Facts: NASA Science "Europa: Facts" (ice shell 10-15 mi / 15-25 km; ocean 40-100 mi / 60-150 km deep; "may contain twice as much water as Earth's global ocean"; salty); JPL Europa Clipper press kit Quick Facts (launch Oct 2024 — 14 Oct; Jupiter orbit insertion Apr 2030;
+  1.8 billion miles; 5½ years; deployed "larger than a basketball court"). Teaser: NASA Hubble 2017 "Hubble Observes Exoplanet That Snows Sunscreen" (Kepler-13Ab).
+- Scheduled SAT 26 DEC 2026 (final slots): Instagram 11:00 Sydney (Fri 25 Dec 7 pm ET / 4 pm PT, Christmas Day US) 481759803; YouTube 11:00 481759816; Facebook 13:00 (Fri 9 pm ET) 481759828. No TikTok (paused).
+  No cross-promotion (last one on 24 Dec posts; next no earlier than ~28 Dec). Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits left after 027: 35,887 (36,148 before; 261 used; limit this cycle 37,371, resets 21 Jan 2027). Fair share 36,148 / 29 days / 2 = ~623/day -> inside.
+- NEXT RUN (028): Sun 27 Dec — Kepler-13Ab "the planet where it snows sunscreen" (promised). Challenger: all 09:00 Sydney; no TikTok; cross-promo allowed from 28 Dec posts (not 028).

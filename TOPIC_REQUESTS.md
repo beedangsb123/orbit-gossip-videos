@@ -1,6 +1,7 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
-- PROMISED in 026 (spoken + end card): 027 (Sat 26 Dec) = "the moon hiding more water than Earth" — Europa (NASA Science Europa Water World: ocean ~2x Earth's oceans; PIA19048). Space Scandals.
+- PROMISED in 027 (spoken + end card): 028 (Sun 27 Dec) = "the planet where it snows sunscreen" — Kepler-13Ab (NASA Hubble 2017: titanium oxide 'sunscreen' snow). Space Scandals.
+- DONE in 027 (promised in 026) (spoken + end card): 027 (Sat 26 Dec) = "the moon hiding more water than Earth" — Europa (NASA Science Europa Water World: ocean ~2x Earth's oceans; PIA19048). Space Scandals.
 - DONE in 026 (promised in 025) (spoken + end card): 026 (Fri 25 Dec) = "the moon going the wrong way" — Triton, Neptune's backwards moon (NASA Science Triton; PIA00317). Space Scandals.
 - DONE in 025 (promised in 024) (spoken + end card): 025 (Thu 24 Dec) = "the windiest planet in the solar system" — Neptune (NASA Science: winds > 1,200 mph / 2,000 km/h; Voyager 2 PIA01492). Space Scandals.
 - DONE in 024 (promised in 023) (spoken + end card): 024 (Wed 23 Dec) = "the planet darker than coal" — TrES-2b (Harvard CfA 2011, Kepler: reflects < 1 % of light). Space Scandals.

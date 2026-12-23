@@ -572,7 +572,30 @@
 - Tooling: eleven_v4 added an UNASKED extra segment after the last line ("[laughs] Mm-hmm") -> its start sat inside the last word and the v4 backward split cut "way" off the loop line. tts_el.py now searches FORWARD to
   silence for that final boundary (split_fwd). Always speech-to-text the final mp4 and check the LAST word. Triton mosaic: make an alpha cutout (alpha from brightness) instead of OPERATOR_LIGHTEN — LIGHTEN washed it out on the nebula.
   White transition flash failed check_edges again (scene 6) -> R.NO_FLASH = (6,).
-- ACTION: next run (027), write the promised "the moon hiding more water than Earth" = Europa: verify NASA Science "Europa: Water World" infographic / Europa facts (ocean ~2x Earth's oceans' water; ice shell; Europa Clipper launched Oct 2024, arrives 2030).
+- DONE (2026-12-23, video 027) ACTION: next run (027), write the promised "the moon hiding more water than Earth" = Europa: verify NASA Science "Europa: Water World" infographic / Europa facts (ocean ~2x Earth's oceans' water; ice shell; Europa Clipper launched Oct 2024, arrives 2030).
   Real image PIA19048 used in the 026 teaser.
-- ACTION: next run, record 022 (IG at ~55 h), 023, 021 v2/022 YT; compare 020 vs 024 (both 09:00) once 024 has ~48 h.
+- DONE (2026-12-23: 022 IG ~55 h, 023 IG/FB, 021 v2 + 022 YT recorded; 023 YT row not in and 024 only ~7 h old -> carried) ACTION: next run, record 022 (IG at ~55 h), 023, 021 v2/022 YT; compare 020 vs 024 (both 09:00) once 024 has ~48 h.
+- ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
+
+## 2026-12-23 (run for 027)
+- All posts of 023 (22 Dec) and 024 (IG DhRFOfqTANV, YT KQbYFWKiq-Q, FB 1822709938986053; all 09:00 today) PUBLISHED. No failed posts. 025 (24 Dec) and 026 (25 Dec) PENDING. TikTok still paused (draft untouched).
+- Metric IDs (checked with getAnalyticsAvailableMetrics): IG reel views = IGRE23 (IGRE11 = reach), IGRE24 avg watch, IGRE28 view rate, IGRE30 skip; FB reel views = FBRE10, FBRE13 avg watch; YT per video = YTVP04 id / YTVP06 views / YTVP08 avg view (connector "videos published in range"). Dates in rows are UTC.
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 018 Mercury (39 s) | IG+YT 11:00 / FB 13:00 | 1,302 (1,127) / 16.0 s / 72 % / 28 % (final) | 164 / 10 s | 1,275 / 14 s |
+  | 019 Uranus (36 s) | IG 09:00 / YT 11:00 / FB 13:00 | 150 (129) / 34.9 s / 71 % / 29 % (final) | 203 / 4 s | 1,315 / 15 s (the 159 of 22 Dec was a glitch) |
+  | 020 Pan (38 s) | all 09:00 | 1,274 (1,090) / 18.1 s / 80 % / 19.7 % (final) | 200 / 6 s | 1,324 / 18 s |
+  | 021 v2 STORM 58 (43 s) | IG+YT 11:00 / FB 13:00 | 1,283 (1,073) / 19.6 s (46 %) / 71 % / 28.7 % (~77 h) | 197 / 5 s | **1,040 / 19 s** |
+  | 022 Phobos (37 s) | IG+YT 11:00 / FB 13:00 | **264 (207) / 21.0 s (57 %) / 74.9 % / 25.1 %** (~53 h) | 224 / 5 s | **923 / 14 s** |
+  | **023 Iapetus (39 s)** | IG+YT 11:00 / FB 13:00 (22 Dec) | **1,265 (1,046) / 17.5 s (45 %) / 72.6 % / 27.4 %, 20 likes** (~29 h) | 217 / 7 s (~27 h) | no row yet |
+  | 024 TrES-2b (38 s) | all 09:00 (23 Dec) | (~7 h, no row) | (no row) | (no row) |
+  Followers: FB Page 37 (36 -> 37 on 22 Dec); IG 4 (to 21 Dec); YT subs 26 (flat 21-22 Dec). YT channel views (YTEV02) 19 Dec 1,118; 20-22 Dec not in yet.
+- 022 stayed low on IG (264 at ~53 h) despite the best avg watch % so far (57 %) -> confirms the "IG sometimes doesn't push one" pattern (017, 019, 022 = 3 of the last 9). Nothing in hook/retention predicts it.
+- Views-ceiling verdict: IG beat ~300 with 6 of the last 9 measured videos (016, POV, 018, 020, 021, 023: ~1,240-1,450); YouTube ~920-1,370 on every recent Short with a row; FB flat ~160-225. New ceiling ~1,300 on IG/YT; followers still barely move (IG 4, YT 26, FB 37).
+- 027 = Europa (promised). New "unboxing / Christmas present" format (posts 7 pm ET on Christmas Day US = Boxing Day Sydney): gift box, ribbon + bow on the REAL Galileo Europa, "just the wrapping" = ice shell cutaway, glacier with a tape dispenser, socks gag, Clipper "parcel tracking" (arrives 2030), "5½ years shipping". Laura + Eric (new pair): 524 spoken chars = 37.0 s speech -> 38.5 s total (~14.2 chars/s).
+  Wording: "maybe twice the water" (NASA: "may contain twice as much water as Earth's global ocean"); "up to fifteen miles" (shell 10-15 mi); "up to a hundred miles deep" (40-100 mi).
+- Tooling: cairo raised MemoryError when painting an image scaled to ~0 (pop-in at k≈0) -> eur()/earth() return when r < 6. ribbon over a half-dome photo: clip to the lit part (rectangle + circle) or it hangs below the planet. TOTAL frames: ceil(TOTAL*30) — compute from the render log ("total").
+- ACTION: next run (028), write the promised "the planet where it snows sunscreen" = Kepler-13Ab: verify NASA Hubble 2017 "Hubble Observes Exoplanet That Snows Sunscreen" (titanium oxide snow on the permanent night side; very hot, gravity ~6x Jupiter's pulls it down). 028 = challenger slot (all 09:00). No photo exists -> drawn, tagged.
+- ACTION: next run, record 023 YT, 024 (all 09:00) at ~29 h, 025; compare 020 vs 024 (both 09:00) once 024 has ~48 h.
 - ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
