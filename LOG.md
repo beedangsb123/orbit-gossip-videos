@@ -622,3 +622,24 @@
   No cross-promotion (last one on 24 Dec posts; next no earlier than ~28 Dec). Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - ElevenLabs credits left after 027: 35,887 (36,148 before; 261 used; limit this cycle 37,371, resets 21 Jan 2027). Fair share 36,148 / 29 days / 2 = ~623/day -> inside.
 - NEXT RUN (028): Sun 27 Dec — Kepler-13Ab "the planet where it snows sunscreen" (promised). Challenger: all 09:00 Sydney; no TikTok; cross-promo allowed from 28 Dec posts (not 028).
+
+
+## 028 — 2026-12-24 (daily run, ~15:53 Sydney) — Space Scandals: "NIGHT ROUTINE" — Kepler-13Ab, the planet where it snows sunscreen
+- Format (new): skincare influencer / "night routine" — frame 0 = NASA illustration of Kepler-13Ab (cut from STScI hp1736b, radius 450) + "IT SNOWS SUNSCREEN?!" at 0.0 s, yellow ring pulse, NASA ILLUSTRATION chip 0.2 s, SPF bottle 0.4 s,
+  SPACE SCANDALS 0.6 s, snowflakes on the night half from "snow", night half darkens + moon + NIGHT SIDE ONLY on "night"; phone LIVE stream with ring light + hearts (GRWM: NIGHT ROUTINE, SKINCARE INFLUENCER?!); KEPLER-13Ab + 1,730 LIGHT-YEARS AWAY ->
+  sun + DAY SIDE arrow + ALWAYS FACES ITS STAR -> thermometer 0 -> 5,000°F, day side glows; planet with eyes sweating + SPF squirt (NEEDS SUNSCREEN!); NIGHT/DAY diagram with wind arrows carrying white grains, TITANIUM OXIDE (THE SUNSCREEN STUFF), SNOW! burst;
+  MY NIGHT ROUTINE checklist (cleanser, serum, SUNSCREEN?!) + BOLD. stamp; gravity arrows -> real Hubble Jupiter + 6X! burst -> atmosphere cross-section, snow sinks, cage bars + TRAPPED!; FOLLOW -> TOMORROW + real Viking Valles Marineris (GRAND CANYON = TINY?!);
+  loop: hook shot with sleepy face + snow, STILL SNOWING SUNSCREEN... No spoken intro.
+- Voices Riley (F, 99Hm6N8psCBzc1JwEVR2) + Will (M, bIHbv24MWmeRgasZH58o) — new pair; eleven_v4, stability 0.0, 10 lines generated (554 spoken chars, 686 sent), line 7 ("Five thousand degrees. Zero protection. Iconic.") dropped with --reuse
+  (speech was 40.9 s -> 36.6 s) = 9 lines / 507 spoken chars; tag_lead 0.05, tempo 1.0, tail 0.08; voice_polish.py; loudnorm (measured -14.1 LUFS). Speech-to-text (scribe) of the final mp4 matches every word, last word "dark" intact.
+- Repeatable number: five thousand degrees. Follow line: "Follow Space Scandals! Tomorrow: the canyon that makes the Grand Canyon look tiny." Loop: "Meanwhile, Kepler-13Ab? Still snowing sunscreen in the dark." -> hook.
+- 38.13 s (incl. 1.5 s end card), 25.8 MB, check_edges PASS (21/21; no flash skips). videos/028-kepler13ab-sunscreen-snow.mp4 (pipeline/render_028.py, imports render_019 + render_021 + render_027; videos/028-script.json). Music audio2 default +3, 112 bpm. 4 parallel chunks + concat; mux -b:v 5200k.
+- Images: Kepler-13Ab + Jupiter discs cut from NASA, ESA & A. Feild (STScI) "comparison of Kepler-13Ab with five solar-system planets" (science.nasa.gov upload image2stscihp1736b; illustration; Jupiter from Hubble); PIA00003 Valles Marineris hemisphere (NASA/JPL-Caltech/USGS, Viking).
+  Phone, bottle, checklist, cross-section, faces = drawn.
+- Facts: NASA Science / Hubble 26 Oct 2017 "Hubble Observes Exoplanet That Snows Sunscreen" (Beatty, Penn State): dayside nearly 5,000 °F; tidally locked, other side in permanent darkness; winds carry titanium oxide to the night side, it condenses and
+  "precipitates as snow"; "sunscreen (titanium oxide) precipitation only happens on the planet's permanent nighttime side"; surface gravity six times Jupiter's pulls the snow out of the upper atmosphere and traps it lower down; 1,730 light-years.
+  Teaser: NASA "Valles Marineris: The Grand Canyon of Mars" (~2,400 mi / 3,870 km long, ~370 mi wide, up to ~5.8 mi deep vs Grand Canyon 800 km long, 1.8 km deep).
+- Scheduled SUN 27 DEC 2026, all 09:00 Sydney (challenger slot C; Sat 26 Dec 5 pm ET / 2 pm PT): Instagram 483675642; YouTube 483675660; Facebook 483675667. No TikTok (paused). No cross-promotion (next allowed from 28 Dec posts).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits left after 028: 35,102 (35,376 before; 274 used; resets 21 Jan 2027). Fair share 35,376 / 28 days / 2 = ~630/day -> inside.
+- NEXT RUN (029): Mon 28 Dec — Valles Marineris "the canyon that makes the Grand Canyon look tiny" (promised). IG + YT 11:00, FB 13:00 Sydney; no TikTok; cross-promo allowed (last on 24 Dec posts). 032 = next challenger (all 09:00).

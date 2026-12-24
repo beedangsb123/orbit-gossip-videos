@@ -596,6 +596,30 @@
 - 027 = Europa (promised). New "unboxing / Christmas present" format (posts 7 pm ET on Christmas Day US = Boxing Day Sydney): gift box, ribbon + bow on the REAL Galileo Europa, "just the wrapping" = ice shell cutaway, glacier with a tape dispenser, socks gag, Clipper "parcel tracking" (arrives 2030), "5½ years shipping". Laura + Eric (new pair): 524 spoken chars = 37.0 s speech -> 38.5 s total (~14.2 chars/s).
   Wording: "maybe twice the water" (NASA: "may contain twice as much water as Earth's global ocean"); "up to fifteen miles" (shell 10-15 mi); "up to a hundred miles deep" (40-100 mi).
 - Tooling: cairo raised MemoryError when painting an image scaled to ~0 (pop-in at k≈0) -> eur()/earth() return when r < 6. ribbon over a half-dome photo: clip to the lit part (rectangle + circle) or it hangs below the planet. TOTAL frames: ceil(TOTAL*30) — compute from the render log ("total").
-- ACTION: next run (028), write the promised "the planet where it snows sunscreen" = Kepler-13Ab: verify NASA Hubble 2017 "Hubble Observes Exoplanet That Snows Sunscreen" (titanium oxide snow on the permanent night side; very hot, gravity ~6x Jupiter's pulls it down). 028 = challenger slot (all 09:00). No photo exists -> drawn, tagged.
-- ACTION: next run, record 023 YT, 024 (all 09:00) at ~29 h, 025; compare 020 vs 024 (both 09:00) once 024 has ~48 h.
+- DONE (2026-12-24, video 028) ACTION: next run (028), write the promised "the planet where it snows sunscreen" = Kepler-13Ab: verify NASA Hubble 2017 "Hubble Observes Exoplanet That Snows Sunscreen" (titanium oxide snow on the permanent night side; very hot, gravity ~6x Jupiter's pulls it down). 028 = challenger slot (all 09:00). No photo exists -> drawn, tagged.
+- DONE (2026-12-24: 023 YT, 024 IG/FB at ~31 h recorded; 024 YT + 025 rows not in yet -> carried) ACTION: next run, record 023 YT, 024 (all 09:00) at ~29 h, 025; compare 020 vs 024 (both 09:00) once 024 has ~48 h.
+- ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
+
+## 2026-12-24 (run for 028)
+- All posts of 023 (22 Dec), 024 (23 Dec, all 09:00) and 025 (IG DhT3tlqOWGC, YT z_sdZJSV-cA 11:00; FB 1183965087821897 13:00; today) PUBLISHED. No failed posts. 026 (25 Dec) and 027 (26 Dec) PENDING. TikTok still paused (draft untouched).
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 020 Pan (38 s) | all 09:00 (19 Dec) | 1,274 (final) | 200 / 6 s | 1,320 |
+  | 021 v2 STORM 58 (43 s) | IG+YT 11:00 / FB 13:00 | 1,284 (1,074) / 19.6 s / 71 % / 28.7 % | 197 / 5 s | 1,038 / 19 s |
+  | 022 Phobos (37 s) | IG+YT 11:00 / FB 13:00 | 266 (208) / 21.1 s (57 %) / 75 % / 25 % (~77 h) | 225 / 5 s | **1,167** / 15 s |
+  | 023 Iapetus (39 s) | IG+YT 11:00 / FB 13:00 (22 Dec) | 1,283 (1,063) / 17.8 s (46 %) / 72.7 % / 27.3 % (~53 h) | 241 / 6 s | **865 / 18 s** (~53 h) |
+  | **024 TrES-2b (38 s)** | all 09:00 (23 Dec) | **487 (424) / 14.9 s (39 %) / 64.5 % / 35.5 %** (~31 h) | 207 / 5 s | no row yet |
+  | 025 Neptune (35 s) | IG+YT 11:00 / FB 13:00 (24 Dec) | (~5 h, no row) | (no row) | (no row) |
+  Followers: FB Page 37 (flat since 22 Dec); IG 4 (to 22 Dec); YT subs 27 (26 -> 27 on 23 Dec). YT channel views (YTEV02) 20 Dec 986; 21-23 Dec not in yet.
+- 024 = weakest hook in a while on IG: skip 35.5 % (worst since the short format), view rate 64.5 %, avg watch only 39 % of length -> its frame 0 (dark drawn planet on a busy Kepler star field) didn't stop the scroll. 020 at the same 09:00 slot reached ~1,270,
+  so it's the hook, not the slot. Lesson: frame 0 needs a BRIGHT, big, instantly-readable object (023's real Iapetus, 020's Pan worked); never a dark object on a dark field.
+- Views-ceiling verdict: IG beat ~300 with 6 of the last 10 measured videos (~1,240-1,450); YT ~860-1,320 on every Short; FB flat ~200-240. Followers still barely move (IG 4, YT 27, FB 37).
+- 028 = Kepler-13Ab (promised). No photo exists -> frame 0 = NASA's own illustration (bright day side, huge, "NASA ILLUSTRATION" chip) — applies the lesson above. New "skincare influencer / night routine" format. Riley + Will (new pair).
+  The first take ran 40.9 s of speech (Riley + Will ~13.5 chars/s, slower than other pairs) -> dropped one reactor line with --reuse (no extra credits) -> 38.1 s. For Riley/Will keep scripts <= 500 spoken chars.
+- Tooling: render_028.py: k13() draws any cut-out disc + `night=` gradient to darken one hemisphere (day/night shots); night_flakes() snows over one half only; wind_arrows() (curved streaks carrying grains); atmo_panel() (layer cross-section with
+  sinking flakes + cage); routine_card() checklist; phone()/live_ui()/hearts_up() for a LIVE-stream look. With "drop", wi()/META use ORIGINAL line numbers (scene 8 = META[8] even though meta.json has 9 entries).
+- ACTION: next run (029), write the promised "the canyon that makes the Grand Canyon look tiny" = Valles Marineris: NASA image article "Valles Marineris: The Grand Canyon of Mars" (~2,400 mi long, ~370 mi wide, up to ~5.8 mi deep; Grand Canyon ~500 mi long,
+  ~1 mi deep). Real Viking image PIA00003 ready; JPL PIA02891 has Los Angeles for scale. Cross-promo allowed.
+- ACTION: next run, record 024 YT + IG/FB at ~55 h, 025 (IG/FB/YT at ~29 h); compare 020 vs 024 (both 09:00) — 024 looks hook-limited.
 - ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
