@@ -1,0 +1,85 @@
+{
+ "voices": {
+  "F": {
+   "el": "99Hm6N8psCBzc1JwEVR2",
+   "name": "Riley"
+  },
+  "M": {
+   "el": "bIHbv24MWmeRgasZH58o",
+   "name": "Will"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.08,
+ "tempo": 1.0,
+ "tag_lead": 0.05,
+ "beat_gap": 0.3,
+ "lines": [
+  [
+   "This planet has sunscreen snow... that only falls at night.",
+   "This PLANET has SUNSCREEN SNOW... that ONLY FALLS at NIGHT.",
+   "F",
+   "mischievous"
+  ],
+  [
+   "Oh great. A skincare influencer.",
+   "OH GREAT. A SKINCARE INFLUENCER.",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "Kepler-thirteen-A-b. Its day side? Nearly five thousand degrees!",
+   "Kepler-13Ab. Its DAY SIDE? NEARLY 5,000°F!",
+   "F",
+   "excited"
+  ],
+  [
+   "That's the side that needs sunscreen!",
+   "THAT'S the SIDE that NEEDS SUNSCREEN!",
+   "M",
+   "surprised"
+  ],
+  [
+   "Winds blow the titanium oxide to the night side... and it snows.",
+   "WINDS BLOW the TITANIUM OXIDE to the NIGHT SIDE... and it SNOWS.",
+   "F",
+   "playful"
+  ],
+  [
+   "Sunscreen at night. Bold routine.",
+   "SUNSCREEN at NIGHT. BOLD ROUTINE.",
+   "M",
+   "laughs"
+  ],
+  [
+   "Then gravity, six times Jupiter's, drags the snow down and traps it.",
+   "Then GRAVITY, SIX TIMES JUPITER'S, DRAGS the SNOW DOWN and TRAPS it.",
+   "F",
+   "mischievous"
+  ],
+  [
+   "Five thousand degrees. Zero protection. Iconic.",
+   "5,000 DEGREES. ZERO PROTECTION. ICONIC.",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "Follow Space Scandals! Tomorrow: the canyon that makes the Grand Canyon look tiny.",
+   "FOLLOW SPACE SCANDALS! TOMORROW: the CANYON that MAKES the GRAND CANYON LOOK TINY.",
+   "F",
+   "excited"
+  ],
+  [
+   "Meanwhile, Kepler-thirteen-A-b? Still snowing sunscreen in the dark.",
+   "MEANWHILE, Kepler-13Ab? STILL SNOWING SUNSCREEN in the DARK.",
+   "M",
+   "playful"
+  ]
+ ],
+ "drop": [
+  7
+ ]
+}
