@@ -1,0 +1,18 @@
+{
+ "voices": {"F": {"el": "cgSgspJ2msm6clMCkdW9", "name": "Jessica"}, "M": {"el": "bIHbv24MWmeRgasZH58o", "name": "Will"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.0, "tag_lead": 0.05, "beat_gap": 0.3,
+ "lines": [
+  ["Mars has a canyon that makes the Grand Canyon look tiny.", "MARS has a CANYON that MAKES the GRAND CANYON LOOK TINY.", "F", "mischievous"],
+  ["Tiny? That thing's a mile deep!", "TINY? That THING'S a MILE DEEP!", "M", "sarcastic"],
+  ["Valles Marineris: about two thousand four hundred miles long. New York to California!", "VALLES MARINERIS: about 2,400 MILES LONG. NEW YORK to CALIFORNIA!", "F", "excited"],
+  ["So it's not a canyon. It's a road trip.", "So it's NOT a CANYON. It's a ROAD TRIP.", "M", "sarcastic"],
+  ["And almost six miles deep. Mount Everest could hide inside!", "And ALMOST 6 MILES DEEP. MOUNT EVEREST could HIDE INSIDE!", "F", "excited"],
+  ["Everest, playing hide-and-seek. Adorable.", "EVEREST, playing HIDE-AND-SEEK. ADORABLE.", "M", "laughs"],
+  ["No river carved it, either. Volcanoes pushed the ground up, and Mars cracked.", "NO RIVER CARVED it, either. VOLCANOES PUSHED the GROUND UP, and MARS CRACKED.", "F", "mischievous"],
+  ["So it's basically Mars's stretch marks.", "So it's BASICALLY MARS'S STRETCH MARKS.", "M", "playful"],
+  ["Follow Space Scandals! Tomorrow: the moon with one giant eye.", "FOLLOW SPACE SCANDALS! TOMORROW: the MOON with ONE GIANT EYE.", "F", "excited"],
+  ["Meanwhile, Mars? Still on that road trip.", "MEANWHILE, MARS? STILL on that ROAD TRIP.", "M", "playful"]
+ ]
+}
