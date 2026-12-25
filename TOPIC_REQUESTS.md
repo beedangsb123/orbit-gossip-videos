@@ -1,6 +1,7 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
-- PROMISED in 028 (spoken + end card): 029 (Mon 28 Dec) = "the canyon that makes the Grand Canyon look tiny" — Valles Marineris (NASA: ~2,400 mi long, up to ~5.8 mi deep; Viking PIA00003). Space Scandals.
+- PROMISED in 029 (spoken + end card): 030 (Tue 29 Dec) = "the moon with one giant eye" — Mimas, Herschel crater (NASA Science Mimas; Cassini PIA12570). Space Scandals. Don't name any film.
+- DONE in 029 (promised in 028) (spoken + end card): 029 (Mon 28 Dec) = "the canyon that makes the Grand Canyon look tiny" — Valles Marineris (NASA: ~2,400 mi long, up to ~5.8 mi deep; Viking PIA00003). Space Scandals.
 - DONE in 028 (promised in 027) (spoken + end card): 028 (Sun 27 Dec) = "the planet where it snows sunscreen" — Kepler-13Ab (NASA Hubble 2017: titanium oxide 'sunscreen' snow). Space Scandals.
 - DONE in 027 (promised in 026) (spoken + end card): 027 (Sat 26 Dec) = "the moon hiding more water than Earth" — Europa (NASA Science Europa Water World: ocean ~2x Earth's oceans; PIA19048). Space Scandals.
 - DONE in 026 (promised in 025) (spoken + end card): 026 (Fri 25 Dec) = "the moon going the wrong way" — Triton, Neptune's backwards moon (NASA Science Triton; PIA00317). Space Scandals.

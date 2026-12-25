@@ -619,7 +619,30 @@
   The first take ran 40.9 s of speech (Riley + Will ~13.5 chars/s, slower than other pairs) -> dropped one reactor line with --reuse (no extra credits) -> 38.1 s. For Riley/Will keep scripts <= 500 spoken chars.
 - Tooling: render_028.py: k13() draws any cut-out disc + `night=` gradient to darken one hemisphere (day/night shots); night_flakes() snows over one half only; wind_arrows() (curved streaks carrying grains); atmo_panel() (layer cross-section with
   sinking flakes + cage); routine_card() checklist; phone()/live_ui()/hearts_up() for a LIVE-stream look. With "drop", wi()/META use ORIGINAL line numbers (scene 8 = META[8] even though meta.json has 9 entries).
-- ACTION: next run (029), write the promised "the canyon that makes the Grand Canyon look tiny" = Valles Marineris: NASA image article "Valles Marineris: The Grand Canyon of Mars" (~2,400 mi long, ~370 mi wide, up to ~5.8 mi deep; Grand Canyon ~500 mi long,
+- DONE (2026-12-25, video 029) ACTION: next run (029), write the promised "the canyon that makes the Grand Canyon look tiny" = Valles Marineris: NASA image article "Valles Marineris: The Grand Canyon of Mars" (~2,400 mi long, ~370 mi wide, up to ~5.8 mi deep; Grand Canyon ~500 mi long,
   ~1 mi deep). Real Viking image PIA00003 ready; JPL PIA02891 has Los Angeles for scale. Cross-promo allowed.
-- ACTION: next run, record 024 YT + IG/FB at ~55 h, 025 (IG/FB/YT at ~29 h); compare 020 vs 024 (both 09:00) — 024 looks hook-limited.
+- DONE (2026-12-25: 024 IG/FB ~55 h + 025 IG/FB ~29 h recorded; 024/025 YT rows not in -> carried) ACTION: next run, record 024 YT + IG/FB at ~55 h, 025 (IG/FB/YT at ~29 h); compare 020 vs 024 (both 09:00) — 024 looks hook-limited.
+- ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
+
+## 2026-12-25 (run for 029)
+- All posts of 024 (23 Dec), 025 (24 Dec) and 026 (IG DhWcYvxuW-u, YT GnsHyHXr1vg 11:00; FB 4811931819093669 13:00; today) PUBLISHED. No failed posts. 027 (26 Dec) and 028 (27 Dec, all 09:00) PENDING. TikTok still paused (drafts untouched).
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 022 Phobos (37 s) | IG+YT 11:00 / FB 13:00 | 266 (208) / 21.1 s / 75 % / 25 % (final) | 225 / 5 s | 1,167 / 15 s |
+  | 023 Iapetus (39 s) | IG+YT 11:00 / FB 13:00 | 1,283 (1,063) / 17.8 s / 72.7 % / 27.3 % (final) | 243 / 6 s | 865 / 18 s |
+  | **024 TrES-2b (38 s)** | all 09:00 (23 Dec) | **690 (601) / 14.5 s (38 %) / 64.5 % / 35.5 %** (~55 h; was 487 at ~31 h) | 208 / 5 s | no row yet |
+  | **025 Neptune (35 s)** | IG+YT 11:00 / FB 13:00 (24 Dec) | **245 (198) / 18.2 s (51 %) / 65.7 % / 34.3 %** (~29 h) | 234 / 4 s (~27 h) | no row yet |
+  | 026 Triton (38 s) | IG+YT 11:00 / FB 13:00 (25 Dec) | (~5 h, no row) | (no row) | (no row) |
+  Followers: IG 5 (4 -> 5 on 23 Dec); FB Page 37 (flat); YT subs 27 (flat 23-24 Dec). YT channel views (YTEV02) 21 Dec 1,122; 22-24 Dec not in yet. Unknown YT row MFtg7-V1rXc = 25 views (not an Orbit Gossip id in LOG; ignore unless it repeats).
+- 024 kept growing late (487 -> 690) but stays well under the ~1,250 IG breakouts; 025 is low at ~29 h (245) with a weak skip (34 %) — two in a row with skip > 34 %. Both opened on a busy/dark-ish scene (024 dark planet on star field; 025 a cop + Neptune in a small disc).
+  022/017/019 show IG can also bury a good-retention video, so one data point isn't proof, but the pattern "skip > 33 % -> no push" holds for every video so far.
+- Views-ceiling verdict: IG beat ~300 with 6 of the last 11 measured videos (~1,240-1,450); YT ~860-1,320 on every Short with a row; FB flat ~200-240. Followers barely move (IG 5, YT 27, FB 37).
+- 029 = Valles Marineris (promised). New "road trip" format. Frame 0 = the REAL Viking hemisphere zoomed onto the canyon (brightened +22 %, fills the frame) + "GRAND CANYON = TINY?!" at 0.0 s, canyon traced in yellow from 0.3 s,
+  real ISS Grand Canyon photo pops in then shrinks to "TINY!" on the word. US comparisons for the US audience: NASA's own "New York to California" (real Black Marble night photo of the USA with a NY-CA line) + Everest hiding inside (5.5 mi < 5.8 mi).
+  Jessica + Will (new pair): 529 spoken chars = 38.4 s of speech -> 39.9 s total (~13.8 chars/s) — right at the 40 s cap; for this pair keep scripts <= 510 chars.
+- Tooling: render_029.py photo() = generic cover-fit real image box that RETURNS an image->screen mapper (use it to trace features on a real photo); trace() animates a polyline (glow); crack() jagged crack along a path;
+  car() road-trip car; hwy_sign() green highway sign; section() canyon cross-section. Mimas PIA12570 (1200 px, disc radius ~476 at centre; Herschel at (874, 531) r~130) is ready for 030 — clip it to a circle (black square background).
+- ACTION: next run (030), write the promised "the moon with one giant eye" = Mimas: verify NASA Science Mimas (Herschel crater ~130 km / 80 mi wide, about a third of Mimas's diameter; 2024 Nature study: young hidden ocean). Avoid naming any film/franchise.
+- ACTION: next run, record 024 + 025 YT, 025 IG/FB at ~55 h, 026 + 027 (IG/FB/YT); first look at the spoken follow line (026+) followers per 1,000 views from ~27 Dec.
 - ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.

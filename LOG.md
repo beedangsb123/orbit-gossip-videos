@@ -643,3 +643,24 @@
   Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - ElevenLabs credits left after 028: 35,102 (35,376 before; 274 used; resets 21 Jan 2027). Fair share 35,376 / 28 days / 2 = ~630/day -> inside.
 - NEXT RUN (029): Mon 28 Dec — Valles Marineris "the canyon that makes the Grand Canyon look tiny" (promised). IG + YT 11:00, FB 13:00 Sydney; no TikTok; cross-promo allowed (last on 24 Dec posts). 032 = next challenger (all 09:00).
+
+
+## 029 — 2026-12-25 (daily run, ~15:53 Sydney) — Space Scandals: "ROAD TRIP" — Valles Marineris, the canyon that makes the Grand Canyon look tiny
+- Format (new): road trip — frame 0 = REAL Viking Valles Marineris hemisphere (PIA00003, brightened, zoom 1.7 on the canyon) + "GRAND CANYON = TINY?!" at 0.0 s, ring pulse, REAL PHOTO: MARS chip 0.2 s, canyon traced in yellow 0.3-1.2 s, SPACE SCANDALS 0.6 s;
+  real ISS Grand Canyon photo pops on "Grand Canyon" and shrinks to TINY! on "tiny"; offended Grand Canyon photo with eyes + 1 MILE bar; VALLES MARINERIS chip + 0 -> 2,400 MILES counter tracing the canyon; real Black Marble USA-at-night with NEW YORK -> CALIFORNIA line;
+  road-trip car + highway sign (CALIFORNIA 2,400 MI / MARS EXIT 1) + ARE WE THERE YET?; drawn canyon cross-section with 0 -> 5.8 MI bar and Everest (5.5 MI) rising inside below the rim; Everest peeking (COUNT TO TEN! / READY OR NOT...) + ADORABLE. stamp + hearts;
+  NO RIVER! (red X over the Grand Canyon photo) -> real Tharsis volcanoes circled with up-arrows -> white-hot crack along the canyon + CRACK!; Mars photo + pink stretch marks + SPF bottle (callback to 028); FOLLOW -> TOMORROW + real Cassini Mimas with eyes on Herschel (ONE GIANT EYE?!);
+  loop: hook shot with the car driving along the canyon, STILL ON THAT ROAD TRIP... No spoken intro.
+- Voices Jessica (F, cgSgspJ2msm6clMCkdW9) + Will (M, bIHbv24MWmeRgasZH58o) — new pair; eleven_v4, stability 0.0, 529 spoken chars (659 sent), 10 lines, tag_lead 0.05, tempo 1.0, tail 0.08; voice_polish.py; loudnorm -14 LUFS.
+  Speech-to-text (scribe) of the final mp4 matches every word, last word "trip" intact.
+- Repeatable number: 2,400 miles. Follow line: "Follow Space Scandals! Tomorrow: the moon with one giant eye." Loop: "Meanwhile, Mars? Still on that road trip." -> hook.
+- 39.90 s (incl. 1.5 s end card), 27.3 MB, check_edges PASS (21/21). videos/029-valles-marineris-road-trip.mp4 (pipeline/render_029.py, imports render_019 + render_021 + render_027; videos/029-script.json). Music audio2 default +3, 112 bpm. 4 parallel chunks + concat; mux -b:v 5200k.
+- Images (public domain): PIA00003 Valles Marineris hemisphere (NASA/JPL-Caltech/USGS, Viking); ISS074-E-0301902 Grand Canyon from the ISS (NASA); GSFC_20171208_Archive_e001587 Black Marble - Americas (NASA); PIA12570 Mimas (NASA/JPL-Caltech/Space Science Institute, Cassini).
+  Car, sign, cross-section, Everest, faces = drawn.
+- Facts: NASA Science "10 Things: Grand Canyons" + NASA image article "Valles Marineris: The Grand Canyon of Mars" (about 2,400 mi / 3,870 km long; ~370 mi wide; about 5.8 mi / 9.3 km deep; "If it were on Earth, it would stretch from New York to California";
+  Grand Canyon 277 mi long, 1 mi deep; formed as molten rock lifted the Tharsis volcano region, causing faults and fractures that widened). Everest 29,032 ft = 5.5 mi. Teaser: NASA Cassini PIA12570 Mimas / Herschel crater.
+- Scheduled MON 28 DEC 2026 (final slots): Instagram 11:00 Sydney (Sun 27 Dec 7 pm ET / 4 pm PT) 485163401; YouTube 11:00 485163412; Facebook 13:00 (Sun 9 pm ET) 485163430. No TikTok (paused).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- Cross-promotion #11 (posts 2026-12-28): IG caption line "Follow @thehowonearth", FB "our sister Page, How On Earth", YT "our sister channel, How On Earth". Next one no earlier than ~2026-12-31.
+- ElevenLabs credits left after 029: 34,459 (34,723 before; 264 used; resets 21 Jan 2027). Fair share 34,723 / 27 days / 2 = ~643/day -> inside.
+- NEXT RUN (030): Tue 29 Dec — Mimas "the moon with one giant eye" (promised). IG + YT 11:00, FB 13:00 Sydney; no TikTok; no cross-promo. 032 = next challenger (all 09:00).
