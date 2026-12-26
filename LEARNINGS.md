@@ -575,7 +575,7 @@
 - DONE (2026-12-23, video 027) ACTION: next run (027), write the promised "the moon hiding more water than Earth" = Europa: verify NASA Science "Europa: Water World" infographic / Europa facts (ocean ~2x Earth's oceans' water; ice shell; Europa Clipper launched Oct 2024, arrives 2030).
   Real image PIA19048 used in the 026 teaser.
 - DONE (2026-12-23: 022 IG ~55 h, 023 IG/FB, 021 v2 + 022 YT recorded; 023 YT row not in and 024 only ~7 h old -> carried) ACTION: next run, record 022 (IG at ~55 h), 023, 021 v2/022 YT; compare 020 vs 024 (both 09:00) once 024 has ~48 h.
-- ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
+- DONE (2026-12-26: moved to the 2026-12-28 ACTION) ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
 
 ## 2026-12-23 (run for 027)
 - All posts of 023 (22 Dec) and 024 (IG DhRFOfqTANV, YT KQbYFWKiq-Q, FB 1822709938986053; all 09:00 today) PUBLISHED. No failed posts. 025 (24 Dec) and 026 (25 Dec) PENDING. TikTok still paused (draft untouched).
@@ -598,7 +598,7 @@
 - Tooling: cairo raised MemoryError when painting an image scaled to ~0 (pop-in at k≈0) -> eur()/earth() return when r < 6. ribbon over a half-dome photo: clip to the lit part (rectangle + circle) or it hangs below the planet. TOTAL frames: ceil(TOTAL*30) — compute from the render log ("total").
 - DONE (2026-12-24, video 028) ACTION: next run (028), write the promised "the planet where it snows sunscreen" = Kepler-13Ab: verify NASA Hubble 2017 "Hubble Observes Exoplanet That Snows Sunscreen" (titanium oxide snow on the permanent night side; very hot, gravity ~6x Jupiter's pulls it down). 028 = challenger slot (all 09:00). No photo exists -> drawn, tagged.
 - DONE (2026-12-24: 023 YT, 024 IG/FB at ~31 h recorded; 024 YT + 025 rows not in yet -> carried) ACTION: next run, record 023 YT, 024 (all 09:00) at ~29 h, 025; compare 020 vs 024 (both 09:00) once 024 has ~48 h.
-- ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
+- DONE (2026-12-26: moved to the 2026-12-28 ACTION) ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
 
 ## 2026-12-24 (run for 028)
 - All posts of 023 (22 Dec), 024 (23 Dec, all 09:00) and 025 (IG DhT3tlqOWGC, YT z_sdZJSV-cA 11:00; FB 1183965087821897 13:00; today) PUBLISHED. No failed posts. 026 (25 Dec) and 027 (26 Dec) PENDING. TikTok still paused (draft untouched).
@@ -622,7 +622,7 @@
 - DONE (2026-12-25, video 029) ACTION: next run (029), write the promised "the canyon that makes the Grand Canyon look tiny" = Valles Marineris: NASA image article "Valles Marineris: The Grand Canyon of Mars" (~2,400 mi long, ~370 mi wide, up to ~5.8 mi deep; Grand Canyon ~500 mi long,
   ~1 mi deep). Real Viking image PIA00003 ready; JPL PIA02891 has Los Angeles for scale. Cross-promo allowed.
 - DONE (2026-12-25: 024 IG/FB ~55 h + 025 IG/FB ~29 h recorded; 024/025 YT rows not in -> carried) ACTION: next run, record 024 YT + IG/FB at ~55 h, 025 (IG/FB/YT at ~29 h); compare 020 vs 024 (both 09:00) — 024 looks hook-limited.
-- ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
+- DONE (2026-12-26: moved to the 2026-12-28 ACTION) ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
 
 ## 2026-12-25 (run for 029)
 - All posts of 024 (23 Dec), 025 (24 Dec) and 026 (IG DhWcYvxuW-u, YT GnsHyHXr1vg 11:00; FB 4811931819093669 13:00; today) PUBLISHED. No failed posts. 027 (26 Dec) and 028 (27 Dec, all 09:00) PENDING. TikTok still paused (drafts untouched).
@@ -643,6 +643,29 @@
   Jessica + Will (new pair): 529 spoken chars = 38.4 s of speech -> 39.9 s total (~13.8 chars/s) — right at the 40 s cap; for this pair keep scripts <= 510 chars.
 - Tooling: render_029.py photo() = generic cover-fit real image box that RETURNS an image->screen mapper (use it to trace features on a real photo); trace() animates a polyline (glow); crack() jagged crack along a path;
   car() road-trip car; hwy_sign() green highway sign; section() canyon cross-section. Mimas PIA12570 (1200 px, disc radius ~476 at centre; Herschel at (874, 531) r~130) is ready for 030 — clip it to a circle (black square background).
-- ACTION: next run (030), write the promised "the moon with one giant eye" = Mimas: verify NASA Science Mimas (Herschel crater ~130 km / 80 mi wide, about a third of Mimas's diameter; 2024 Nature study: young hidden ocean). Avoid naming any film/franchise.
-- ACTION: next run, record 024 + 025 YT, 025 IG/FB at ~55 h, 026 + 027 (IG/FB/YT); first look at the spoken follow line (026+) followers per 1,000 views from ~27 Dec.
-- ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
+- DONE (2026-12-26, video 030) ACTION: next run (030), write the promised "the moon with one giant eye" = Mimas: verify NASA Science Mimas (Herschel crater ~130 km / 80 mi wide, about a third of Mimas's diameter; 2024 Nature study: young hidden ocean). Avoid naming any film/franchise.
+- DONE (2026-12-26: 025 IG/FB ~53 h + 026 IG/FB ~29 h recorded; 024-026 YT rows + 027 not in yet -> carried) ACTION: next run, record 024 + 025 YT, 025 IG/FB at ~55 h, 026 + 027 (IG/FB/YT); first look at the spoken follow line (026+) followers per 1,000 views from ~27 Dec.
+- DONE (2026-12-26: moved to the 2026-12-28 ACTION) ACTION: from ~2026-12-27, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
+
+## 2026-12-26 (run for 030)
+- All posts of 025 (24 Dec), 026 (25 Dec) and 027 (IG DhZBPfAC1UA, YT 1Z2dmwFH5oA 11:00; FB 1530598218956399 13:00; today) PUBLISHED. No failed posts. 028 (27 Dec, all 09:00) and 029 (28 Dec) PENDING. TikTok still paused (drafts untouched).
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 023 Iapetus (39 s) | IG+YT 11:00 / FB 13:00 | 1,283 (final) | 243 / 6 s | 865 / 18 s |
+  | 024 TrES-2b (38 s) | all 09:00 (23 Dec) | 690 (601) / 14.5 s / 64.5 % / 35.5 % (final) | 208 / 5 s | no row yet |
+  | **025 Neptune (35 s)** | IG+YT 11:00 / FB 13:00 (24 Dec) | **303 (242) / 17.2 s (49 %) / 64.0 % / 36.0 %** (~53 h) | 239 / 4 s | no row yet |
+  | **026 Triton (38 s)** | IG+YT 11:00 / FB 13:00 (25 Dec) | **254 (230) / 11.0 s (29 %) / 76.1 % / 23.9 %** (~29 h) | 225 / 5 s (~27 h) | no row yet |
+  | 027 Europa (38.5 s) | IG+YT 11:00 / FB 13:00 (26 Dec) | (~5 h, no row) | (no row) | (no row) |
+  Followers: IG 5 (to 24 Dec); FB Page 37 (flat); YT subs 28 (27 -> 28 on 25 Dec, the day 026 with the spoken follow line posted). YT channel views (YTEV02) 22 Dec 417 (21 Dec 1,122); 23-25 Dec not in yet.
+  Metricool YT per-video rows only for 023 (865) and ZC9WRaHvyZw (244, published 21 Dec — LOG had 022 at 1,167; Metricool's YT rows look incomplete/lagging over Christmas).
+- 026 broke the "skip > 33 % -> no push" rule the other way: best skip in weeks (23.9 %) and view rate 76 %, yet only 254 views at ~29 h and the shortest avg watch (11 s, 29 %) -> people stop on frame 0 but leave mid-video.
+  Three low IG videos in a row (024 690, 025 303, 026 254) over the Christmas week; YT/FB data lag, so no verdict yet on whether it's the holiday or the videos.
+- Views-ceiling verdict: IG beat ~300 with 7 of the last 13 measured videos (incl. 024 at 690); recent three are at/under the ceiling. Followers barely move (IG 5, YT 28, FB 37).
+- Follow-line first look (026+): YT +1 sub on 026's day; IG/FB flat. Too early (1 data day) -> keep the line, compare properly from 28-29 Dec.
+- 030 = Mimas (promised). New "eye exam" format; frame 0 = the REAL bright Cassini disc filling the top of the frame (applies the bright-object lesson); avg-watch fix: a punchline every ~3 s (stare, 1/3, whole face, punch, black eye, crying inside).
+  Alice + Charlie (new pair): 513 spoken chars = 38.2 s of speech (tag_lead 0.0) -> 39.7 s total (~13.4 chars/s, slow) — for this pair keep scripts <= 490 chars. tag_lead 0.0 with --reuse trimmed 0.4 s for free.
+- Tooling: render_030.py mimas() = cut-out disc from a real photo returning an img->screen mapper; crater_eye() lays a cartoon eye over a real crater (iris = the crater, tinted); glove(), eye_chart(), cutaway() (quarter wedge: ice/ocean/core), tear(), dizzy(), blink().
+- ACTION: next run (031), write the promised "the asteroid NASA punched on purpose" = DART/Dimorphos: verify NASA (impact 26 Sep 2022, orbit period cut by ~32 min from 11 h 55 min; Hubble saw boulders + a debris tail). Cross-promo allowed from 31 Dec posts.
+- ACTION: next run, record 024-026 YT, 026 IG/FB at ~53 h, 027 + 028 (IG/FB/YT); watch if the IG dip (024-026) continues after Christmas.
+- ACTION: from ~2026-12-28, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.

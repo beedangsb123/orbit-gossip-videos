@@ -664,3 +664,21 @@
 - Cross-promotion #11 (posts 2026-12-28): IG caption line "Follow @thehowonearth", FB "our sister Page, How On Earth", YT "our sister channel, How On Earth". Next one no earlier than ~2026-12-31.
 - ElevenLabs credits left after 029: 34,459 (34,723 before; 264 used; resets 21 Jan 2027). Fair share 34,723 / 27 days / 2 = ~643/day -> inside.
 - NEXT RUN (030): Tue 29 Dec — Mimas "the moon with one giant eye" (promised). IG + YT 11:00, FB 13:00 Sydney; no TikTok; no cross-promo. 032 = next challenger (all 09:00).
+
+
+## 030 — 2026-12-26 (daily run, ~15:53 Sydney) — Space Scandals: "EYE EXAM" — Mimas, the moon with one giant eye
+- Format (new): eye exam / optometrist — frame 0 = REAL Cassini Mimas (PIA12570, 2000 px, brightened, disc r 560 fills the top) + "ONE GIANT EYE?!" at 0.0 s, yellow ring pulsing on Herschel, REAL PHOTO: CASSINI chip 0.2 s, real Cassini Saturn inset 0.35 s on "Saturn"
+  + arrow to the crater, SPACE SCANDALS 0.6 s; cartoon eye (pupil + white rim, crater stays visible as the iris) opens on "eye"; s1 eye darts then stares + dilates, nervous reactor face + sweat (IT'S STARING AT ME!);
+  s2 MIMAS chip, crater circled + 0 -> 80 MILES counter, diameter split into thirds with Herschel's third pink + 1/3! burst; s3 eye chart (E / MI / MAS / STARE), red slash NOT A CRATER, drawn second eye + smile = WHOLE FACE;
+  s4 drawn impactor -> flash + BOOM! + shake, cracks spread from the crater, ALMOST! stamp; s5 boxing glove POW!, dizzy stars, droopy lid, purple bruise = BLACK EYE; s6 2024 chip, NATURE STUDY · CASSINI DATA, quarter cutaway (ice shell, blue ocean, core) + OCEAN + ICE: ~12-19 MILES;
+  s7 tears falling INTO the ocean (CRYING ON THE INSIDE) + RELATABLE. stamp; s8 FOLLOW -> TOMORROW + real DART Dimorphos photo + glove (NASA PUNCHED IT?!); loop: hook shot, eye stares at the viewer, STILL STARING AT YOU... No spoken intro.
+- Voices Alice (F, Xb7hH8MSUJpSbSDYk0k2) + Charlie (M, IKne3meq5aSn9XLyUdCD) — new pair; eleven_v4, stability 0.0, 10 lines, 513 spoken chars (646 sent), tag_lead 0.0 (re-cut with --reuse from 0.05: 38.56 -> 38.16 s speech), tempo 1.0, tail 0.08; voice_polish.py; loudnorm -14 LUFS.
+- Repeatable number: eighty miles / one third. Follow line: "Follow Space Scandals! Tomorrow: the asteroid NASA punched on purpose." Loop: "Meanwhile, Mimas? Still staring at you." -> hook.
+- 39.67 s (incl. 1.5 s end card), 25.8 MB, check_edges PASS (21/21). videos/030-mimas-eye-exam.mp4 (pipeline/render_030.py, imports render_019 + render_021 + render_027; videos/030-script.json). Music audio2 default +3, 112 bpm. 4 parallel chunks + concat; mux -b:v 5200k.
+- Images (public domain): PIA12570 Mimas (NASA/JPL-Caltech/Space Science Institute, Cassini); PIA12549 Saturn crescent + Mimas (Cassini); "Last image showing all of Dimorphos by DART" (NASA/Johns Hopkins APL, via Wikimedia Commons). Eye, glove, chart, cutaway, tears, impactor = drawn.
+- Facts: NASA Science "Mimas" (mean diameter ~245 mi / 394 km; Herschel 80 mi / 130 km across, one third of the moon's diameter; "The impact that blasted this crater out of Mimas probably came close to breaking the moon apart");
+  Lainey et al., Nature, Feb 2024 (via Eos): Cassini orbit drift + libration -> a young ocean beneath 20-30 km (~12-19 mi) of ice. Teaser: NASA DART hit Dimorphos on purpose (26 Sep 2022).
+- Scheduled TUE 29 DEC 2026 (final slots): Instagram 11:00 Sydney (Mon 28 Dec 7 pm ET / 4 pm PT) 486362337; YouTube 11:00 486362351; Facebook 13:00 (Mon 9 pm ET) 486362361. No TikTok (paused). No cross-promotion (last on 28 Dec posts; next no earlier than ~31 Dec).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits left after 030: 33,840 (34,160 before; 320 used; resets 21 Jan 2027). Fair share 34,160 / 26 days / 2 = ~657/day -> inside.
+- NEXT RUN (031): Wed 30 Dec — DART / Dimorphos "the asteroid NASA punched on purpose" (promised). IG + YT 11:00, FB 13:00 Sydney; no TikTok; cross-promo allowed from 31 Dec posts (not 031). 032 = next challenger (all 09:00).
