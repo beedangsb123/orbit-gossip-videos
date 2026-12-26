@@ -1,0 +1,18 @@
+{
+ "voices": {"F": {"el": "Xb7hH8MSUJpSbSDYk0k2", "name": "Alice"}, "M": {"el": "IKne3meq5aSn9XLyUdCD", "name": "Charlie"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.0, "tag_lead": 0.0, "beat_gap": 0.3,
+ "lines": [
+  ["Saturn has a moon that's basically one giant eye.", "SATURN has a MOON that's BASICALLY ONE GIANT EYE.", "F", "mischievous"],
+  ["Great. Now space is staring at me.", "GREAT. NOW SPACE is STARING at ME.", "M", "sarcastic"],
+  ["It's Mimas! That eye is a crater eighty miles wide. A third of the whole moon!", "It's MIMAS! That EYE is a CRATER 80 MILES WIDE. A THIRD of the WHOLE MOON!", "F", "excited"],
+  ["A third?! That's not a crater, that's a whole face.", "A THIRD?! That's NOT a CRATER, that's a WHOLE FACE.", "M", "surprised"],
+  ["The hit almost broke Mimas apart.", "The HIT ALMOST BROKE MIMAS APART.", "F", "mischievous"],
+  ["So it took one punch and kept the black eye.", "So it TOOK ONE PUNCH and KEPT the BLACK EYE.", "M", "laughs"],
+  ["And in twenty twenty-four, scientists found a hidden ocean under miles of ice!", "And in 2024, SCIENTISTS FOUND a HIDDEN OCEAN under MILES of ICE!", "F", "excited"],
+  ["So it's crying on the inside. Relatable.", "So it's CRYING on the INSIDE. RELATABLE.", "M", "playful"],
+  ["Follow Space Scandals! Tomorrow: the asteroid NASA punched on purpose.", "FOLLOW SPACE SCANDALS! TOMORROW: the ASTEROID NASA PUNCHED on PURPOSE.", "F", "excited"],
+  ["Meanwhile, Mimas? Still staring at you.", "MEANWHILE, MIMAS? STILL STARING at YOU.", "M", "playful"]
+ ]
+}
