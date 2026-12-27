@@ -682,3 +682,24 @@
   Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - ElevenLabs credits left after 030: 33,840 (34,160 before; 320 used; resets 21 Jan 2027). Fair share 34,160 / 26 days / 2 = ~657/day -> inside.
 - NEXT RUN (031): Wed 30 Dec — DART / Dimorphos "the asteroid NASA punched on purpose" (promised). IG + YT 11:00, FB 13:00 Sydney; no TikTok; cross-promo allowed from 31 Dec posts (not 031). 032 = next challenger (all 09:00).
+
+
+## 031 — 2026-12-27 (daily run, ~15:53 Sydney) — Space Scandals: "CRIME SCENE" — DART / Dimorphos, the asteroid NASA punched on purpose
+- Format (new): true-crime / crime-scene investigation — frame 0 = REAL DART photo of Dimorphos (last full view, brightened) big + red target crosshair + "CRASHED ON PURPOSE?!" at 0.0 s, REAL PHOTO chip 0.2 s, drawn DART flies in from 0.43 s (DART SPACECRAFT chip),
+  SPACE SCANDALS 0.6 s, impact flash + BOOM! on "asteroid", ON PURPOSE. stamp; s1 police tape unrolls, shocked reactor face, WANTED poster (real NASA DART illustration PIA25329) + HIT-AND-RUN! burst; s2 real DART Didymos+Dimorphos view, DIMORPHOS ring, 0 -> 14,000 MPH counter,
+  then orbit diagram (Didymos + orbiting Dimorphos), clock cards 11 H 55 MIN (struck out) -> 11 H 23 MIN + -32 MIN! burst; s3 Dimorphos with nervous face + sweat, BULLIED. stamp, ringing alarm clock + 32 MIN EARLY; s4 drawn Hera flies in with a magnifier (ESA'S HERA · ARRIVED NOV 2026),
+  crime tape + evidence markers 1/2, crater shading across the whole width (WHOLE WIDTH!), stadium outline pops over it + STADIUM-SIZED!; s5 Dimorphos tumbling with dizzy face + stars, ESA: "TUMBLING WILDLY", bandage + NEVER RECOVERED. stamp;
+  s6 FOLLOW -> TOMORROW + real Boomerang Nebula (Hubble + ALMA) + BRRR! (COLDEST PLACE?!); s7 loop: hook shot, crosshair returns, DART approaching again, STILL... ON PURPOSE. -> frame 0. No spoken intro.
+- Voices Laura (F, FGY2WhTYpPnrIDTdsKH5) + Brian (M, nPczCjzI2devNBz1zQrb) — new pair; eleven_v4, stability 0.0, 8 lines, 457 spoken chars (561 sent), tag_lead 0.0, tempo 1.0, tail 0.08; voice_polish.py; loudnorm (measured -14.5 LUFS). ~15 chars/s (fast pair).
+- Repeatable number: thirty-two minutes (+ 14,000 mph). Follow line: "Follow Space Scandals! Tomorrow: the coldest place in the universe." Loop: "Still can't believe it was on purpose." -> hook ("…On purpose.").
+- 31.90 s (incl. 1.5 s end card), 22.0 MB, check_edges PASS (17/17). videos/031-dart-dimorphos-crime-scene.mp4 (pipeline/render_031.py, imports render_019/021/027/029/030; videos/031-script.json). Music audio2 default +3, 112 bpm. 4 parallel chunks + concat; mux -b:v 5200k.
+- Images: DART last complete image of Dimorphos, Didymos + Dimorphos, penultimate image (NASA/Johns Hopkins APL, public domain, nasa.gov "DART's Final Images Prior to Impact"); PIA25329 "NASA's DART at the Didymos System" (illustration, NASA/Johns Hopkins APL);
+  Boomerang Nebula GSFC_20171208_Archive_e001361 (NRAO/AUI/NSF/NASA/STScI/JPL-Caltech). Hera, DART ship, tape, markers, clocks, stadium, crater shading, faces = drawn (ESA Hera photos not used: licence not stated).
+- Facts: NASA news release "NASA Confirms DART Mission Impact Changed Asteroid's Motion in Space" (26 Sep 2022 impact; roughly 14,000 mph / 22,530 km/h; orbit 11 h 55 min -> 11 h 23 min = 32 min shorter +/- 2 min; humanity's first time purposely changing the motion of a celestial object);
+  ESA 25 Nov 2026 "Hera reveals stadium-sized asteroid crater left after spacecraft impact" (crater the size of a sports stadium across the asteroid's entire width; 151 m Dimorphos tumbling chaotically/wildly); DLR 25 Nov 2026 (Hera reached the system in Nov 2026; ESA/DLR now quote 33 min — the script says NASA's 32).
+  Teaser: NASA JPL "Ghostly Specter Haunts the 'Coldest Place in the Universe'" (Boomerang Nebula).
+- Scheduled WED 30 DEC 2026 (final slots): Instagram 11:00 Sydney (Tue 29 Dec 7 pm ET / 4 pm PT) 487727652; YouTube 11:00 487727662; Facebook 13:00 (Tue 9 pm ET) 487727669. No TikTok (paused). No cross-promotion (last on 28 Dec posts; next allowed from 31 Dec).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits left after 031: 22,009 (22,233 before; 224 used; limit now shown as 37,371; resets 21 Jan 2027). Fair share 22,233 / 25 days / 2 = ~445/day -> inside. (~11,600 used elsewhere since the 030 run.)
+- NEXT RUN (032): Thu 31 Dec — Boomerang Nebula "the coldest place in the universe" (promised). Challenger slot: all at 09:00 Sydney (Wed 30 Dec 5 pm ET); no TikTok; cross-promo allowed (New Year's Eve post).
+
