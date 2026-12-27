@@ -1,0 +1,16 @@
+{
+ "voices": {"F": {"el": "FGY2WhTYpPnrIDTdsKH5", "name": "Laura"}, "M": {"el": "nPczCjzI2devNBz1zQrb", "name": "Brian"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.0, "tag_lead": 0.0, "beat_gap": 0.3,
+ "lines": [
+  ["NASA crashed a spaceship into an asteroid. On purpose.", "NASA CRASHED a SPACESHIP into an ASTEROID. ON PURPOSE.", "F", "mischievous"],
+  ["On purpose?! That's a hit-and-run!", "ON PURPOSE?! That's a HIT-AND-RUN!", "M", "surprised"],
+  ["DART hit Dimorphos at fourteen thousand miles an hour. Its orbit got thirty-two minutes shorter!", "DART HIT DIMORPHOS at 14,000 MILES an HOUR. Its ORBIT got 32 MINUTES SHORTER!", "F", "excited"],
+  ["So NASA bullied a rock into being early.", "So NASA BULLIED a ROCK into BEING EARLY.", "M", "sarcastic"],
+  ["Now Europe's Hera reached the crime scene. The crater's the size of a stadium!", "NOW EUROPE'S HERA REACHED the CRIME SCENE. The CRATER'S the SIZE of a STADIUM!", "F", "excited"],
+  ["And the rock's still tumbling. It never recovered.", "And the ROCK'S STILL TUMBLING. It NEVER RECOVERED.", "M", "laughs"],
+  ["Follow Space Scandals! Tomorrow: the coldest place in the universe.", "FOLLOW SPACE SCANDALS! TOMORROW: the COLDEST PLACE in the UNIVERSE.", "F", "excited"],
+  ["Still can't believe it was on purpose.", "STILL CAN'T BELIEVE it was ON PURPOSE.", "M", "playful"]
+ ]
+}
