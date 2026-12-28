@@ -1,0 +1,17 @@
+{
+ "voices": {"F": {"el": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah"}, "M": {"el": "cjVigY5qzO86Huf0OWal", "name": "Eric"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.0, "tag_lead": 0.0, "beat_gap": 0.3,
+ "lines": [
+  ["We found the coldest place in the universe. And it looks like a ghost.", "We FOUND the COLDEST PLACE in the UNIVERSE. And it LOOKS like a GHOST.", "F", "whispers"],
+  ["Why is it always a ghost?!", "WHY is it ALWAYS a GHOST?!", "M", "surprised"],
+  ["The Boomerang Nebula: minus four-fifty-eight Fahrenheit. One degree above absolute zero!", "The BOOMERANG NEBULA: MINUS 458 FAHRENHEIT. ONE DEGREE above ABSOLUTE ZERO!", "F", "excited"],
+  ["Classic ghost move. The room gets cold.", "CLASSIC GHOST MOVE. The ROOM GETS COLD.", "M", "sarcastic"],
+  ["Even the Big Bang's leftover glow is warmer!", "EVEN the BIG BANG'S LEFTOVER GLOW is WARMER!", "F", "excited"],
+  ["A dying star is blasting out gas at three-hundred-thousand miles an hour. Cosmic refrigerator!", "A DYING STAR is BLASTING out GAS at 300,000 MILES an HOUR. COSMIC REFRIGERATOR!", "F", "mischievous"],
+  ["A ghost with a fridge. Five-thousand light-years away, and I need a jacket.", "A GHOST with a FRIDGE. 5,000 LIGHT-YEARS AWAY, and I NEED a JACKET.", "M", "laughs"],
+  ["Follow Space Scandals! Tomorrow: the star that ate its own planet.", "FOLLOW SPACE SCANDALS! TOMORROW: the STAR that ATE its OWN PLANET.", "F", "excited"],
+  ["Is it getting colder in here?", "Is it GETTING COLDER in HERE?", "M", "whispers"]
+ ]
+}
