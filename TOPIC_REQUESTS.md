@@ -1,6 +1,7 @@
 # TOPIC_REQUESTS
 (viewer and Bidhan requests; newest first)
-- PROMISED in 031 (spoken + end card): 032 (Thu 31 Dec) = "the coldest place in the universe" — Boomerang Nebula (NASA JPL: ~1 K / -458 °F, colder than the cosmic background; image GSFC_20171208_Archive_e001361, NRAO/AUI/NSF/NASA/STScI/JPL-Caltech). Space Scandals.
+- PROMISED in 032 (spoken + end card): 033 (Fri 1 Jan 2027) = "the star that ate its own planet" — ZTF SLRN-2020 (NASA Webb Apr 2025 "autopsy of planet swallowed by star"; MIT/Nature 2023). Space Scandals.
+- DONE in 032 (promised in 031) (spoken + end card): 032 (Thu 31 Dec) = "the coldest place in the universe" — Boomerang Nebula (NASA JPL: ~1 K / -458 °F, colder than the cosmic background; image GSFC_20171208_Archive_e001361, NRAO/AUI/NSF/NASA/STScI/JPL-Caltech). Space Scandals.
 - DONE in 031 (promised in 030) (spoken + end card): 031 (Wed 30 Dec) = "the asteroid NASA punched on purpose" — DART hit Dimorphos 26 Sep 2022 (verify NASA: orbit shortened by ~32 min; ~6.1 km/s impact; debris tail). Real DART/Hubble images on Commons (PD / ESA CC BY). Space Scandals.
 - DONE in 030 (promised in 029) (spoken + end card): 030 (Tue 29 Dec) = "the moon with one giant eye" — Mimas, Herschel crater (NASA Science Mimas; Cassini PIA12570). Space Scandals. Don't name any film.
 - DONE in 029 (promised in 028) (spoken + end card): 029 (Mon 28 Dec) = "the canyon that makes the Grand Canyon look tiny" — Valles Marineris (NASA: ~2,400 mi long, up to ~5.8 mi deep; Viking PIA00003). Space Scandals.

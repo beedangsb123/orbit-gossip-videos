@@ -703,3 +703,24 @@
 - ElevenLabs credits left after 031: 22,009 (22,233 before; 224 used; limit now shown as 37,371; resets 21 Jan 2027). Fair share 22,233 / 25 days / 2 = ~445/day -> inside. (~11,600 used elsewhere since the 030 run.)
 - NEXT RUN (032): Thu 31 Dec — Boomerang Nebula "the coldest place in the universe" (promised). Challenger slot: all at 09:00 Sydney (Wed 30 Dec 5 pm ET); no TikTok; cross-promo allowed (New Year's Eve post).
 
+
+
+## 032 — 2026-12-28 (daily run, ~15:53 Sydney) — Space Scandals: "GHOST HUNT" — the Boomerang Nebula, the coldest place in the universe
+- Format (new): paranormal ghost hunt — frame 0 = REAL ALMA + Hubble Boomerang Nebula (PIA17551, brightened, zoom 1.18) inside a camcorder frame (REC + timecode) + thermometer + "COLDEST PLACE EVER?!" at 0.0 s, REAL IMAGE chip 0.2 s,
+  SPACE SCANDALS 0.6 s, thermometer drops + COLD SPOT DETECTED on "coldest", cartoon ghost face + BOO! + IT'S A GHOST?! on "ghost"; s1 scared reactor (light panel) + ghost looking at him, ALWAYS!; s2 BOOMERANG NEBULA chip, thermometer + 70 -> -458 °F counter, frost creeps in,
+  Kelvin scale 0-3 with BOOMERANG at 1 + ABSOLUTE ZERO line; s3 ghost face, CLASSIC. stamp, icicles + frost + reactor breath fog (THE ROOM GETS COLD...); s4 REAL Planck CMB map + two thermometers (~2.7 K Big Bang vs ~1 K Boomerang) + WARMER!;
+  s5 zoom to the dying star, gas streaming out in an hourglass, 0 -> 300,000 MPH counter, then a drawn fridge opens on the REAL nebula (COSMIC REFRIGERATOR! / FRIDGE!); s6 ghost + fridge ROOMMATES?!, 5,000 LIGHT-YEARS AWAY, shivering reactor gets a beanie + BRRR!;
+  s7 FOLLOW -> TOMORROW + drawn hungry star eyeing a planet (STAR ATE A PLANET?!); s8 loop: hook shot with face, thermometer dropping, frost, GETTING COLDER...? -> frame 0. No spoken intro.
+- Voices Sarah (F, EXAVITQu4vr4xnSDxMaL) + Eric (M, cjVigY5qzO86Huf0OWal) — new pair; eleven_v4, stability 0.0, 9 lines, 531 spoken chars (647 sent), tag_lead 0.0, tempo 1.0, tail 0.08; voice_polish.py; loudnorm -14 LUFS.
+- Repeatable number: minus 458 °F / one degree above absolute zero. Follow line: "Follow Space Scandals! Tomorrow: the star that ate its own planet." Loop: "Is it getting colder in here?" -> hook ("We found the coldest place...").
+- 38.23 s (incl. 1.5 s end card), 24.7 MB, check_edges PASS (21/21). videos/032-boomerang-nebula-ghost-hunt.mp4 (pipeline/render_032.py, imports render_019/021/027/029; videos/032-script.json). Music audio2 default +3, 112 bpm (pad 0). 4 parallel chunks + concat; mux -b:v 5200k.
+- Images: PIA17551 "Ghostly Boomerang" (NRAO/AUI/NSF/NASA/STScI/JPL-Caltech; ALMA + Hubble); PIA16873 Planck CMB map (ESA and the Planck Collaboration, via NASA/JPL). Ghost face, thermometers, frost, fridge, beanie, star = drawn.
+- Facts: NASA JPL 2013 "Ghostly Specter Haunts the 'Coldest Place in the Universe'" (one degree Kelvin = minus 458 °F; colder than the faint afterglow of the Big Bang; about 5,000 light-years away, Centaurus);
+  NASA JPL 1997 "Boomerang Nebula boasts the coolest spot in the universe" (about 1 K; "a cosmic refrigerator, in which expanding gas cools very efficiently");
+  ESA "Coldest place in the Universe" (-272 °C, one degree above absolute zero; Big Bang background -270 °C; 500,000 km/h wind from the dying central star = ~310,000 mph -> "300,000 mph" spoken). CMB ~2.7 K.
+  Teaser: NASA Webb (2025) planet swallowed by its star (ZTF SLRN-2020).
+- Scheduled THU 31 DEC 2026 (challenger slot C, all 09:00 Sydney = Wed 30 Dec 5 pm ET / 2 pm PT): Instagram 489326961; YouTube 489326979; Facebook 489326998. No TikTok (paused).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- Cross-promotion #12 (posts 2026-12-31): IG caption line "Follow @thehowonearth", FB "our sister Page, How On Earth", YT "our sister channel, How On Earth". Next one no earlier than ~2027-01-03.
+- ElevenLabs credits left after 032: 17,204 (17,463 before; 259 used; limit 37,371; resets 21 Jan 2027). Fair share 17,463 / 24 days / 2 = ~364/day -> inside.
+- NEXT RUN (033): Fri 1 Jan 2027 — "the star that ate its own planet" (ZTF SLRN-2020, promised). Final slots: IG + YT 11:00, FB 13:00 Sydney; no TikTok; no cross-promo. 036 = next challenger (all 09:00).

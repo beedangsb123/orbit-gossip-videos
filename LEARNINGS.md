@@ -690,7 +690,37 @@
 - ElevenLabs: limit now reported as 37,371 (was 40,000) and 11,600 credits went between the 030 run (33,840 left) and today (22,233 before 031) — How On Earth must have used a lot. 22,009 left after 031; fair share 22,009 / 25 days / 2 = ~440/day. Still fine; watch it.
 - Images: Commons API was rate-limited (429) all run -> nasa.gov/wp-content DART PNGs (last full Dimorphos view, Didymos+Dimorphos, penultimate) + images-api (PIA25329, Boomerang GSFC_20171208_Archive_e001361) worked. ESA Hera images state no licence -> not used (Hera drawn).
 - Tooling: render_031.py dimo_disc() (real DART Dimorphos clipped disc, rot for tumbling), dart_ship(), hera_ship() (with magnifier), crime_tape(), marker() (evidence tents), wanted() poster (real NASA illustration inside), clock_card() with strike, alarm(), stadium().
-- ACTION: next run (032), write the promised "the coldest place in the universe" = Boomerang Nebula: verify NASA JPL "Boomerang Nebula boasts the coolest spot in the universe" / "Ghostly specter..." (about 1 K = -458 °F, colder than the leftover Big Bang glow; ~5,000 light-years away; gas expanding at ~100 mph... verify each number). 032 = challenger: all at 09:00 Sydney (Thu 31 Dec). Cross-promo allowed (last on 28 Dec posts).
-- ACTION: next run, record 027 YT, 027 IG/FB at ~53 h, 028 + 029 (IG/FB/YT); keep watching if shorter videos (031) recover avg watch.
-- ACTION: from ~2026-12-28, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
+- DONE (2026-12-28, video 032) ACTION: next run (032), write the promised "the coldest place in the universe" = Boomerang Nebula: verify NASA JPL "Boomerang Nebula boasts the coolest spot in the universe" / "Ghostly specter..." (about 1 K = -458 °F, colder than the leftover Big Bang glow; ~5,000 light-years away; gas expanding at ~100 mph... verify each number). 032 = challenger: all at 09:00 Sydney (Thu 31 Dec). Cross-promo allowed (last on 28 Dec posts).
+  (Verified: the "~100 mph" was wrong — ESA gives a 500,000 km/h (~310,000 mph) wind; script uses 300,000 mph.)
+- DONE (2026-12-28: 027 IG/FB ~53 h + 028 IG/FB ~31 h recorded; 027/028 YT + 029 not in yet -> carried) ACTION: next run, record 027 YT, 027 IG/FB at ~53 h, 028 + 029 (IG/FB/YT); keep watching if shorter videos (031) recover avg watch.
+- DONE (2026-12-28: see 2026-12-28 entry — no rise; keep the line) ACTION: from ~2026-12-28, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
 
+
+## 2026-12-28 (run for 032)
+- All posts of 027 (26 Dec), 028 (27 Dec, all 09:00) and 029 (IG DheLKPPIHU4, YT qU9wpgoqDhY 11:00; FB 1860749831496195 13:00; today) PUBLISHED. No failed posts. 030 (29 Dec) and 031 (30 Dec) PENDING. TikTok still paused (drafts untouched).
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 021 STORM 58 | IG+YT 11:00 / FB 13:00 (20 Dec) | 1,284 (final) | 198 / 5 s | **1,039 / 19 s** (= MFtg7-V1rXc: published 20 Dec 11:00 Sydney, i.e. 021's YT post 472275788 — it IS ours, not unknown) |
+  | 024 TrES-2b (38 s) | all 09:00 (23 Dec) | 690 (final) | 208 / 5 s | 364 / 25 s |
+  | 025 Neptune (35 s) | IG+YT 11:00 / FB 13:00 | 303 (final) | 242 / 4 s | 295 / 17 s |
+  | 026 Triton (38 s) | IG+YT 11:00 / FB 13:00 | 296 (final) | 231 / 5 s | 653 / 16 s |
+  | **027 Europa (38.5 s)** | IG+YT 11:00 / FB 13:00 (26 Dec) | **153 (138) / 10.8 s (28 %) / 63.5 % / 36.5 %** (~53 h) | 197 / 6 s | no row yet |
+  | **028 Kepler-13Ab (38 s)** | all 09:00 (27 Dec) | **137 (109) / 14.0 s (37 %) / 70.0 % / 30.0 %** (~31 h) | 214 / 3 s (~31 h) | no row yet |
+  | 029 Valles Marineris (40 s) | IG+YT 11:00 / FB 13:00 (28 Dec) | (~5 h, no row) | (no row) | (no row) |
+  Followers: IG 5 (to 26 Dec); FB Page 37 (flat since 21 Dec); YT subs 28 (to 27 Dec). YT channel views (YTEV02) 23 Dec 337, 24 Dec 772; 25-27 Dec not in yet.
+- IG keeps sliding: 027 153 and 028 137 (lowest two since the 30-40 s rule). 028 had a decent skip (30 %) and better avg watch (37 %) than 026/027 but still no push -> the
+  holiday-week slump hits even a clean opener. FB is flat ~200-240 whatever we do; YT per-video rows lag 3+ days.
+- Follow-line check (026+ vs 018-025): IG 0 new followers on ~590 views (026-028) vs ~5 on ~8,000 views before (~0.6 per 1,000); YT +1 sub on 026's day; FB flat.
+  Too few follows either way to see a rise. Verdict: keep the line (it doubles as the tomorrow tease that the loop needs) but keep it short (~4.5 s).
+- Views-ceiling verdict: IG beat ~300 with 7 of the last 16 measured videos, none of the last 5 (Christmas week). YT beat it on every Short with a row except 025 (295). FB never (~200-240).
+- 032 = Boomerang Nebula (promised). New "ghost hunt" format: frame 0 = the REAL ALMA+Hubble ghost (PIA17551) big + "COLDEST PLACE EVER?!" + thermometer at 0.0 s; REAL IMAGE chip 0.2 s;
+  thermometer drops + COLD SPOT DETECTED on "coldest"; cartoon face + BOO! on "ghost". Punchline/visual change every ~1.5-2 s (Kelvin scale, frost, icicles, breath fog, Planck map vs thermometers,
+  hourglass gas + 0 -> 300,000 MPH counter, fridge door opening on the real nebula, beanie + BRRR!). Sarah + Eric (new pair): 531 spoken chars -> 36.7 s speech, 38.2 s total (~14.5 chars/s).
+- Tooling: render_032.py ghost_face() (cartoon face on the real nebula via photo() mapper), therm() thermometer, frost(), icicles(), breath(), camcorder() REC overlay, fridge() (real image inside), beanie(), chomp_star() teaser.
+  Lesson: eyes()/mouth() draw in INK, so a reactor panel must be LIGHT (ICE) or the mouth is invisible (it was in 031's dark panels too).
+  Avoid wedge-mouth "pie" stars/discs (reads like a famous game character) — use a round face with a drawn mouth.
+- ElevenLabs: 17,463 left before 032, 259 used, 17,204 left (limit 37,371; resets 21 Jan 2027). Fair share 17,463 / 24 days / 2 = ~364/day -> inside, but it is now under 400/video:
+  keep scripts <= ~530 chars; if fair share drops under 200/day use eleven_v4_turbo.
+- ACTION: next run (033), write the promised "the star that ate its own planet" = ZTF SLRN-2020: verify NASA Webb (Apr 2025) "NASA Webb's autopsy of planet swallowed by star yields surprise" + MIT/Nature 2023 (De et al.) — distance (~12,000 light-years, Aquila), planet ~Jupiter-mass, Webb found the planet spiralled in (no star swell). Back to final slots: IG + YT 11:00, FB 13:00 Sydney (Fri 1 Jan). No cross-promo (last on 31 Dec posts).
+- ACTION: next run, record 027 + 028 YT, 028 IG/FB at ~53 h, 029 + 030 (IG/FB/YT); watch whether the IG slump lifts after New Year (first post-holiday videos: 033+).
