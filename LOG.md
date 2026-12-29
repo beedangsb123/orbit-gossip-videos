@@ -724,3 +724,20 @@
 - Cross-promotion #12 (posts 2026-12-31): IG caption line "Follow @thehowonearth", FB "our sister Page, How On Earth", YT "our sister channel, How On Earth". Next one no earlier than ~2027-01-03.
 - ElevenLabs credits left after 032: 17,204 (17,463 before; 259 used; limit 37,371; resets 21 Jan 2027). Fair share 17,463 / 24 days / 2 = ~364/day -> inside.
 - NEXT RUN (033): Fri 1 Jan 2027 — "the star that ate its own planet" (ZTF SLRN-2020, promised). Final slots: IG + YT 11:00, FB 13:00 Sydney; no TikTok; no cross-promo. 036 = next challenger (all 09:00).
+
+
+
+## 033 — 2026-12-29 (daily run, ~15:53 Sydney) — Space Scandals: "MIDNIGHT SNACK" — ZTF SLRN-2020, the star that ate its own planet
+- Format (new): midnight snack / food-delivery gossip (New Year's Day). Frame 0 = NASA's star illustration huge, cartoon mouth wide open, scared planet in front + "ATE A PLANET?!" at 0.0 s; planet starts moving in at 0.5 s, SPACE SCANDALS 0.6 s, CHOMP! + crumbs;
+  0 CHEWS stamp; GULP!, 100x counter + DAY 1-10 calendar; sunglasses GLOW-UP? NOPE -> HEARTBURN!; Webb + LEFTOVERS box; hands-up star NEVER GRABBED IT; animated spiral; delivery app "arriving in millions of years", 1 star; ring traced HOT GAS; BUUURP! / CLASSY.; football teaser; loop = open mouth again.
+- Voices Jessica (F, cgSgspJ2msm6clMCkdW9) + Charlie (M, IKne3meq5aSn9XLyUdCD) — new pair; eleven_v4, stability 0.0, 10 lines, 512 spoken chars (641 sent), tempo 1.0, tail 0.08; voice_polish.py; -14.3 LUFS.
+- Repeatable number: 100 times brighter in ten days. Follow line: "Follow Space Scandals! Tomorrow: the planet shaped like a football." Loop: "Sorry, that star ate what?!" -> hook.
+- 38.57 s (incl. 1.5 s end card), 25.3 MB, check_edges PASS (21/21). videos/033-star-ate-its-planet.mp4 (pipeline/render_033.py, imports render_019/021; videos/033-script.json). Music audio2 +3, 112 bpm.
+- Images: NASA Webb artist's concept (NASA, ESA, CSA, R. Crawford (STScI)), labelled NASA ILLUSTRATION (no real photo of the event exists); Hubble Jupiter GSFC e000103 (NASA/ESA) as a labelled stand-in planet. Faces, Webb, phone, football = drawn.
+- Facts: NASA/JPL Apr 2025 "NASA Webb's Autopsy of Planet Swallowed by Star Yields Surprise" (~12,000 light-years; about Jupiter-sized; orbit shrank over millions of years; star did not swell to envelop it; hot molecular gas disk);
+  MIT News 3 May 2023 (De et al., Nature): "more than 100 times brighter over just 10 days". Teaser: ESA Cheops Jan 2022, WASP-103b.
+- Scheduled FRI 1 JAN 2027 (final slots): Instagram 11:00 Sydney (Thu 31 Dec 7 pm ET / 4 pm PT) 491440609; YouTube 11:00 491440630; Facebook 13:00 (Thu 9 pm ET) 491440647. No TikTok (paused). No cross-promotion (last on 31 Dec posts; next no earlier than ~3 Jan).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs: 83,499 left before, 83,161 right after generating (338 used), 82,879 a minute later (282 more: late billing of this call or the other session on the same key). Plan now reads "creator", limit 121,071, resets 29 Jan 2027. Fair share 83,499 / 31 / 2 = ~1,350/day -> inside.
+- Another session pushed samples/realistic_v2 (style sample, "awaiting Bidhan's OK, not posted") during this run; merged untouched. Don't use that style until he says yes.
+- NEXT RUN (034): Sat 2 Jan 2027 — "the planet shaped like a football" (WASP-103b, promised). IG + YT 11:00, FB 13:00; no TikTok; no cross-promo. 036 = next challenger (all 09:00).

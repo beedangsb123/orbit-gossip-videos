@@ -722,5 +722,28 @@
   Avoid wedge-mouth "pie" stars/discs (reads like a famous game character) — use a round face with a drawn mouth.
 - ElevenLabs: 17,463 left before 032, 259 used, 17,204 left (limit 37,371; resets 21 Jan 2027). Fair share 17,463 / 24 days / 2 = ~364/day -> inside, but it is now under 400/video:
   keep scripts <= ~530 chars; if fair share drops under 200/day use eleven_v4_turbo.
-- ACTION: next run (033), write the promised "the star that ate its own planet" = ZTF SLRN-2020: verify NASA Webb (Apr 2025) "NASA Webb's autopsy of planet swallowed by star yields surprise" + MIT/Nature 2023 (De et al.) — distance (~12,000 light-years, Aquila), planet ~Jupiter-mass, Webb found the planet spiralled in (no star swell). Back to final slots: IG + YT 11:00, FB 13:00 Sydney (Fri 1 Jan). No cross-promo (last on 31 Dec posts).
-- ACTION: next run, record 027 + 028 YT, 028 IG/FB at ~53 h, 029 + 030 (IG/FB/YT); watch whether the IG slump lifts after New Year (first post-holiday videos: 033+).
+- DONE (2026-12-29, video 033) ACTION: next run (033), write the promised "the star that ate its own planet" = ZTF SLRN-2020: verify NASA Webb (Apr 2025) "NASA Webb's autopsy of planet swallowed by star yields surprise" + MIT/Nature 2023 (De et al.) — distance (~12,000 light-years, Aquila), planet ~Jupiter-mass, Webb found the planet spiralled in (no star swell). Back to final slots: IG + YT 11:00, FB 13:00 Sydney (Fri 1 Jan). No cross-promo (last on 31 Dec posts).
+- DONE (2026-12-29; 030 rows not in yet -> carried) ACTION: next run, record 027 + 028 YT, 028 IG/FB at ~53 h, 029 + 030 (IG/FB/YT); watch whether the IG slump lifts after New Year (first post-holiday videos: 033+).
+
+
+## 2026-12-29 (run for 033)
+- 028, 029 and 030 (29 Dec: IG + YT 11:00, FB 13:00) all PUBLISHED; no failed posts. 031 (30 Dec) + 032 (31 Dec) PENDING. TikTok still paused.
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 022 Phobos | (21 Dec) | - | - | 1,175 / 15 s |
+  | 023 Iapetus | IG+YT 11:00 / FB 13:00 (22 Dec) | 1,283 (1,063) / 17.8 s / 72.7 % / 27.3 % | 243 / 6 s | 1,024 / 18 s |
+  | 024 TrES-2b | all 09:00 (23 Dec) | 690 (601) / 14.5 s / 64.5 % / 35.5 % | 208 / 5 s | 368 / 25 s |
+  | 025 Neptune | IG+YT 11:00 / FB 13:00 | 303 (242) / 17.2 s / 64.0 % / 36.0 % | 242 / 4 s | 315 / 18 s |
+  | 026 Triton | IG+YT 11:00 / FB 13:00 | 296 (260) / 10.9 s / 74.2 % / 25.8 % | 233 / 5 s | 722 / 16 s |
+  | **027 Europa (38.5 s)** | IG+YT 11:00 / FB 13:00 (26 Dec) | 153 (138) / 10.8 s / 63.5 % / 36.5 % | 197 / 6 s | **1,049 / 14 s** |
+  | **028 Kepler-13Ab (38 s)** | all 09:00 (27 Dec) | 137 (109) / 14.0 s / 70.0 % / 30.0 % (~55 h: no growth) | 222 / 3 s | 197 / 13 s |
+  | **029 Valles Marineris (40 s)** | IG+YT 11:00 / FB 13:00 (28 Dec) | **184 (167) / 12.5 s (31 %) / 70.0 % / 30.0 %** (~29 h) | 225 / 9 s | 59 / 15 s (partial, row lags) |
+  | 030 Mimas | IG+YT 11:00 / FB 13:00 (29 Dec) | (~5 h, no row) | (no row) | (no row) |
+  Followers: IG 5, FB 37 (flat), YT 28. YT channel views 22 Dec 417, 23 Dec 337, 24 Dec 772, 25 Dec 931.
+- Views-ceiling verdict: YT beats ~300 (027 reached 1,049 in Christmas week); IG is under it since 026 (153 / 137 / 184); FB never (~200-240). Audience size (5 IG followers) and the holiday week are confounded: judge from 033+.
+- 09:00 vs 11:00: the 09:00 videos (024, 028) are the two weakest on YT among those with full rows except 025. Small sample; 032 (31 Dec) and 036 decide.
+- 033 tooling: star.png made from NASA's illustration with the black sky -> alpha, so it floats on the nebula; maw() toothy mouth, planet_f() scared planet, spiral(), delivery app card, football(). brow NEGATIVE = worried, POSITIVE = angry. Keep tag() text under ~95 characters or it runs off the right edge.
+- raw.githubusercontent.com keeps a 404 for up to ~1 min after a push: retry before scheduling. Always `git fetch` before pushing (other sessions push here).
+- ACTION: next run (034), write the promised "the planet shaped like a football" = WASP-103b: ESA Cheops Jan 2022 (deformed "more like a rugby ball than a sphere", first deformation of an exoplanet detected; almost 2x Jupiter's size, 1.5x its mass; orbits in less than a day; Hercules). IG + YT 11:00, FB 13:00 Sydney (Sat 2 Jan). No cross-promo.
+- ACTION: next run, record 030 + 031 (IG/FB/YT) and 029 YT; does the shorter 031 (31.9 s) lift avg watch %? If yes, go back to 8 lines / ~460 chars (033 is 38.6 s).
