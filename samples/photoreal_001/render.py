@@ -104,16 +104,16 @@ _g = None
 def sJ(t, s, L):                                        # REAL: NASA's 21 frames, 25 Jan 2025
     global _g
     if _g is None: _g = [cv2.imread(x)[:, :, 0].astype(np.float32) for x in sorted(glob.glob('fr/g*.png'))]
-    u = min(19.999, 2.6 * X(s, .3, 1.75) + 17.4 * X(s, 1.75, L)); i = int(u); w = E(u - i, .15, .85); g = _g[i] * (1 - w) + _g[i + 1] * w
-    z = 3.55 + .10 * s; cw = W / z; x0 = 735 + 12 * X(s, 0, L) - cw / 2; hh = int(240 * z); b = cv2.warpAffine(g, np.float32([[z, 0, -x0 * z], [0, z, 0]]), (W, hh), flags=cv2.INTER_LANCZOS4)
-    b = np.clip(b + .5 * (b - cv2.GaussianBlur(b, (0, 0), 5)) + 1.0 * (cv2.GaussianBlur(b, (0, 0), 2.5) - cv2.GaussianBlur(b, (0, 0), 45)) * (1 + 1.4 * np.exp(-((np.arange(W)[None] - (640 - x0) * z) / 190) ** 2)) * np.clip((np.arange(hh)[:, None] - 95 * z) / 60, 0, 1), 0, 255); k = np.clip((82 * z - np.arange(hh)[:, None]) / 40, 0, 1); b = b * (1 - k) + (cv2.GaussianBlur(b, (0, 0), 4) * .8 + b * .2) * k; top = 470; f = np.zeros((H, W), np.float32)
+    u = min(19.999, float(np.interp(s, [0, .95, 1.3, 1.6, 1.9, L], [0, 0, 1, 1, 2, 20]))); i = int(u); w = E(u - i, .15, .85); g = _g[i] * (1 - w) + _g[i + 1] * w
+    k = E(s, .5, 2.1); z = 4.6 - 1.0 * k + .02 * s; cw = W / z; x0 = 722 + 22 * k - cw / 2; hh = int(240 * z); b = cv2.warpAffine(g, np.float32([[z, 0, -x0 * z], [0, z, 0]]), (W, hh), flags=cv2.INTER_LANCZOS4)
+    b = np.clip(b + .5 * (b - cv2.GaussianBlur(b, (0, 0), 5)) + 1.0 * (cv2.GaussianBlur(b, (0, 0), 2.5) - cv2.GaussianBlur(b, (0, 0), 45)) * (1 + 2.6 * np.exp(-((np.arange(W)[None] - (645 - x0) * z) / 170) ** 2)) * np.clip((np.arange(hh)[:, None] - 95 * z) / 60, 0, 1), 0, 255); k = np.clip((82 * z - np.arange(hh)[:, None]) / 40, 0, 1); b = b * (1 - k) + (cv2.GaussianBlur(b, (0, 0), 4) * .8 + b * .2) * k; top = 330; f = np.zeros((H, W), np.float32)
     row = cv2.GaussianBlur(b[4:60].mean(0, keepdims=True), (0, 0), 160, borderType=cv2.BORDER_REPLICATE); f[:top + 60] = row * np.linspace(.70, 1, top + 60)[:, None]; e = np.linspace(0, 1, 60)[:, None]
     f[top:top + hh] = b; f[top:top + 60] = row * np.linspace(.70, 1, top + 60)[top:, None] * (1 - e) + b[:60] * e
-    n = H - top - hh; q = g[150:236, 890:890 + int(86 * W / n)]; q = cv2.GaussianBlur(cv2.resize(q, (W, n), interpolation=cv2.INTER_CUBIC), (0, 0), 3.0); q = q / q.mean() * 42
+    n = H - top - hh; q = cv2.GaussianBlur(cv2.resize(g[148:236, 890:1190], None, fx=2.4 * z, fy=2.4 * z, interpolation=cv2.INTER_CUBIC), (0, 0), 3.0)[:n, :W]; q = q / q.mean() * 42
     m = E1(56); f[top + hh:] = q * np.linspace(1.15, .8, n)[:, None]; k0 = top + hh - 56; ext = f[top + hh:][:56][::-1]
     f[k0:top + hh] = f[k0:top + hh] * (1 - m) + ext * m
     f[:top] += K._GR[int(t * 24) % 4].repeat(2, 0).repeat(2, 1)[:top] * 5
-    sJ.pos = lambda x, y: ((x - x0) * z, y * z + top); return f[..., None] * np.float32((1.03, 1.0, .95))
+    sJ.u, sJ.z = u, z; sJ.pos = lambda x, y: ((x - x0) * z, y * z + top); return f[..., None] * np.float32((1.03, 1.0, .95))
 
 
 def sK(t, s, L):                                        # ten minutes, then the dust joins the sky
@@ -154,18 +154,29 @@ def shot(i, t):
             'H': lambda: sH(t, s), 'J': lambda: sJ(t, s, L), 'K': lambda: sK(t, s, L), 'L': lambda: sL(t, s, L), 'Z': lambda: sZ(t, s, L)}[n]()
 
 
+def tidy(ws):
+    """K.words breaks after 5 words: in a 6-word phrase, join the last two so that no single word is left on its own"""
+    out, cur = [], []
+    for w in ws:
+        cur.append(list(w))
+        if w[0][-1] in '.?!,':
+            if len(cur) == 6: cur[4] = [cur[4][0] + ' ' + cur[5][0], cur[4][1], cur[5][2]]; cur.pop()
+            out += cur; cur = []
+    return out + cur
+
+
 WAVE = None
 def overlay(c, t, i):
     global WAVE
     n, a, b = SH[i]; s = t - a
-    for y0, y1, a0, a1 in ((0, 400, .34, 0), (1240, 1920, 0, .42)):
+    for y0, y1, a0, a1 in ((0, 400, .34, 0), (1240, 1920, 0, {'J': .10, 'L': .10, 'A': .30}.get(n, .42))):
         g = cairo.LinearGradient(0, y0, 0, y1); g.add_color_stop_rgba(0, 0, 0, 0, a0); g.add_color_stop_rgba(1, 0, 0, 0, a1); c.set_source(g); c.rectangle(0, y0, W, y1 - y0); c.fill()
     rrect(c, 60, 190, 306, 56, 28); c.set_source_rgba(.04, .05, .09, .80); c.fill(); w = text(c, 'ORBIT ', 88, 229, 31, align='left'); text(c, 'GOSSIP', 88 + w, 229, 31, col=(1, .36, .66), align='left')
     text(c, TAG[n], 63, 281, 22, col=(0, 0, 0), align='left', alpha=.45, weight=cairo.FONT_WEIGHT_NORMAL); text(c, TAG[n], 62, 280, 22, align='left', alpha=.92, weight=cairo.FONT_WEIGHT_NORMAL)
     if n == 'J':
         text(c, 'JAN 25, 2025', 62, 352, 52, align='left', alpha=X(s, .1, .4), stroke=6)
-        q = X(s, .1, .3) * (1 - X(s, 1.45, 1.75)); x, y = sJ.pos(634 + 14 * X(s, .3, 1.5), 204)
-        if q: c.set_line_width(4); c.set_source_rgba(1, 1, 1, q * .95); c.arc(x + 6, y, 66, 0, 7); c.stroke(); text(c, 'the little one', min(max(x + 6, 130), 800), y + 110, 30, alpha=q, stroke=5)
+        q = X(s, .1, .3) * (1 - X(s, 1.6, 1.9)); x, y = sJ.pos(639 + 8 * sJ.u, 207); rr = 21 * sJ.z
+        if q: c.set_line_width(4); c.set_source_rgba(1, 1, 1, q * .95); c.arc(x, y, rr, 0, 7); c.stroke(); text(c, 'the little one', min(max(x, 130), 800), y - rr - 18, 32, alpha=q, stroke=5)
     if n == 'L':                                        # the real recording, drawn as it plays
         if WAVE is None:
             import soundfile as sf; z, sr = sf.read('rv/25657.wav'); z = z.mean(1); q = sr // 60; z = z[:len(z) // q * q].reshape(-1, q); WAVE = np.sqrt((z ** 2).mean(1)); WAVE = (WAVE / WAVE.max()) ** .55
@@ -178,7 +189,7 @@ def overlay(c, t, i):
         q = X(t, EN[13] - .15, EN[13] + .2)
         if q: text(c, 'FOLLOW ORBIT GOSSIP', W / 2, 1430, 62, alpha=q, stroke=7)
     j = max([k for k in range(len(ST)) if t >= ST[k] - .06] or [0])
-    if not (n == 'Z' and t > EN[13] - .15): K.words(c, [(w[0], ST[j] + w[1], ST[j] + w[2]) for w in LN[j]['words']], t, hold=.35, col=(1, 1, 1) if LN[j]['who'] == 'N' else (1, .84, .60))
+    if not (n == 'Z' and t > EN[13] - .15): K.words(c, [(w[0], ST[j] + w[1], ST[j] + w[2]) for w in tidy(LN[j]['words'])], t, hold=.35, col=(1, 1, 1) if LN[j]['who'] == 'N' else (1, .84, .60))
 
 
 MARS = lambda t: 10.15 + (t - (EN[11] - .35))           # wav second that plays at video time t (the gust peaks at 10.5-12.4 s of NASA's file)
@@ -188,7 +199,7 @@ def frame(t):
     i = max(k for k in range(len(SH)) if t >= SH[k][1] - 1e-6); f = shot(i, t); n, a, b = SH[i]; d = FADE.get(n, 0)
     if d and t < a + d: u = E(t, a, a + d); f = shot(i - 1, t) * (1 - u) + f * u
     if n != 'J' and n != 'L': f = K.dust(f, t, (255, 205, 150), .10 if n in ('H1', 'H2', 'Z') else .13, wind=(46, -9))
-    f = K.grade(K.edge_texture(np.clip(f, 0, 255), t, need=9.0), t, vign=.24, grain=3.6, lift=33, tint=(150, 112, 84))
+    f = K.grade(K.edge_texture(np.clip(f, 0, 255), t, need=17.0 if n in 'AK' else 9.0), t, vign=.24, grain=3.6, lift=40 if n in 'JL' else 33, tint=(150, 112, 84))
     p = np.zeros((H, W, 4), np.uint8); sf = cairo.ImageSurface.create_for_data(p, cairo.FORMAT_ARGB32, W, H); overlay(cairo.Context(sf), t, i); sf.flush(); al = p[..., 3:4] / 255.0
     return np.clip(f * (1 - al) + p[..., 2::-1].astype(np.float32), 0, 255).astype(np.uint8)
 
@@ -203,4 +214,9 @@ if __name__ == '__main__':
         for i in range(k, NF, n):
             o = f'out/{i:05d}.jpg'
             if not os.path.exists(o): cv2.imwrite(o + '.tmp.jpg', frame(i / FPS)[:, :, ::-1], [cv2.IMWRITE_JPEG_QUALITY, 97]); os.rename(o + '.tmp.jpg', o)
-    elif m == 'join': subprocess.check_call(f"ffmpeg -v error -y -r {FPS} -i out/%05d.jpg -i mix.wav -c:v libx264 -preset slow -crf 17 -maxrate 14M -bufsize 20M -pix_fmt yuv420p -c:a aac -b:a 192k -af loudnorm=I=-14:TP=-1.5:LRA=9 -ar 48000 -shortest -movflags +faststart {sys.argv[2]}", shell=True)
+    elif m == 'join' and len(glob.glob('out/?????.jpg')) != NF: sys.exit('frames are missing')
+    elif m == 'join':                                   # static gain + limiter (keeps the hush before the gust), then the encode
+        import re; r = subprocess.run('ffmpeg -hide_banner -i mix.wav -af loudnorm=print_format=summary -f null -', shell=True, capture_output=True, text=True).stderr; g = -14.0 - float(re.search(r'Input Integrated:\s+(-?[\d.]+)', r)[1])
+        subprocess.check_call(f'ffmpeg -v error -y -i mix.wav -af "volume={g:.2f}dB,aresample=192000,alimiter=limit=0.76:attack=3:release=60:level=disabled,aresample=48000" -c:a pcm_s24le master.wav', shell=True)
+        v = f'ffmpeg -v error -y -r {FPS} -i out/%05d.jpg'; x = '-c:v libx264 -preset slow -b:v 6200k -maxrate 11M -bufsize 16M -pix_fmt yuv420p'
+        subprocess.check_call(f'{v} -i master.wav {x} -c:a aac -b:a 192k -shortest -movflags +faststart {sys.argv[2]}', shell=True)
