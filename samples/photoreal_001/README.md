@@ -1,5 +1,5 @@
 # Photoreal sample 001: the dust devil that ate a dust devil
-Framework: nature documentary (hushed narrator + whispering cameraman). Made 2026-12-29 for Bidhan to watch. **Not posted, not scheduled.**
+Framework: nature documentary (narrator + a camera operator who reacts out loud). Made 2026-12-29 for Bidhan to watch. **Not posted, not scheduled.**
 Not one of the planned 034-039 topics, so the daily run's plan is unchanged (036, the black hole nature documentary, is still free).
 
 ## Facts and where they were checked
@@ -21,12 +21,14 @@ Not one of the planned 034-039 topics, so the daily run's plan is unchanged (036
 - REAL photos: rover selfies PIA26574 (with a real dust devil behind it), PIA26344, PIA24542.
 - ILLUSTRATION, tagged on screen: the colour dust devils in the wide shots, drawn by pipeline/dustdevil.py over real Mars panoramas PIA24663, PIA25736 and PIA26373, and one behind the rover in PIA24542.
 - In every upright frame the sky above the photo is continued upwards, and the ground under the two video clips is continued downwards.
-- Voices: free kokoro voices (bm_george, af_nicole). No ElevenLabs credits used. Wind, boom and whoosh come from the How On Earth sound library.
+- Voices (v2, 29 Dec 2026): ElevenLabs eleven_v4, George (narrator) and Jessica (camera operator), directed line by line with emotion tags, no whispering. The takes are in voices/, the tagged text is in script_el.json, and el2vo.py holds the cuts and the take used for each line. 870 credits for two takes each (81,077 left before, 80,207 after).
+- v1 used free kokoro voices and a whispering camera operator. Bidhan: the picture is good, the voices are not. Do not go back to them.
+- Wind, boom and whoosh come from the How On Earth sound library.
 
 ## Credits
 NASA/JPL-Caltech (Perseverance) · NASA/JPL-Caltech/ASU/MSSS (panoramas) · NASA/JPL-Caltech/MSSS (selfies) · NASA/JPL-Caltech/SSI (dust devil footage) ·
 sound NASA/JPL-Caltech/LANL/CNES/CNRS/INTA-CSIC/Space Science Institute/ISAE-Supaero
 
 ## Rebuild
-Work dir with im/ (NASA originals by PIA number), rv/ (26528.gif, 25657.wav, wind.mp4 = the Jun 2022 Mars Report), models/ (kokoro) and script.json:
-`vo.py`, `render.py plates`, `render.py part k 4` (k = 0-3, side by side), `mix.py`, `render.py join out.mp4`
+Work dir with im/ (NASA originals by PIA number) and rv/ (26528.gif, 25657.wav, wind.mp4 = the Jun 2022 Mars Report):
+`el2vo.py voices` (no credits needed), `render.py plates`, `render.py part k 4` (k = 0-3, side by side), `mix.py`, `render.py join out.mp4`. The picture and captions retime themselves to the voices.

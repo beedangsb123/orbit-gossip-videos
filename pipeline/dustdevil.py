@@ -33,19 +33,29 @@ def _axis(h, t, lean, sway, ph):
     return lean * h ** 1.25 + sway * (h ** 0.9) * (np.sin(h * 5.1 - t * 0.9 + ph) * 0.6 + np.sin(h * 11.0 - t * 1.7 + ph * 2) * 0.25)
 
 
+M = 4096                                               # the column's bend, width and thinning by height, looked up instead of worked out for every sample
+
+
+def _table(t, R, lean, sway, ph):
+    h = np.arange(int(1.2 * M) + 2) / M
+    return np.stack([_axis(h, t, lean, sway, ph), _axis(h, t * 0.9, 0.0, sway, ph + 1.7), R * (0.38 + 0.95 * h ** 0.55),
+                     (1 - np.clip((h - 0.40) / 0.62, 0, 1)) ** 1.4 * (0.34 + 1.25 * np.exp(-h * 4.0))], 1)
+
+
 @nb.njit(fastmath=True, cache=True)
-def _dens(v, x, z, h, t, R, H, lean, sway, ph, fq, spin, fade, coarse):
+def _dens(v, tb, x, z, h, t, R, ph, fq, spin, fade, coarse):
     """x across, z depth, h height, all in units of the column HEIGHT; h=0 ground"""
     if h < 0: return 0.0
-    ax = _axis(h, t, lean, sway, ph); az = _axis(h, t * 0.9, 0.0, sway, ph + 1.7); dx = x - ax; dz = z - az
-    Rh = R * (0.38 + 0.95 * h ** 0.55); r = np.sqrt(dx * dx + dz * dz); q = r / Rh
+    if h > 1.02 and coarse: return 0.0
+    u = min(h, 1.19) * M; i = int(u); f = u - i; ax = tb[i, 0] * (1 - f) + tb[i + 1, 0] * f; az = tb[i, 1] * (1 - f) + tb[i + 1, 1] * f; Rh = tb[i, 2] * (1 - f) + tb[i + 1, 2] * f; top = tb[i, 3] * (1 - f) + tb[i + 1, 3] * f
+    dx = x - ax; dz = z - az; r = np.sqrt(dx * dx + dz * dz); q = r / Rh
     sk = 0.0
     if h < 0.09:
         w = R * 1.75; e = q * Rh / w; sk = np.exp(-e * e * 2.0) * (1 - h / 0.09) ** 3.0
     if q > 1.8 and sk < 0.01: return 0.0
     wall = np.exp(-((q - 0.55) / 0.42) ** 2) + 0.45 * np.exp(-(q / 0.5) ** 2)
-    top = (1 - min(1.0, max(0.0, (h - 0.40) / 0.62))) ** 1.4 * (0.34 + 1.25 * np.exp(-h * 4.0))
     if coarse: return (wall * top * 0.5 + sk * 0.4) * fade
+    if (wall * top * 3.3 + sk * 4) * fade < 0.004: return 0.0          # too thin to count, whatever the noise says
     P = 2.6; n = 0.0; n2 = 0.0; n3 = 0.0
     for k in range(2):
         tt = t + k * P / 2; c = np.floor(tt / P); u = tt / P - c; wgt = 1 - abs(2 * u - 1)
@@ -61,7 +71,7 @@ def _dens(v, x, z, h, t, R, H, lean, sway, ph, fq, spin, fade, coarse):
 
 
 @nb.njit(fastmath=True, cache=True)
-def _march(v, w, hh, H, x0, t, R, lean, sway, ph, fq, spin, fade, k, lx, ly, lz, steps, hmax, pitch):
+def _march(v, tb, w, hh, H, x0, t, R, lean, sway, ph, fq, spin, fade, k, lx, ly, lz, steps, hmax, pitch):
     out = np.zeros((hh, w, 2), np.float32); zr = R * 2.6 + abs(sway)
     dz = 2 * zr / steps
     for iy in range(hh):
@@ -73,11 +83,11 @@ def _march(v, w, hh, H, x0, t, R, lean, sway, ph, fq, spin, fade, k, lx, ly, lz,
             for s in range(steps):
                 z = zr - (s + jit) * dz; h = h0 + z * pitch      # camera looks slightly down: the foot is an ellipse on the ground
                 if h <= 0: continue
-                d = _dens(v, x, z, h, t, R, H, lean, sway, ph, fq, spin, fade, False)
+                d = _dens(v, tb, x, z, h, t, R, ph, fq, spin, fade, False)
                 if d < 0.004: continue
                 od = 0.0
                 for q in range(1, 5):
-                    l = R * 0.42 * q; od += _dens(v, x + lx * l, z + lz * l, h + ly * l, t, R, H, lean, sway, ph, fq, spin, fade, True) * R * 0.42
+                    l = R * 0.42 * q; od += _dens(v, tb, x + lx * l, z + lz * l, h + ly * l, t, R, ph, fq, spin, fade, True) * R * 0.42
                 li = np.exp(-od * k * 1.15); a = 1 - np.exp(-d * k * dz)
                 L += T * a * li; T *= 1 - a
                 if T < 0.02: break
@@ -92,7 +102,7 @@ class Devil:
                lit=(242, 196, 150), dark=(140, 90, 60)):
         """H = column height in px. returns (light rgb premultiplied, alpha, x of the foot, y of the foot) at full size"""
         fq = fq or 27.0 / R; half = half or (R * 3.0 + abs(lean) + abs(sway)); below = (R * 2.6 + abs(sway)) * pitch; Hq = H * q; w = int(2 * half * Hq); hh = int((hmax + below) * Hq)
-        o = _march(self.v, w, hh, Hq, half, t, R, lean, sway, self.ph, fq, spin, fade, k, *light, steps, hmax, pitch)
+        o = _march(self.v, _table(t, R, lean, sway, self.ph), w, hh, Hq, half, t, R, lean, sway, self.ph, fq, spin, fade, k, *light, steps, hmax, pitch)
         o = cv2.GaussianBlur(o, (0, 0), 0.7); o = o + 1.5 * (o - cv2.GaussianBlur(o, (0, 0), 3.0)) + 0.9 * (o - cv2.GaussianBlur(o, (0, 0), R * Hq * .30));      # bring back the wisps that thickness averages out
         W2, H2 = int(w / q), int(hh / q); o = cv2.resize(o, (W2, H2), interpolation=cv2.INTER_CUBIC); o = np.clip(o, 0, 1)
         L, A = o[..., 0:1], o[..., 1:2]; rgb = np.minimum(L, A) * np.float32(lit) + np.clip(A - L, 0, 1) * np.float32(dark)

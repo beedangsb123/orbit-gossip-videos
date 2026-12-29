@@ -169,7 +169,7 @@ WAVE = None
 def overlay(c, t, i):
     global WAVE
     n, a, b = SH[i]; s = t - a
-    for y0, y1, a0, a1 in ((0, 400, .34, 0), (1240, 1920, 0, {'J': .10, 'L': .10, 'A': .30}.get(n, .42))):
+    for y0, y1, a0, a1 in ((0, 400, .34, 0), (1240, 1920, 0, {'J': .10, 'L': .10, 'A': .30, 'K': .10 + .32 * E(t, ST[10] - .18, ST[10] + .45)}.get(n, .42))):
         g = cairo.LinearGradient(0, y0, 0, y1); g.add_color_stop_rgba(0, 0, 0, 0, a0); g.add_color_stop_rgba(1, 0, 0, 0, a1); c.set_source(g); c.rectangle(0, y0, W, y1 - y0); c.fill()
     rrect(c, 60, 190, 306, 56, 28); c.set_source_rgba(.04, .05, .09, .80); c.fill(); w = text(c, 'ORBIT ', 88, 229, 31, align='left'); text(c, 'GOSSIP', 88 + w, 229, 31, col=(1, .36, .66), align='left')
     text(c, TAG[n], 63, 281, 22, col=(0, 0, 0), align='left', alpha=.45, weight=cairo.FONT_WEIGHT_NORMAL); text(c, TAG[n], 62, 280, 22, align='left', alpha=.92, weight=cairo.FONT_WEIGHT_NORMAL)
@@ -199,7 +199,7 @@ def frame(t):
     i = max(k for k in range(len(SH)) if t >= SH[k][1] - 1e-6); f = shot(i, t); n, a, b = SH[i]; d = FADE.get(n, 0)
     if d and t < a + d: u = E(t, a, a + d); f = shot(i - 1, t) * (1 - u) + f * u
     if n != 'J' and n != 'L': f = K.dust(f, t, (255, 205, 150), .10 if n in ('H1', 'H2', 'Z') else .13, wind=(46, -9))
-    f = K.grade(K.edge_texture(np.clip(f, 0, 255), t, need=17.0 if n in 'AK' else 9.0), t, vign=.24, grain=3.6, lift=40 if n in 'JL' else 33, tint=(150, 112, 84))
+    f = K.grade(K.edge_texture(np.clip(f, 0, 255), t, need=17.0 if n in ('A', 'K', 'H1') else 9.0), t, vign=.24, grain=3.6, lift={'J': 50, 'K': 42, 'L': 40}.get(n, 33), tint=(150, 112, 84))
     p = np.zeros((H, W, 4), np.uint8); sf = cairo.ImageSurface.create_for_data(p, cairo.FORMAT_ARGB32, W, H); overlay(cairo.Context(sf), t, i); sf.flush(); al = p[..., 3:4] / 255.0
     return np.clip(f * (1 - al) + p[..., 2::-1].astype(np.float32), 0, 255).astype(np.uint8)
 
