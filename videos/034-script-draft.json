@@ -1,0 +1,16 @@
+{
+ "status": "DRAFT 2026-12-29: framework = sports commentary; excited commentator (F) + colour analyst (M), same energy. Choose a new voice pair and rebuild the caption fields.",
+ "facts": "ESA 11 Jan 2022 Cheops release: first deformation of an exoplanet detected; rugby-ball-like shape; almost 2x Jupiter's size, 1.5x its mass; orbit under a day (DLR: 22 hours); caused by tidal forces from its star. ESA says RUGBY ball: 'football' = American football shape. The on-screen stretch is exaggerated: tag it.",
+ "lines": [
+  ["F", "excited", "And this planet is shaped like a football!"],
+  ["M", "excited", "An actual football! Check the replay!"],
+  ["F", "excited", "WASP-103b, almost twice the size of Jupiter, hugging the inside lane!"],
+  ["M", "surprised", "Way too close to that star! It's getting stretched!"],
+  ["F", "excited", "And it's a full lap in twenty-two hours!"],
+  ["M", "laughs", "A whole year, in under a day! Happy New Year! Again!"],
+  ["F", "excited", "Europe's Cheops telescope makes the call: first stretched planet ever measured!"],
+  ["M", "excited", "The referee has confirmed it! That is not a ball!"],
+  ["F", "playful", "Follow Orbit Gossip! Tomorrow: a visitor from another star hits border control."],
+  ["M", "excited", "Hang on, he's going round again!"]
+ ]
+}

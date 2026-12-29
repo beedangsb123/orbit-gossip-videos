@@ -1,5 +1,24 @@
 # Orbit Gossip — PLAYBOOK (read fully every run, follow exactly)
 
+> **PHOTOREAL + NEW FRAMEWORKS (Bidhan 2026-12-29, live) — READ FIRST, OVERRIDES every older look / format rule below. Applies from 034.**
+> His words: "Use photo realistic images and videos, learn from the latest how on earth… don't only focus on the dating app thing… it is starting to become
+> a little bit irritating and cliche. There are multiple frameworks you can try, like podcast, sports, the National Geographic, and Crime Patrol, and Border Patrol, and politics."
+> 1. **PICTURE:** full-frame REAL NASA/ESA video first (images-api.nasa.gov media_type=video), then real photos with a slow camera move, then a photoreal planet from a real
+>    surface map. NO cartoon eyes, mouths, faces, gloves, props or stickers on planets. At most ONE graphic on screen besides captions + badge. Hold a strong shot 2.5-4 s and keep it moving.
+> 2. **TOOLS (new):** pipeline/cine.py (from How On Earth: dolly, clip, dust, grade, words) and pipeline/photoplanet.py (ray-traced planet from a real map, real lighting,
+>    can stretch). Reference shot: pipeline/proof_034.py. Small clean white captions. Slow NASA clips to ~0.6x; recolour a changing Sun clip to one gold.
+> 3. **NO DATING:** no dating apps, exes, crushes, breakups, red flags or "relationship" jokes in script, screen or caption.
+> 4. **ROTATE FRAMEWORKS, never the same one within 6 videos (log it):** sports commentary · podcast · nature documentary · true-crime investigation · border security
+>    · political press conference · courtroom · breaking news · air-traffic control · cooking contest. The framework drives the WHOLE script (its phrases, pacing, sound),
+>    it is not just a title card. Parody the genre only: no real show names, logos, catchphrases, presenters, politicians, parties, countries or nationalities. Border = planets and comets only.
+> 5. **REALISTIC PEOPLE:** only if they truly look real (eyes, nose, ears, skin, hands, lip movement). Generated with the ElevenLabs connector's image/video tools if connected, original
+>    faces only, never a real person. If they look fake: do NOT use them, use real footage. Any video with a realistic AI person or scene has the AI label ON (TikTok isAigc, Instagram
+>    isAiGenerated, YouTube isAiGeneratedContent) + "Some scenes are AI-generated." in every caption. A photoplanet shot gets a small "Illustration" tag on screen.
+> 6. **CREDITS:** ElevenLabs is shared by THREE pages (Orbit Gossip, How On Earth, Aang Ko Bhaisi): fair share = credits left / days to reset / 3 (replaces the "/ 2" below). Check the live
+>    balance first. AI image/video only from what is left after 900 x days-to-reset is kept for voices. Never buy credits.
+> 7. **UNCHANGED:** 30-40 s, two ElevenLabs voices with matching energy, every fact verified, posting slots, TikTok pause.
+> 8. **MEASURE:** compare 034-039 with 026-033 on IG skip + avg watch and YT views; report to Bidhan after 039.
+
 > **TIKTOK PAUSED (Bidhan, 2026-12-16: "Leave tiktok for now" -> confirmed "Pause posting").** Do NOT schedule any TikTok post (new video or backlog) and don't raise the 0-views
 > or 09:00-slot questions again until Bidhan says to resume. Daily videos go to Instagram, YouTube and Facebook only.
 > All waiting TikTok posts are DRAFTS in Metricool (ids in LOG, 2026-12-16) — never publish them without his OK. When he resumes: they need new future dates.
@@ -55,7 +74,7 @@ landmarks, geography or mega-builds here.
   punchlines (sarcasm, disbelief, laughs). ~1 laugh every 8–10 s, callback joke at the end, loop ending back to the hook.
 - Never one host explaining for 4+ lines. Jokes about the object/physics/situation — never about people, cultures,
   religions or accents; no real public figures.
-- Change the FORMAT every video, keep the brand: tabloid exposé, planet dating profile, "real or fake?", star ratings /
+- Change the FORMAT every video, keep the brand: tabloid exposé, "real or fake?", star ratings /
   reviews, red-carpet arrivals, breaking-news desk, "who wore it better", horoscope parody, "press the button" what-if.
   NEW IDEA (Bidhan 2026-12-12, "one with corporate jargon, that would be fun"): **corporate-jargon format** — the space object talks like a manager
   (e.g. the Moon "quiet quitting" Earth at 1.5 in/yr, Jupiter "circling back" on Galileo's 58-minute "meeting", Saturn "rightsizing" its rings, a black hole
