@@ -1,0 +1,18 @@
+{
+ "voices": {"F": {"el": "cgSgspJ2msm6clMCkdW9", "name": "Jessica"}, "M": {"el": "IKne3meq5aSn9XLyUdCD", "name": "Charlie"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.08, "tempo": 1.0, "tag_lead": 0.0, "beat_gap": 0.3,
+ "lines": [
+  ["This star ate its own planet! The whole planet!", "This STAR ATE its OWN PLANET! The WHOLE PLANET!", "F", "excited"],
+  ["Without even chewing?!", "WITHOUT even CHEWING?!", "M", "surprised"],
+  ["One Jupiter-sized gulp. And the star got a hundred times brighter in ten days!", "ONE JUPITER-SIZED GULP. And the STAR got a 100 TIMES BRIGHTER in 10 DAYS!", "F", "excited"],
+  ["That's not a glow-up. That's heartburn!", "THAT'S not a GLOW-UP. THAT'S HEARTBURN!", "M", "laughs"],
+  ["Then the Webb telescope checked the leftovers. The star never grabbed it. The planet spiraled in for millions of years!", "Then the WEBB TELESCOPE CHECKED the LEFTOVERS. The STAR NEVER GRABBED it. The PLANET SPIRALED IN for MILLIONS of YEARS!", "F", "mischievous"],
+  ["Millions of years? Slowest food delivery ever!", "MILLIONS of YEARS? SLOWEST FOOD DELIVERY EVER!", "M", "sarcastic"],
+  ["And it left a ring of hot gas behind.", "And it LEFT a RING of HOT GAS BEHIND.", "F", "whispers"],
+  ["Hot gas. After dinner. Classy.", "HOT GAS. AFTER DINNER. CLASSY.", "M", "sarcastic"],
+  ["Follow Space Scandals! Tomorrow: the planet shaped like a football.", "FOLLOW SPACE SCANDALS! TOMORROW: the PLANET SHAPED like a FOOTBALL.", "F", "excited"],
+  ["Sorry, that star ate what?!", "SORRY, that STAR ATE WHAT?!", "M", "surprised"]
+ ]
+}
