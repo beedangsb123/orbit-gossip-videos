@@ -1,0 +1,123 @@
+{
+ "status": "READY, not recorded yet: needs ElevenLabs. No whispering; each line is acted to match its words (user, 2026-12-29).",
+ "voices": {
+  "M": {
+   "el": "JBFqnCBsd6RMkjVDRZzb",
+   "name": "George, narrator"
+  },
+  "F": {
+   "el": "cgSgspJ2msm6clMCkdW9",
+   "name": "Jessica, camera operator"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.08,
+ "tempo": 1.0,
+ "tag_lead": 0.0,
+ "beat_gap": 0.4,
+ "gaps": [
+  0.2,
+  0.3,
+  0.15,
+  0.35,
+  0.25,
+  0.15,
+  0.2,
+  2.0,
+  0.25,
+  0.45,
+  0.3,
+  2.5,
+  0.3,
+  1.5
+ ],
+ "lines": [
+  [
+   "[mischievously] On Mars... something is hunting.",
+   "On Mars... something is hunting.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[surprised] Nobody move!",
+   "Nobody move!",
+   "F",
+   "neutral"
+  ],
+  [
+   "[excited] A dust devil! Two hundred and ten feet wide! At least thirteen hundred feet tall!",
+   "A dust devil! 210 feet wide! At least 1,300 feet tall!",
+   "M",
+   "neutral"
+  ],
+  [
+   "[surprised] And we parked HERE?!",
+   "And we parked here?!",
+   "F",
+   "neutral"
+  ],
+  [
+   "[mischievously] No legs. No teeth. Just warm ground, rising air... and spin.",
+   "No legs. No teeth. Just warm ground, rising air... and spin.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[playful] Then a little one wanders in. Sixteen feet across.",
+   "Then a little one wanders in. 16 feet across.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[excited] Turn around, little buddy! Turn around!",
+   "Turn around, little buddy! Turn around!",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] It does not turn around.",
+   "It does not turn around.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[surprised] Did it just EAT him?!",
+   "Did it just eat him?!",
+   "F",
+   "neutral"
+  ],
+  [
+   "[excited] It did! And NASA's rover caught it on camera!",
+   "It did! And NASA's rover caught it on camera!",
+   "M",
+   "neutral"
+  ],
+  [
+   "But dust devils only live about ten minutes. Then the dust joins the sky.",
+   "But dust devils only live about ten minutes. Then the dust joins the sky.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[curious] This is a real one, recorded on Mars.",
+   "This is a real one, recorded on Mars.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Still sounds hungry!",
+   "Still sounds hungry!",
+   "F",
+   "neutral"
+  ],
+  [
+   "[playful] Follow Orbit Gossip!",
+   "Follow Orbit Gossip!",
+   "M",
+   "neutral"
+  ]
+ ]
+}
