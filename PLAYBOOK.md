@@ -19,6 +19,13 @@
 > 7. **UNCHANGED:** 30-40 s, two ElevenLabs voices with matching energy, every fact verified, posting slots, TikTok pause.
 > 8. **MEASURE:** compare 034-039 with 026-033 on IG skip + avg watch and YT views; report to Bidhan after 039.
 
+> **FREE 3-D PHOTO SHOTS, LESS ELEVENLABS (Bidhan 2026-12-30: "don't use too much elevenlabs... use as many Claude credits as possible... make the videos more captivating"):**
+> 1. Put the effort into the picture: more test stills, better NASA footage, more checks and re-renders. ElevenLabs: aim ~450 credits a video, hard stop 600, one take, regenerate single lines only, no AI shots.
+> 2. `pipeline/depth3d.py` turns one real photo into a moving 3-D shot (free, CPU). Best on rover ground, craters, dunes, rockets, spacecraft: strength 0.6-0.9. Tested on NASA PIA19397 (Mars): clean.
+>    Crop out black mosaic borders first. Not for planets, stars or nebulae in black space (depth there is a guess, so it would look wrong): use photoplanet.py or real NASA video. Watch every clip.
+> 3. Only Depth Anything V2 SMALL is free for commercial use; never Base/Large. No free-tier Kling/Hailuo/Pika clips (watermark or non-commercial).
+> 4. Log which videos use it; compare IG skip + avg watch after 6. Untested so far: don't claim it works.
+
 > **LIBRARY (Bidhan 2026-12-30): every run, after LOG.md:** save the exact scheduled captions as `videos/NNN-captions.json` (instagram/youtube/facebook: post_id, time, title, text,
 > first_comment, tags), copy the test stills to `library/renders/NNN/` (half size), add new ideas to `library/concepts/CONCEPTS.md` (status idea/planned/used/dropped, never delete),
 > run `python tools/build_library.py`, commit. Read past facts/decisions from library/ + LOG.md files, never from chat memory. See library/README.md.
