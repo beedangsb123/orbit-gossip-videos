@@ -1,0 +1,77 @@
+{
+ "voices": {
+  "F": {
+   "el": "XrExE9yKIg1WjnnlVkGX",
+   "name": "Matilda"
+  },
+  "M": {
+   "el": "TX3LPaxmHKxFdv7VOQHJ",
+   "name": "Liam"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.08,
+ "tempo": 1.0,
+ "tag_lead": 0.0,
+ "beat_gap": 0.3,
+ "framework": "sports commentary (play-by-play F + colour analyst M)",
+ "lines": [
+  [
+   "And this planet is shaped like a football!",
+   "And this planet is shaped like a football!",
+   "F",
+   "excited"
+  ],
+  [
+   "Wasp one-oh-three B! Almost twice the size of Jupiter, hugging the inside lane!",
+   "WASP-103b! Almost twice the size of Jupiter, hugging the inside lane!",
+   "F",
+   "excited"
+  ],
+  [
+   "Way too close to its star! The gravity is stretching it out!",
+   "Way too close to its star! The gravity is stretching it out!",
+   "M",
+   "surprised"
+  ],
+  [
+   "And it runs a full lap every twenty-two hours!",
+   "And it runs a full lap every 22 hours!",
+   "F",
+   "excited"
+  ],
+  [
+   "A whole year in under a day? Happy New Year! Again!",
+   "A whole year in under a day? Happy New Year! Again!",
+   "M",
+   "laughs"
+  ],
+  [
+   "Europe's Cheops telescope makes the call: first exoplanet ever caught out of shape!",
+   "Europe's Cheops telescope makes the call: first exoplanet ever caught out of shape!",
+   "F",
+   "excited"
+  ],
+  [
+   "Stretched, puffed up from the heat... somebody bench this guy!",
+   "Stretched, puffed up from the heat... somebody bench this guy!",
+   "M",
+   "sarcastic"
+  ],
+  [
+   "Follow Space Scandals! Tomorrow: a visitor from another star hits border control.",
+   "Follow Space Scandals! Tomorrow: a visitor from another star hits border control.",
+   "F",
+   "excited"
+  ],
+  [
+   "Run that replay one more time!",
+   "Run that replay one more time!",
+   "M",
+   "excited"
+  ]
+ ]
+}
