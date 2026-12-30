@@ -1,0 +1,30 @@
+# Concepts and ideas (hand-kept; never generated)
+Status: **planned** (date set) · **idea** (not scheduled) · **on hold** (waiting for Bidhan) · **used** (video no.) · **dropped** (date + reason). Never delete a row; change its status.
+Each line points to where the idea came from, so nothing here is invented.
+
+## Frameworks (PLAYBOOK 2026-12-29: rotate, never the same one within 6 videos)
+| Framework | Status | Notes / source |
+|---|---|---|
+| Sports commentary | used 034 (WASP-103b) | next allowed from 040 |
+| Border security | planned 035 (Sun 3 Jan 2027) | interstellar comet 3I/ATLAS at passport control; promised in 034. TOPIC_REQUESTS plan 2026-12-29 |
+| Nature documentary | planned 036 | a black hole feeding, hushed narrator. TOPIC_REQUESTS |
+| Press conference | planned 037 | Pluto takes questions on the 2006 vote; no real politicians/parties. TOPIC_REQUESTS |
+| True crime | planned 038 | who stole Mars's atmosphere? suspect: solar wind (NASA MAVEN). TOPIC_REQUESTS (031 used crime-scene style before the new rules) |
+| Podcast | planned 039 | Voyager 1, left in 1977 and still calls home; topical: NASA "Voyager 1 one light-day away" images NHQ2026111700xx (Nov 2026). TOPIC_REQUESTS |
+| Courtroom | idea | PLAYBOOK framework list |
+| Breaking news | idea | PLAYBOOK framework list |
+| Air-traffic control | idea | PLAYBOOK framework list |
+| Cooking contest | idea | PLAYBOOK framework list |
+
+## Formats and series
+| Concept | Status | Notes / source |
+|---|---|---|
+| Photoreal look (real NASA/ESA footage, photoplanet, no cartoons) | used from 034 | PLAYBOOK 2026-12-29; measure 034-039 vs 026-033 |
+| Realistic AI people (ElevenLabs image/video) | idea | only if they truly look real; AI label ON. PLAYBOOK rule 5 |
+| "realistic_v2" style sample (sports broadcast, real NASA video) | on hold | samples/realistic_v2, awaiting Bidhan's OK (LOG 033) |
+| Corporate-jargon format | used 017 (Titan memo) | Bidhan 2026-12-12; reusable inside a framework |
+| WHAT IF? POV (60-90 s) | used pov001 (Jupiter); on hold | more ideas: fall into a black hole, land on Venus, swim in Titan's lakes, stand on a neutron star. TOPIC_REQUESTS 2026-12-12 |
+| "Space Stories" storytelling pilot (Voyager 1 rescue, 60-90 s) | on hold | research doc https://claude.ai/artifact/NDMJKkdzyYyCGRxwPnz6xX; TOPIC_REQUESTS 2026-12-12 |
+| Planet dating profile / dating jokes | dropped 2026-12-29 | Bidhan: "irritating and cliche" |
+| Nuance Labs personas | dropped 2026-12-12 | Bidhan: sound and sync issues |
+| TikTok posting | on hold since 2026-12-16 | Bidhan paused; drafts in Metricool |

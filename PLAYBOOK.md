@@ -19,6 +19,10 @@
 > 7. **UNCHANGED:** 30-40 s, two ElevenLabs voices with matching energy, every fact verified, posting slots, TikTok pause.
 > 8. **MEASURE:** compare 034-039 with 026-033 on IG skip + avg watch and YT views; report to Bidhan after 039.
 
+> **LIBRARY (Bidhan 2026-12-30): every run, after LOG.md:** save the exact scheduled captions as `videos/NNN-captions.json` (instagram/youtube/facebook: post_id, time, title, text,
+> first_comment, tags), copy the test stills to `library/renders/NNN/` (half size), add new ideas to `library/concepts/CONCEPTS.md` (status idea/planned/used/dropped, never delete),
+> run `python tools/build_library.py`, commit. Read past facts/decisions from library/ + LOG.md files, never from chat memory. See library/README.md.
+
 > **TIKTOK PAUSED (Bidhan, 2026-12-16: "Leave tiktok for now" -> confirmed "Pause posting").** Do NOT schedule any TikTok post (new video or backlog) and don't raise the 0-views
 > or 09:00-slot questions again until Bidhan says to resume. Daily videos go to Instagram, YouTube and Facebook only.
 > All waiting TikTok posts are DRAFTS in Metricool (ids in LOG, 2026-12-16) — never publish them without his OK. When he resumes: they need new future dates.
