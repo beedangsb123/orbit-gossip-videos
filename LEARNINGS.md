@@ -747,3 +747,9 @@
 - raw.githubusercontent.com keeps a 404 for up to ~1 min after a push: retry before scheduling. Always `git fetch` before pushing (other sessions push here).
 - ACTION: next run (034), write the promised "the planet shaped like a football" = WASP-103b: ESA Cheops Jan 2022 (deformed "more like a rugby ball than a sphere", first deformation of an exoplanet detected; almost 2x Jupiter's size, 1.5x its mass; orbits in less than a day; Hercules). IG + YT 11:00, FB 13:00 Sydney (Sat 2 Jan). No cross-promo.
 - ACTION: next run, record 030 + 031 (IG/FB/YT) and 029 YT; does the shorter 031 (31.9 s) lift avg watch %? If yes, go back to 8 lines / ~460 chars (033 is 38.6 s).
+
+
+## 2026-12-30 (live chat: Bidhan asked why posting failed)
+- 031's YouTube post (487727662, 30 Dec 11:00) = ERROR "Quota exceeded ... 'Video Uploads per day'" (Google project 352613795929, the posting app's upload allowance, not our channel or file). IG + FB of 031 PUBLISHED. No upload happened.
+- Fix: re-scheduled 031 on YouTube for 30 Dec 19:45 Sydney = 493384182 (daily quotas are reported to reset at midnight Pacific = 19:00 Sydney). The old ERROR post stays; never publish it (duplicate).
+- ACTION: next run, confirm 493384182 + 032's YouTube post (489326979, 31 Dec 09:00) published. If the quota error comes back at 09:00-11:00 Sydney (end of the Pacific day), move YouTube to ~19:30 Sydney until it stops.
