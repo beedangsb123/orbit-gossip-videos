@@ -9,6 +9,10 @@
 > 3. **Every run, log followers vs 500** on Facebook and YouTube and which video brought new ones. Followers are the target now, not only views: one clear reason to follow (the next episode) in every ending.
 > 4. Affiliate links: only after he has signed up himself and given the link; always disclosed. Never buy followers, never like/follow-for-follow, never promise him income.
 > 5. **Start 29 Dec:** YouTube 28 subscribers (9 on 1 Dec), Facebook 38. YouTube is this channel's strongest place: give its title and first frame the most care.
+> 6. **BLENDER, no login needed (Bidhan 2026-12-30: "an option you can run yourself, without asking me").** `apt-get update && apt-get install -y --no-install-recommends blender` (4.0.2, Cycles on CPU, no denoiser).
+> Example: pipeline/blender_ocean.py (realistic sea at low sun). Stills tested; a full clip is NOT tested yet. Slow: ~33 s a frame at 540x960, ~85 s at 720x1280, so at most one 3-4 s shot a video, rendered at 540x960 or
+> at 15 fps in the background, stills first. Keep the ocean resolution at 17 or lower (22 ran out of memory). What we render ourselves in Blender may be used commercially. If it could pass for real footage, tag it "3D illustration" on screen.
+> **Hugging Face free AI video (LTX-Video):** without an account the shared daily quota was already used up here (30 Dec). Use it only if the Hugging Face connector appears in the session; read the model licence first, then AI label ON.
 
 > **PHOTOREAL + NEW FRAMEWORKS (Bidhan 2026-12-29, live) — READ FIRST, OVERRIDES every older look / format rule below. Applies from 034.**
 > His words: "Use photo realistic images and videos, learn from the latest how on earth… don't only focus on the dating app thing… it is starting to become
