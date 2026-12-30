@@ -1,5 +1,15 @@
 # Orbit Gossip — PLAYBOOK (read fully every run, follow exactly)
 
+> **FREE APPS WITHOUT ASKING + EARNING (READ FIRST)**
+> Bidhan 2026-12-30: "use the free apps yourself; ask me only if you need my permission, otherwise do it. I need to earn money soon."
+> 1. **Free tools:** use any free tool that works from the workspace without asking (3-D tools, Pixabay, NASA, Commons, kokoro), after opening its licence page and confirming commercial use. Log tool + licence.
+>    Ask him only for: a login or new account, accepting terms, or money. Google Flow needs his login in Chrome, so daily runs do not use it; if he sends clips, AI label ON.
+> 2. **Money facts (checked 2026-12-30, support.google.com/youtube/answer/12843009):** YouTube fan funding = 500 subscribers + 3M Shorts views in 90 days or 3,000 long-video hours in a year. Ads from 1 Feb 2027 =
+>    1,000 subscribers + 20M Shorts views in 90 days or 8,000 hours. Facebook Content Monetization = invite-only, no published follower number. Facebook Stars = 500 followers held 30 days (third-party guides).
+> 3. **Every run, log followers vs 500** on Facebook and YouTube and which video brought new ones. Followers are the target now, not only views: one clear reason to follow (the next episode) in every ending.
+> 4. Affiliate links: only after he has signed up himself and given the link; always disclosed. Never buy followers, never like/follow-for-follow, never promise him income.
+> 5. **Start 29 Dec:** YouTube 28 subscribers (9 on 1 Dec), Facebook 38. YouTube is this channel's strongest place: give its title and first frame the most care.
+
 > **PHOTOREAL + NEW FRAMEWORKS (Bidhan 2026-12-29, live) — READ FIRST, OVERRIDES every older look / format rule below. Applies from 034.**
 > His words: "Use photo realistic images and videos, learn from the latest how on earth… don't only focus on the dating app thing… it is starting to become
 > a little bit irritating and cliche. There are multiple frameworks you can try, like podcast, sports, the National Geographic, and Crime Patrol, and Border Patrol, and politics."
