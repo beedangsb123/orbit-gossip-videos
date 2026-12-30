@@ -741,3 +741,22 @@
 - ElevenLabs: 83,499 left before, 83,161 right after generating (338 used), 82,879 a minute later (282 more: late billing of this call or the other session on the same key). Plan now reads "creator", limit 121,071, resets 29 Jan 2027. Fair share 83,499 / 31 / 2 = ~1,350/day -> inside.
 - Another session pushed samples/realistic_v2 (style sample, "awaiting Bidhan's OK, not posted") during this run; merged untouched. Don't use that style until he says yes.
 - NEXT RUN (034): Sat 2 Jan 2027 — "the planet shaped like a football" (WASP-103b, promised). IG + YT 11:00, FB 13:00; no TikTok; no cross-promo. 036 = next challenger (all 09:00).
+
+
+
+## 034 — 2026-12-30 (daily run, ~15:53 Sydney) — Space Scandals: "SPORTS DESK" — WASP-103b, the planet shaped like a football (FIRST PHOTOREAL)
+- Framework (new rule, 1st of the rotation): SPORTS COMMENTARY. Frame 0 = real NASA SDO Sun limb (recoloured gold) filling the bottom + photoreal stretched WASP-103b on top + "FOOTBALL PLANET?!" at 0.0 s; push-in 0.45 s + whistle; flash + crowd cheer on "football".
+  Shots: Jupiter (Cassini map photoplanet) slides in vs WASP-103b + lower-third WASP-103b -> ALMOST 2× JUPITER'S SIZE; racing along the Sun's limb (HUGGING THE INSIDE LANE); close-up, stretch grows on "stretching" + telestrator arrows;
+  orbit around the real SDO full disc with score bug LAP TIME 22 HOURS -> 1 YEAR = UNDER A DAY -> NEW YEARS counter (laps accelerate); INSTANT REPLAY (desaturated, REPLAY tag), yellow telestrator circle on "call", lower-third FIRST EXOPLANET CAUGHT DEFORMED · ESA Cheops, 2022;
+  heat-red puffed-up planet + BENCHED; FOLLOW SPACE SCANDALS; real Hubble 3I/ATLAS frame + TOMORROW: BORDER CONTROL; rewind back to frame 0 (loop). No cartoons, no spoken intro. Captions small white (cine.words).
+- Voices Matilda (F, XrExE9yKIg1WjnnlVkGX) + Liam (M, TX3LPaxmHKxFdv7VOQHJ) — new pair; eleven_v4, stability 0.0, 9 lines, 534 spoken chars (642 sent), tempo 1.0, tail 0.08; voice_polish.py; loudnorm -14 LUFS. Last line trimmed at 2.34 s (v4 added a laugh). Scribe matches every word.
+- Repeatable number: twenty-two hours. Follow line: "Follow Space Scandals! Tomorrow: a visitor from another star hits border control." Loop: "Run that replay one more time!" -> hook.
+- 37.40 s (incl. 1.5 s end card), 25.5 MB, check_edges PASS (20/20). videos/034-wasp103b-football-planet.mp4 (pipeline/render_034.py + pipeline/crowd.py; videos/034-script.json). Music audio2 default +3, 112 bpm + crowd bed. 4-5 parallel chunks + concat; mux -b:v 5200k.
+- Images/footage: NASA SDO "4K view of April 17 solar flare" GSFC_20160426_SDO_m12224_SolarFlare_4K (public domain); Hubble OPAL Jupiter map GSFC_20171208_Archive_e000537 (NASA, ESA, A. Simon) used as the WASP-103b texture (labelled Illustration);
+  PIA07782 Cassini Jupiter map (NASA/JPL/SSI); Hubble image of interstellar comet 3I/ATLAS (NASA, ESA, D. Jewitt) from NASA video GSFC_3IATLAS_Briefing (11:39). Overlays drawn.
+- Facts: ESA 11 Jan 2022 "Cheops reveals a rugby ball-shaped exoplanet" (deformed by tidal forces, more like a rugby ball than a sphere; first time the deformation of an exoplanet has been detected; almost twice Jupiter's size, 1.5x its mass; orbits in less than a day; very inflated by heating from its star; Hercules);
+  DLR "A planet with the shape of a rugby ball" (22-hour orbit). "Football" = American football shape.
+- Scheduled SAT 2 JAN 2027 (final slots): Instagram 11:00 Sydney (Fri 1 Jan 7 pm ET / 4 pm PT) 493505300; YouTube 11:00 493505323; Facebook 13:00 (Fri 9 pm ET) 493505368. No TikTok (paused). No cross-promotion (last on 31 Dec posts; next allowed from 3 Jan).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits: 57,359 before, 417 used by TTS, 56,644 left after the run (creator plan, resets 29 Jan 2027). Fair share 57,359 / 30 / 3 = ~640/day -> inside.
+- NEXT RUN (035): Sun 3 Jan 2027 — BORDER SECURITY: interstellar comet 3I/ATLAS "a visitor from another star hits border control" (promised). IG + YT 11:00, FB 13:00; no TikTok; cross-promo allowed. 036 = next challenger (all 09:00).

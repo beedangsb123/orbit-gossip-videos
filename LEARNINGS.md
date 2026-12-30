@@ -745,11 +745,35 @@
 - 09:00 vs 11:00: the 09:00 videos (024, 028) are the two weakest on YT among those with full rows except 025. Small sample; 032 (31 Dec) and 036 decide.
 - 033 tooling: star.png made from NASA's illustration with the black sky -> alpha, so it floats on the nebula; maw() toothy mouth, planet_f() scared planet, spiral(), delivery app card, football(). brow NEGATIVE = worried, POSITIVE = angry. Keep tag() text under ~95 characters or it runs off the right edge.
 - raw.githubusercontent.com keeps a 404 for up to ~1 min after a push: retry before scheduling. Always `git fetch` before pushing (other sessions push here).
-- ACTION: next run (034), write the promised "the planet shaped like a football" = WASP-103b: ESA Cheops Jan 2022 (deformed "more like a rugby ball than a sphere", first deformation of an exoplanet detected; almost 2x Jupiter's size, 1.5x its mass; orbits in less than a day; Hercules). IG + YT 11:00, FB 13:00 Sydney (Sat 2 Jan). No cross-promo.
-- ACTION: next run, record 030 + 031 (IG/FB/YT) and 029 YT; does the shorter 031 (31.9 s) lift avg watch %? If yes, go back to 8 lines / ~460 chars (033 is 38.6 s).
+- DONE (2026-12-30, video 034) ACTION: next run (034), write the promised "the planet shaped like a football" = WASP-103b: ESA Cheops Jan 2022 (deformed "more like a rugby ball than a sphere", first deformation of an exoplanet detected; almost 2x Jupiter's size, 1.5x its mass; orbits in less than a day; Hercules). IG + YT 11:00, FB 13:00 Sydney (Sat 2 Jan). No cross-promo.
+- DONE (2026-12-30: 030 IG/FB + 029 IG/FB recorded; 031 + 029/030 YT not in yet -> carried) ACTION: next run, record 030 + 031 (IG/FB/YT) and 029 YT; does the shorter 031 (31.9 s) lift avg watch %? If yes, go back to 8 lines / ~460 chars (033 is 38.6 s).
 
 
 ## 2026-12-30 (live chat: Bidhan asked why posting failed)
 - 031's YouTube post (487727662, 30 Dec 11:00) = ERROR "Quota exceeded ... 'Video Uploads per day'" (Google project 352613795929, the posting app's upload allowance, not our channel or file). IG + FB of 031 PUBLISHED. No upload happened.
 - Fix: re-scheduled 031 on YouTube for 30 Dec 19:45 Sydney = 493384182 (daily quotas are reported to reset at midnight Pacific = 19:00 Sydney). The old ERROR post stays; never publish it (duplicate).
-- ACTION: next run, confirm 493384182 + 032's YouTube post (489326979, 31 Dec 09:00) published. If the quota error comes back at 09:00-11:00 Sydney (end of the Pacific day), move YouTube to ~19:30 Sydney until it stops.
+- CARRIED (2026-12-30 16:00 run: 493384182 is due 19:45 tonight, 489326979 is due 31 Dec 09:00 -> both still PENDING) ACTION: next run, confirm 493384182 + 032's YouTube post (489326979, 31 Dec 09:00) published. If the quota error comes back at 09:00-11:00 Sydney (end of the Pacific day), move YouTube to ~19:30 Sydney until it stops.
+
+
+## 2026-12-30 (run for 034)
+- 029 + 030 all PUBLISHED; 031 IG (DhjU2P3tCgm) + FB (1509851407788034) PUBLISHED, 031 YT = quota ERROR (re-try 493384182 due 19:45 tonight). 032 (31 Dec 09:00) + 033 (1 Jan) PENDING. TikTok still paused.
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 027 Europa (38.5 s) | IG+YT 11:00 / FB 13:00 (26 Dec) | 153 (final) | 197 / 6 s | 1,049 / 14 s |
+  | 028 Kepler-13Ab (38 s) | all 09:00 (27 Dec) | 137 (final) | 224 / 3 s | 197 / 13 s |
+  | **029 Valles Marineris (40 s)** | IG+YT 11:00 / FB 13:00 (28 Dec) | **212 (194) / 12.8 s (32 %) / 68.7 % / 31.3 %** (~53 h) | 275 / 8 s | 59 / 15 s (row still lagging) |
+  | **030 Mimas (39.7 s)** | IG+YT 11:00 / FB 13:00 (29 Dec) | **1,119 (942) / 16.3 s (41 %) / 67.8 % / 32.2 %** (~29 h) | 235 / 6 s | no row yet |
+  | 031 DART (31.9 s) | IG 11:00 / FB 13:00 (30 Dec) | (~5 h, no row) | (no row) | quota error, retry tonight |
+  Followers: IG 6 (5 -> 6 on 28 Dec); FB 37 (no new value); YT subs 28 (flat to 29 Dec). YT channel views 24 Dec 772, 25 Dec 931, 26 Dec 411.
+- 030 (Mimas) broke the slump: 1,119 IG views in ~29 h (best since 023) and the best avg watch % since the short format began (41 %). Its frame 0 = a REAL bright photo filling the top of the frame. 034 keeps that rule (real SDO Sun + big planet at frame 0).
+- Views-ceiling verdict: IG beat ~300 with 030 (first time since 025); YT beats it on most Shorts; FB never (~200-275, though 029 = 275 is FB's best in a week).
+- 034 = FIRST PHOTOREAL video (PLAYBOOK 2026-12-29): no cartoon faces/stickers; real NASA SDO footage (gold), photoplanet WASP-103b from the Hubble OPAL Jupiter map (heat tint, stretch, "Illustration" tag), Cassini-map Jupiter, real Hubble 3I/ATLAS frame for the teaser.
+  Framework 1/10 = SPORTS COMMENTARY (Matilda play-by-play + Liam colour; lower-thirds, score bug, telestrator circle, REPLAY, rewind loop; new pipeline/crowd.py adds a synthetic crowd bed + cheers + whistles). Next sports framework no earlier than 040.
+- Tooling: render_034.py = photoreal template: sun_dome() (SDO limb at the bottom), sun_disc() (full SDO disc, sdisk/ from sun.mp4 11.8-15.4 s), football() photoplanet, lower3(), bug(), scribble_ellipse(), arrows(), rewind-to-frame-0 loop.
+  SDO clip GSFC_20160426_SDO_m12224_SolarFlare_4K: full disc 11.6-15.5 s, steady gold limb 18.3-23 s (sf frames 40-176 after ss 17); it switches wavelength/zoom after that.
+  check_edges: star-field shots FAIL the bottom band (mean ~18) even after K.grade -> frame() now adds a warm ramp when a top/bottom band mean < 36. Keep that in every photoreal render.
+  Matilda + Liam: 534 spoken chars -> 36.8 s raw speech (~14.5 chars/s); v4 added a laugh + "mm-hmm" after the last line ("time!") -> trimmed l8 at 2.34 s (always scribe-check the end).
+- ElevenLabs: 57,359 left before, 417 used by the TTS call (642 sent), 56,644 after the run (scribe checks + other pages). Plan creator, resets 29 Jan 2027. Fair share 57,359 / 30 days / 3 = ~640/day -> inside.
+- ACTION: next run (035), framework BORDER SECURITY (TOPIC_REQUESTS plan): "a visitor from another star hits border control" = interstellar comet 3I/ATLAS (verify NASA: discovered 1 Jul 2025 by ATLAS in Chile, third interstellar object, hyperbolic orbit, closest to Sun ~late Oct 2025, never closer than ~1.8 AU to Earth; Hubble July 2025 nucleus size limits). Promised. IG + YT 11:00, FB 13:00 Sydney (Sun 3 Jan). Cross-promo allowed (last on 31 Dec posts).
+- ACTION: next run, record 031 (IG/FB/YT), 029 + 030 YT, 030 IG/FB at ~53 h, 032 (31 Dec 09:00) all networks.
