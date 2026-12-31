@@ -1,0 +1,107 @@
+{
+ "voices": {
+  "F": {
+   "el": "FGY2WhTYpPnrIDTdsKH5",
+   "name": "Laura"
+  },
+  "M": {
+   "el": "IKne3meq5aSn9XLyUdCD",
+   "name": "Charlie"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.08,
+ "tempo": 1.0,
+ "tag_lead": 0.0,
+ "beat_gap": 0.3,
+ "framework": "border security (officer F + traveler comet M)",
+ "lines": [
+  [
+   "Sir, your passport says... another star?!",
+   "Sir, your passport says... another star?!",
+   "F",
+   "surprised"
+  ],
+  [
+   "Yep! Only the third visitor you've ever spotted!",
+   "Yep! Only the third visitor you've ever spotted!",
+   "M",
+   "playful"
+  ],
+  [
+   "You came in at a hundred thirty-seven thousand miles an hour!",
+   "You came in at a hundred thirty-seven thousand miles an hour!",
+   "F",
+   "excited"
+  ],
+  [
+   "Blame your Sun! It was pulling me in!",
+   "Blame your Sun! It was pulling me in!",
+   "M",
+   "laughs"
+  ],
+  [
+   "Any liquids to declare?",
+   "Any liquids to declare?",
+   "F",
+   "sarcastic"
+  ],
+  [
+   "Just some water. Seventy Olympic swimming pools.",
+   "Just some water. Seventy Olympic swimming pools.",
+   "M",
+   "mischievous"
+  ],
+  [
+   "Seventy pools?!",
+   "Seventy pools?!",
+   "F",
+   "surprised"
+  ],
+  [
+   "Per day.",
+   "Per day.",
+   "M",
+   "playful"
+  ],
+  [
+   "Date of birth?",
+   "Date of birth?",
+   "F",
+   "sarcastic"
+  ],
+  [
+   "Probably before your Sun was even born.",
+   "Probably before your Sun was even born.",
+   "M",
+   "mischievous"
+  ],
+  [
+   "And how long are you staying?",
+   "And how long are you staying?",
+   "F",
+   "curious"
+  ],
+  [
+   "Oh, I'm never coming back.",
+   "Oh, I'm never coming back.",
+   "M",
+   "playful"
+  ],
+  [
+   "Follow Space Scandals! Tomorrow: a black hole at feeding time.",
+   "Follow Space Scandals! Tomorrow: a black hole at feeding time.",
+   "F",
+   "excited"
+  ],
+  [
+   "Next! Passport, please!",
+   "Next! Passport, please!",
+   "F",
+   "excited"
+  ]
+ ]
+}
