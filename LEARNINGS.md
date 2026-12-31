@@ -668,7 +668,7 @@
 - Tooling: render_030.py mimas() = cut-out disc from a real photo returning an img->screen mapper; crater_eye() lays a cartoon eye over a real crater (iris = the crater, tinted); glove(), eye_chart(), cutaway() (quarter wedge: ice/ocean/core), tear(), dizzy(), blink().
 - DONE (2026-12-27, video 031) ACTION: next run (031), write the promised "the asteroid NASA punched on purpose" = DART/Dimorphos: verify NASA (impact 26 Sep 2022, orbit period cut by ~32 min from 11 h 55 min; Hubble saw boulders + a debris tail). Cross-promo allowed from 31 Dec posts.
 - DONE (2026-12-27: 024-026 YT, 026 IG/FB ~53 h, 027 IG/FB ~29 h recorded; 027 YT + 028 not in yet -> carried) ACTION: next run, record 024-026 YT, 026 IG/FB at ~53 h, 027 + 028 (IG/FB/YT); watch if the IG dip (024-026) continues after Christmas.
-- ACTION: from ~2026-12-28, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
+- DONE (2026-12-28 entry; re-checked 2026-12-31) ACTION: from ~2026-12-28, compare followers per 1,000 views for 026+ (spoken follow line) vs 018-025; keep the line if IG/YT follows rise.
 
 ## 2026-12-27 (run for 031)
 - All posts of 026 (25 Dec), 027 (26 Dec) and 028 (IG DhbYaSEyt2H, YT NAkDXTDLUPQ, FB 1523248656680901, all 09:00 today) PUBLISHED. No failed posts. 029 (28 Dec) and 030 (29 Dec) PENDING. TikTok still paused (drafts untouched).
@@ -752,7 +752,7 @@
 ## 2026-12-30 (live chat: Bidhan asked why posting failed)
 - 031's YouTube post (487727662, 30 Dec 11:00) = ERROR "Quota exceeded ... 'Video Uploads per day'" (Google project 352613795929, the posting app's upload allowance, not our channel or file). IG + FB of 031 PUBLISHED. No upload happened.
 - Fix: re-scheduled 031 on YouTube for 30 Dec 19:45 Sydney = 493384182 (daily quotas are reported to reset at midnight Pacific = 19:00 Sydney). The old ERROR post stays; never publish it (duplicate).
-- CARRIED (2026-12-30 16:00 run: 493384182 is due 19:45 tonight, 489326979 is due 31 Dec 09:00 -> both still PENDING) ACTION: next run, confirm 493384182 + 032's YouTube post (489326979, 31 Dec 09:00) published. If the quota error comes back at 09:00-11:00 Sydney (end of the Pacific day), move YouTube to ~19:30 Sydney until it stops.
+- DONE (2026-12-31: both PUBLISHED, no quota error at 09:00; YouTube stays at 11:00) CARRIED (2026-12-30 16:00 run: 493384182 is due 19:45 tonight, 489326979 is due 31 Dec 09:00 -> both still PENDING) ACTION: next run, confirm 493384182 + 032's YouTube post (489326979, 31 Dec 09:00) published. If the quota error comes back at 09:00-11:00 Sydney (end of the Pacific day), move YouTube to ~19:30 Sydney until it stops.
 
 
 ## 2026-12-30 (run for 034)
@@ -775,5 +775,29 @@
   check_edges: star-field shots FAIL the bottom band (mean ~18) even after K.grade -> frame() now adds a warm ramp when a top/bottom band mean < 36. Keep that in every photoreal render.
   Matilda + Liam: 534 spoken chars -> 36.8 s raw speech (~14.5 chars/s); v4 added a laugh + "mm-hmm" after the last line ("time!") -> trimmed l8 at 2.34 s (always scribe-check the end).
 - ElevenLabs: 57,359 left before, 417 used by the TTS call (642 sent), 56,644 after the run (scribe checks + other pages). Plan creator, resets 29 Jan 2027. Fair share 57,359 / 30 days / 3 = ~640/day -> inside.
-- ACTION: next run (035), framework BORDER SECURITY (TOPIC_REQUESTS plan): "a visitor from another star hits border control" = interstellar comet 3I/ATLAS (verify NASA: discovered 1 Jul 2025 by ATLAS in Chile, third interstellar object, hyperbolic orbit, closest to Sun ~late Oct 2025, never closer than ~1.8 AU to Earth; Hubble July 2025 nucleus size limits). Promised. IG + YT 11:00, FB 13:00 Sydney (Sun 3 Jan). Cross-promo allowed (last on 31 Dec posts).
-- ACTION: next run, record 031 (IG/FB/YT), 029 + 030 YT, 030 IG/FB at ~53 h, 032 (31 Dec 09:00) all networks.
+- DONE (2026-12-31, video 035) ACTION: next run (035), framework BORDER SECURITY (TOPIC_REQUESTS plan): "a visitor from another star hits border control" = interstellar comet 3I/ATLAS (verify NASA: discovered 1 Jul 2025 by ATLAS in Chile, third interstellar object, hyperbolic orbit, closest to Sun ~late Oct 2025, never closer than ~1.8 AU to Earth; Hubble July 2025 nucleus size limits). Promised. IG + YT 11:00, FB 13:00 Sydney (Sun 3 Jan). Cross-promo allowed (last on 31 Dec posts).
+- DONE (2026-12-31: 031 YT + 032 not in yet -> carried) ACTION: next run, record 031 (IG/FB/YT), 029 + 030 YT, 030 IG/FB at ~53 h, 032 (31 Dec 09:00) all networks.
+
+
+## 2026-12-31 (run for 035)
+- 031 YT retry (mZknZjNU834, 30 Dec 19:45) + 032 (31 Dec 09:00: IG DhlrmzYB6aI, YT g-qsuf6YS7Y, FB 29959374777028064) all PUBLISHED. No new failures. 033 (1 Jan) + 034 (2 Jan) PENDING. TikTok still paused.
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 027 Europa (38.5 s) | IG+YT 11:00 / FB 13:00 (26 Dec) | 155 (139) / 10.8 s / 63.0 % / 37.0 % | 197 / 6 s | 1,044 / 14 s |
+  | 028 Kepler-13Ab (38 s) | all 09:00 (27 Dec) | 138 (110) / 13.9 s / 69.4 % / 30.6 % | 230 / 3 s | 198 / 14 s |
+  | 029 Valles Marineris (40 s) | IG+YT 11:00 / FB 13:00 (28 Dec) | 213 (195) / 12.9 s / 68.9 % / 31.1 % | 275 / 8 s | 76 / 15 s (row lags) |
+  | **030 Mimas (39.7 s)** | IG+YT 11:00 / FB 13:00 (29 Dec) | **1,148 (980) / 17.4 s (44 %) / 67.3 % / 32.7 %** (~53 h) | 275 / 5 s | 156 / 17 s (row lags) |
+  | **031 DART (31.9 s)** | IG 11:00 / FB 13:00 / YT 19:45 (30 Dec) | **141 (115) / 10.3 s (32 %) / 60.2 % / 39.8 %** (~29 h) | 204 / 4 s | no row yet |
+  | 032 Boomerang (31 Dec) | all 09:00 | (~7 h, no row) | (no row) | (no row) |
+  Followers vs 500: **Facebook 39** (37 -> 38 on 29 Dec, 39 on 30 Dec: the days of 030 and 031), **YouTube 28** (flat since 25 Dec), Instagram 6. YT channel views 26 Dec 411, 27 Dec 90, later days not in.
+- Shorter did not help: 031 (31.9 s) had the worst IG skip since the short format (39.8 %) and 32 % watched, vs 44 % for the 39.7 s 030. Length is not the lever here; the first frame is. One video each, so a hint, not proof.
+- Views-ceiling verdict: 1 of the last 5 IG reels beat ~300 (030). YT beats it on about half of the Shorts; FB still never (best 275, twice in a row).
+- 035 look lessons: a bright real photo of the ACTUAL object filling frame 0 (030 rule). Split a real photo into object + star layers (prep_035.py): the comet and the stars then move separately and the object can be reused at any size/angle (tag "motion added").
+  Bright shots between dark ones (white X-ray, turquoise pool) break up the black. Mirror-tiled star fields look like butterflies: cross-fade the edges and wrap instead.
+- Tooling: NOIRLab files = https://storage.noirlab.edu/media/archives/images/large/<id>.jpg. Commons allows few API calls (wait ~8-12 s between calls, use the 1920 px thumbs, never originals in a loop) — go to the original archive first. images-assets.nasa.gov needs https.
+  Free speech check: faster-whisper small.en (feed it a numpy array; its file reader is broken here) replaces the paid scribe check.
+  14 short ping-pong lines, Laura + Charlie: 474 chars -> 34.3 s of speech. depth3d on flat water moves little: add K.zoomed on top.
+- ElevenLabs: 54,985 before, 285 used, 54,700 left; resets 29 Jan 2027.
+- ACTION: next run (036), framework NATURE DOCUMENTARY: "a black hole at feeding time" (promised, spoken + end card). Hushed narrator + whispering cameraman; pick ONE real, verified feeding event (NASA/ESA/peer-reviewed, e.g. a tidal disruption). Teaser footage used: NASA SVS 13326. CHALLENGER: all at 09:00 Sydney (Mon 4 Jan). No cross-promo.
+- ACTION: next run, record 031 YT, 032 (all networks), 033 (1 Jan) if rows are in, 029 + 030 YT once complete; followers vs 500 per platform.

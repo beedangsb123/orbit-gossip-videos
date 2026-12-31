@@ -2,12 +2,13 @@
 (viewer and Bidhan requests; newest first)
 - **FRAMEWORK PLAN 034-039 (Bidhan 2026-12-29).** 034 script is ready; for 035+ verify every fact first, topic can change if the news is better.
   - DONE 034 SPORTS COMMENTARY: WASP-103b, the planet shaped like a football (promised). Draft: videos/034-script-draft.json. Real footage: SDO GSFC_20160426_SDO_m12224_SolarFlare_4K; map PIA07782.
-  - 035 BORDER SECURITY: an interstellar comet at Solar System passport control ("Purpose of your visit?" "Just passing through").
+  - DONE 035 BORDER SECURITY: an interstellar comet at Solar System passport control ("Purpose of your visit?" "Just passing through").
   - 036 NATURE DOCUMENTARY: a black hole feeding, hushed narrator, whispering cameraman.
   - 037 PRESS CONFERENCE: Pluto takes questions on the 2006 vote. No real politicians or parties.
   - 038 TRUE CRIME: who stole Mars's atmosphere? Suspect: the solar wind (NASA MAVEN).
   - 039 PODCAST: Voyager 1, the guest who left in 1977 and still calls home.
-- PROMISED in 034 (spoken + end card): 035 (Sun 3 Jan 2027) = "a visitor from another star hits border control" — interstellar comet 3I/ATLAS, BORDER SECURITY framework (teaser image: Hubble 3I/ATLAS, NASA/ESA/D. Jewitt).
+- PROMISED in 035 (spoken + end card): 036 (Mon 4 Jan 2027) = "a black hole at feeding time" — NATURE DOCUMENTARY framework (teaser: NASA SVS 13326 black hole visualization).
+- DONE in 035 (promised in 034) (spoken + end card): 035 (Sun 3 Jan 2027) = "a visitor from another star hits border control" — interstellar comet 3I/ATLAS, BORDER SECURITY framework (teaser image: Hubble 3I/ATLAS, NASA/ESA/D. Jewitt).
 - DONE in 034 (promised in 033) (spoken + end card): 034 (Sat 2 Jan 2027) = "the planet shaped like a football" — WASP-103b (ESA Cheops, Jan 2022). Space Scandals.
 - DONE in 033 (promised in 032) (spoken + end card): 033 (Fri 1 Jan 2027) = "the star that ate its own planet" — ZTF SLRN-2020 (NASA Webb Apr 2025 "autopsy of planet swallowed by star"; MIT/Nature 2023). Space Scandals.
 - DONE in 032 (promised in 031) (spoken + end card): 032 (Thu 31 Dec) = "the coldest place in the universe" — Boomerang Nebula (NASA JPL: ~1 K / -458 °F, colder than the cosmic background; image GSFC_20171208_Archive_e001361, NRAO/AUI/NSF/NASA/STScI/JPL-Caltech). Space Scandals.
