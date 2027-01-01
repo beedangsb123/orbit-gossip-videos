@@ -808,5 +808,5 @@
   VibeVoice is described as research-only and Fish S2 needs a paid licence -> do not use.
 - Blender: pip bpy 4.5 has the denoiser that the apt version lacks; blender_rock.py tested as a full 3 s clip.
 - YouTube quota error came back at 11:00 on 1 Jan (033). All YouTube posts go out at 19:45 Sydney for now.
-- ACTION: next run (036), confirm 033 YT (497152507, 1 Jan 19:45) published; if it failed again at 19:45, push-notify Bidhan.
+- ACTION: next run (036), confirm 033 YT (497152507, 1 Jan 19:45) published (still PENDING in the 15:53 run of 1 Jan: carry it to the next day); if it failed again at 19:45, push-notify Bidhan.
 - ACTION: 036 = first free-voice video (uk_m_nature + us_m_cameraman). Compare 036-039 (free, calm) with 030-034 (ElevenLabs, excited) on IG skip + avg watch and tell Bidhan. If he says the free voice sounds worse, go back to ElevenLabs with calm settings.
