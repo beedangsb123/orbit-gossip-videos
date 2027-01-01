@@ -799,8 +799,8 @@
   Free speech check: faster-whisper small.en (feed it a numpy array; its file reader is broken here) replaces the paid scribe check.
   14 short ping-pong lines, Laura + Charlie: 474 chars -> 34.3 s of speech. depth3d on flat water moves little: add K.zoomed on top.
 - ElevenLabs: 54,985 before, 285 used, 54,700 left; resets 29 Jan 2027.
-- ACTION: next run (036), framework NATURE DOCUMENTARY: "a black hole at feeding time" (promised, spoken + end card). Hushed narrator + whispering cameraman; pick ONE real, verified feeding event (NASA/ESA/peer-reviewed, e.g. a tidal disruption). Teaser footage used: NASA SVS 13326. CHALLENGER: all at 09:00 Sydney (Mon 4 Jan). No cross-promo.
-- ACTION: next run, record 031 YT, 032 (all networks), 033 (1 Jan) if rows are in, 029 + 030 YT once complete; followers vs 500 per platform.
+- DONE (2027-01-01, video 036) ACTION: next run (036), framework NATURE DOCUMENTARY: "a black hole at feeding time" (promised, spoken + end card). Hushed narrator + whispering cameraman; pick ONE real, verified feeding event (NASA/ESA/peer-reviewed, e.g. a tidal disruption). Teaser footage used: NASA SVS 13326. CHALLENGER: all at 09:00 Sydney (Mon 4 Jan). No cross-promo.
+- DONE (2027-01-01: 032 IG + FB recorded; YT rows after 29 Dec and 033 not in yet -> carried) ACTION: next run, record 031 YT, 032 (all networks), 033 (1 Jan) if rows are in, 029 + 030 YT once complete; followers vs 500 per platform.
 
 ## 2027-01-01 (live chat with Bidhan)
 - Voice feedback on 035: over-excited = fake. Cause: [excited]/[surprised] tags on most lines, "!" everywhere, stability 0.0, and two "hyped / enthusiast" voices. Fix: no tags, full stops, stability 0.5, voices cast for the role. Rule now in PLAYBOOK.
@@ -808,5 +808,30 @@
   VibeVoice is described as research-only and Fish S2 needs a paid licence -> do not use.
 - Blender: pip bpy 4.5 has the denoiser that the apt version lacks; blender_rock.py tested as a full 3 s clip.
 - YouTube quota error came back at 11:00 on 1 Jan (033). All YouTube posts go out at 19:45 Sydney for now.
-- ACTION: next run (036), confirm 033 YT (497152507, 1 Jan 19:45) published (still PENDING in the 15:53 run of 1 Jan: carry it to the next day); if it failed again at 19:45, push-notify Bidhan.
-- ACTION: 036 = first free-voice video (uk_m_nature + us_m_cameraman). Compare 036-039 (free, calm) with 030-034 (ElevenLabs, excited) on IG skip + avg watch and tell Bidhan. If he says the free voice sounds worse, go back to ElevenLabs with calm settings.
+- CARRIED (see 2027-01-01 run entry) ACTION: next run (036), confirm 033 YT (497152507, 1 Jan 19:45) published (still PENDING in the 15:53 run of 1 Jan: carry it to the next day); if it failed again at 19:45, push-notify Bidhan.
+- DONE (036 made; the comparison is carried below) ACTION: 036 = first free-voice video (uk_m_nature + us_m_cameraman). Compare 036-039 (free, calm) with 030-034 (ElevenLabs, excited) on IG skip + avg watch and tell Bidhan. If he says the free voice sounds worse, go back to ElevenLabs with calm settings.
+
+## 2027-01-01 (run for 036)
+- 033 IG (DhoeaHlIEAM, 11:00) + FB (1615673074955586, 13:00) PUBLISHED; 033 YT 11:00 = quota ERROR, retry 497152507 due 19:45 tonight (PENDING at 15:53). 032 all PUBLISHED. 034 (2 Jan) + 035 v2 (3 Jan) PENDING. TikTok still paused.
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 027 Europa (38.5 s) | IG+YT 11:00 / FB 13:00 (26 Dec) | 155 (139) / 10.8 s / 63.0 % / 37.0 % | 197 / 6 s | 1,044 / 14 s |
+  | 028 Kepler-13Ab (38 s) | all 09:00 (27 Dec) | 138 (110) / 13.9 s / 69.4 % / 30.6 % | 234 / 3 s | 198 / 14 s |
+  | 029 Valles Marineris (40 s) | IG+YT 11:00 / FB 13:00 (28 Dec) | 213 (196) / 12.9 s / 68.9 % / 31.1 % | 276 / 8 s | 76 / 15 s (row lags) |
+  | 030 Mimas (39.7 s) | IG+YT 11:00 / FB 13:00 (29 Dec) | 1,148 (980) / 17.4 s (44 %) / 67.3 % / 32.7 % | 278 / 5 s | 156 / 17 s (row lags) |
+  | 031 DART (31.9 s) | IG 11:00 / FB 13:00 / YT 19:45 (30 Dec) | 141 (115) / 10.3 s (32 %) / 60.2 % / 39.8 % (no growth after ~29 h) | 296 / 4 s | no row yet |
+  | **032 Boomerang (38.2 s)** | all 09:00 (31 Dec) | **153 (130) / 12.2 s (32 %) / 56.1 % / 43.9 %** (~31 h) | **473 / 5 s** (~31 h) | no row yet |
+  | 033 Star ate planet (38.6 s) | IG 11:00 / FB 13:00 (1 Jan) | (~5 h, no row) | (no row) | retry tonight |
+  Followers vs 500: **Facebook 40** (37 on 28 Dec; +1 on each of 29, 30 and 31 Dec), **YouTube 29** (28 -> 29 on 31 Dec), Instagram 6 (flat). YT channel views 27 Dec 90, 28 Dec 188, later days not in.
+- Facebook beat ~300 for the first time in the short format: 032 = 473, and it posted at 09:00 (not 13:00). 028 was also 09:00 and only got 234, so it is a hint, not proof. 036 is also 09:00 on FB: compare.
+- 032 has the worst IG skip since the short format (43.9 %), on a dark blue ghost under a camcorder overlay. Same pattern as 031 (39.8 %): dark or cluttered frame 0 = skipped. 036's frame 0 is the brightest so far, with one claim and nothing else on top.
+- Views-ceiling verdict: IG 1 of the last 6 reels beat ~300 (030). FB: first time (032). YT: no new full rows.
+- NASA SVS pages moved: svs.gsfc.nasa.gov/<id> now redirects to science.nasa.gov/svs/<title>. Find the page with a web search, then read the mp4 links out of its HTML: https://assets.science.nasa.gov/content/dam/science/cds/svs/a01xxxx/a014400/a014408/<file>.mp4 (direct download works, 4K for many).
+- Free-voice notes: first run ~10 min for 11 lines (model download included), later lines ~10 s each. Opening words followed by a comma ("Here,") get a ~0.5 s pause: write the hook without them. 491 characters with this pair = 37.9 s of speech (~13 chars/s, slow): keep nature scripts <= 480 characters.
+- Tooling: render_036.py cam()/warp() (reframe 16:9 NASA clips to 9:16, turning them so long shapes hang down the screen), over() (deep field only where the picture is dark), finder() + shake() (cameraman view), orbit() (Kepler orbit with a flash at each close pass), earth(stretch=) (real Earth photo falling in), dying() (disk fades to embers).
+  mix_nature.py = tiptoe pizzicato + low pad + cues.json effects, with designed silence. NASA clip 14408 has on-screen text at 20-21.9 s and "Artist's concept" bottom left: crop around both, and keep our own tag.
+- ACTION: next run (037), framework PRESS CONFERENCE: Pluto takes questions on the 2006 vote (promised, spoken + end card). No real politicians, parties or presenters. Verify with NASA/IAU. Instagram 11:00, Facebook 13:00, YouTube 19:45 Sydney (Tue 5 Jan). Free voices; keep frame 0 bright and uncluttered (real New Horizons Pluto PIA19952 fills the frame).
+- ACTION: next run, confirm 033 YT (497152507, 1 Jan 19:45) published; if it failed again at 19:45, push-notify Bidhan.
+- ACTION: next run, record 033 (all), 034 (IG/FB), YT rows for 029-032; is Facebook at 09:00 really better (032 vs 036)? If 036 also beats ~300 on FB, move FB to 09:00.
+- ACTION: after 039, compare 036-039 (free, calm voices) with 030-034 (ElevenLabs, excited) on IG skip + avg watch and tell Bidhan. If he says the free voice sounds worse, go back to ElevenLabs with calm settings.

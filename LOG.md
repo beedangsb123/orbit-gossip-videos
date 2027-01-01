@@ -786,3 +786,22 @@
 - Free-voice test: the same video with Qwen3-TTS voices (us_f_officer + uk_m_gentleman), 31.9 s, 0 credits, sent to Bidhan, not posted.
 - 033 YouTube (491440630, 1 Jan 11:00) = ERROR quota "Video Uploads per day". Re-scheduled for 1 Jan 19:45 = 497152507 (never publish the old one). 034 YouTube moved to 2 Jan 19:45 = 497158526.
 - NEXT RUN (036) uses the free voices: uk_m_nature (narrator) + us_m_cameraman (whisper).
+
+
+
+## 036 — 2027-01-01 (daily run, ~15:53 Sydney) — Space Scandals: "FEEDING TIME" — Swift J0230, the black hole that eats a star one bite at a time (FIRST FREE-VOICE VIDEO)
+- Framework (3rd of the rotation): NATURE DOCUMENTARY. Hushed British narrator (M) + whispering American cameraman (F slot). When the cameraman speaks the picture goes handheld with viewfinder corners + REC; the narrator gets steady shots.
+  Frame 0 = NASA's own animation of THIS black hole (bright star in front of the red ring, fills the frame) + "3 EARTHS PER BITE" at 0.0 s, punch-in 0.38 s. Then: star pulled into a teardrop (bite) -> handheld star close-up -> gas string whipping round the hole + three real DSCOVR Earths, ONE BITE = ABOUT 3 EARTHS
+  -> star recedes (lets go) -> three Earths stretched and swallowed by NASA's simulated black hole -> real-Sun star on a long orbit, FEEDING NO. 1/2/3 with a flash at each close pass -> STUCK IN ORBIT (dashed orbit) -> disk fades to embers, NO MORE FLARES SEEN -> Swift telescope + crickets on "Nobody knows"
+  -> disk tilts open like an eye ("Can it see us?") -> real Pan-STARRS photo of the galaxy, 500 MILLION LIGHT-YEARS AWAY -> eye again, camera backs off -> FOLLOW -> real Pluto -> "Shh. Something's moving." lands exactly on frame 0 (loop).
+- Voices: FREE Qwen3-TTS (Apache-2.0), uk_m_nature + us_m_cameraman, seed 5, 15 lines, 0 ElevenLabs credits. The spoken "Here," at the start of line 0 was cut off (0.9 s of pause) for a faster hook. faster-whisper hears every line of the final mix except the quiet "Um.". -14.1 LUFS.
+- Repeatable number: three Earths per bite. Follow line: "Follow Space Scandals. Tomorrow, Pluto finally takes questions." Loop: "Shh. Something's moving." -> "A black hole is eating a star."
+- 38.6 s (incl. 1.5 s end card), 26 MB, check_edges PASS (21/21). videos/036-black-hole-feeding-time.mp4 (pipeline/render_036.py + cues_036.py + new mix_nature.py; videos/036-script.json).
+- Images: NASA Goddard SVS 14408 (Swift snacking black hole), 12005 (tidal disruption), 13326 (accretion disk simulation, J. Schnittman); SDO GSFC_20160426_SDO_m12224; DSCOVR EPIC GSFC_20171208_Archive_e000678; Hubble Ultra Deep Field GSFC_20171208_Archive_e001061; Pluto PIA19952;
+  galaxy 2MASX J02301709+2836050 (Pan-STARRS, Niels Bohr Institute/D. Malesani, via NASA). No 3-D photo shot (depth3d is not for objects in black space).
+- Facts: NASA 7 Sep 2023 https://www.nasa.gov/universe/nasas-swift-learns-a-new-trick-spots-a-snacking-black-hole (first seen 22 Jun 2022; Sun-like star; > 200,000 solar masses; ~3 Earth masses per pass; outbursts roughly every few weeks; > 500 million light-years);
+  Evans et al. 2023, Nature Astronomy 7, 1368; Pasham et al. 2024 https://arxiv.org/abs/2411.05948 (no eruptions in Jun-Sep 2023 or Jul-Sep 2024, apparently stopped; alternative: a stripped Jupiter-size planet -> mentioned in every caption). Hooks considered: 3 EARTHS PER BITE (used), IT KEEPS COMING BACK, EATING A STAR SLOWLY, IT'S STILL ALIVE?!, DON'T. MOVE.
+- Scheduled MON 4 JAN 2027 (challenger slot): Instagram 09:00 Sydney (Sun 3 Jan 5 pm ET / 2 pm PT) 497292483; Facebook 09:00 497292488; YouTube 19:45 (Mon 4 Jan 3:45 am ET) 497292495. No TikTok (paused). No cross-promotion (last on 3 Jan posts).
+  Planner: https://app.metricool.com/planner/calendar?blogId=8377975
+- ElevenLabs credits: 33,551 left, 0 used (creator plan, resets 29 Jan 2027). Fair share 33,551 / 28 / 3 = ~400/day.
+- NEXT RUN (037): Tue 5 Jan 2027 — PRESS CONFERENCE: Pluto takes questions (promised). Instagram 11:00, Facebook 13:00, YouTube 19:45; no TikTok; cross-promo allowed from 6 Jan (not 037).

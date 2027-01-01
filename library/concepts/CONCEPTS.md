@@ -7,8 +7,8 @@ Each line points to where the idea came from, so nothing here is invented.
 |---|---|---|
 | Sports commentary | used 034 (WASP-103b) | next allowed from 040 |
 | Border security | used 035 (3I/ATLAS) | next allowed from 041. TOPIC_REQUESTS plan 2026-12-29 |
-| Nature documentary | planned 036 (Mon 4 Jan 2027) | promised in 035: a black hole at feeding time, hushed narrator. TOPIC_REQUESTS |
-| Press conference | planned 037 | Pluto takes questions on the 2006 vote; no real politicians/parties. TOPIC_REQUESTS |
+| Nature documentary | used 036 (Swift J0230, feeding black hole) | next allowed from 042 |
+| Press conference | planned 037 (Tue 5 Jan 2027) | promised in 036: Pluto takes questions on the 2006 vote; no real politicians/parties. TOPIC_REQUESTS |
 | True crime | planned 038 | who stole Mars's atmosphere? suspect: solar wind (NASA MAVEN). TOPIC_REQUESTS (031 used crime-scene style before the new rules) |
 | Podcast | planned 039 | Voyager 1, left in 1977 and still calls home; topical: NASA "Voyager 1 one light-day away" images NHQ2026111700xx (Nov 2026). TOPIC_REQUESTS |
 | Courtroom | idea | PLAYBOOK framework list |
@@ -32,3 +32,5 @@ Each line points to where the idea came from, so nothing here is invented.
 | TikTok posting | on hold since 2026-12-16 | Bidhan paused; drafts in Metricool |
 | Airport X-ray scan of a space object | used 035 | real photo in scanner colors; reusable gag |
 | Wall of N real photos to show a number (70 pools) | used 035 | zoom out from one to exactly N; reusable for any count |
+| Cameraman's viewfinder (handheld + REC while the second voice talks) | used 036 | reusable for any field-report framework |
+| Black hole disk tilting open like an eye | used 036 | NASA SVS 13326, 360 sim |
