@@ -1,17 +1,17 @@
 {
  "voices": {
   "F": {
-   "el": "FGY2WhTYpPnrIDTdsKH5",
-   "name": "Laura"
+   "el": "EXAVITQu4vr4xnSDxMaL",
+   "name": "Sarah (American)"
   },
   "M": {
-   "el": "IKne3meq5aSn9XLyUdCD",
-   "name": "Charlie"
+   "el": "JBFqnCBsd6RMkjVDRZzb",
+   "name": "George (British)"
   }
  },
  "model_id": "eleven_v4",
  "settings": {
-  "stability": 0.0
+  "stability": 0.5
  },
  "tail": 0.08,
  "tempo": 1.0,
@@ -20,88 +20,88 @@
  "framework": "border security (officer F + traveler comet M)",
  "lines": [
   [
-   "Sir, your passport says... another star?!",
-   "Sir, your passport says... another star?!",
+   "Sir, your passport says... another star?",
+   "Sir, your passport says... another star?",
    "F",
-   "surprised"
+   "neutral"
   ],
   [
-   "Yep! Only the third visitor you've ever spotted!",
-   "Yep! Only the third visitor you've ever spotted!",
+   "Yes. Only the third visitor you've ever spotted.",
+   "Yes. Only the third visitor you've ever spotted.",
    "M",
-   "playful"
+   "neutral"
   ],
   [
-   "You came in at a hundred thirty-seven thousand miles an hour!",
-   "You came in at a hundred thirty-seven thousand miles an hour!",
+   "You came in at a hundred thirty-seven thousand miles an hour.",
+   "You came in at a hundred thirty-seven thousand miles an hour.",
    "F",
-   "excited"
+   "neutral"
   ],
   [
-   "Blame your Sun! It was pulling me in!",
-   "Blame your Sun! It was pulling me in!",
+   "Blame your Sun. It was pulling me in.",
+   "Blame your Sun. It was pulling me in.",
    "M",
-   "laughs"
+   "neutral"
   ],
   [
    "Any liquids to declare?",
    "Any liquids to declare?",
    "F",
-   "sarcastic"
+   "neutral"
   ],
   [
    "Just some water. Seventy Olympic swimming pools.",
    "Just some water. Seventy Olympic swimming pools.",
    "M",
-   "mischievous"
+   "neutral"
   ],
   [
-   "Seventy pools?!",
-   "Seventy pools?!",
+   "Seventy pools?",
+   "Seventy pools?",
    "F",
-   "surprised"
+   "neutral"
   ],
   [
    "Per day.",
    "Per day.",
    "M",
-   "playful"
+   "neutral"
   ],
   [
    "Date of birth?",
    "Date of birth?",
    "F",
-   "sarcastic"
+   "neutral"
   ],
   [
    "Probably before your Sun was even born.",
    "Probably before your Sun was even born.",
    "M",
-   "mischievous"
+   "neutral"
   ],
   [
    "And how long are you staying?",
    "And how long are you staying?",
    "F",
-   "curious"
+   "neutral"
   ],
   [
    "Oh, I'm never coming back.",
    "Oh, I'm never coming back.",
    "M",
-   "playful"
+   "neutral"
   ],
   [
-   "Follow Space Scandals! Tomorrow: a black hole at feeding time.",
-   "Follow Space Scandals! Tomorrow: a black hole at feeding time.",
+   "Follow Space Scandals. Tomorrow: a black hole at feeding time.",
+   "Follow Space Scandals. Tomorrow: a black hole at feeding time.",
    "F",
-   "excited"
+   "neutral"
   ],
   [
-   "Next! Passport, please!",
-   "Next! Passport, please!",
+   "Next. Passport, please.",
+   "Next. Passport, please.",
    "F",
-   "excited"
+   "neutral"
   ]
  ]
 }
