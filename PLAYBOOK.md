@@ -1,5 +1,20 @@
 # Orbit Gossip — PLAYBOOK (read fully every run, follow exactly)
 
+> **NATURAL FREE VOICES, US/UK ACCENTS, NO DATING (Bidhan live, 2027-01-01) — NEWEST BOX, OVERRIDES everything below it.**
+> His words: the voice sounded "over-excited, fake"; it must match the situation; no Australian accent unless the video is about Australia, use American and British; look at Blender, Omni and all free tools; replace ElevenLabs with a free tool if possible;
+> there are tons of Claude credits and few ElevenLabs credits, so use Claude's effort generously; stop tying everything to dating (sports, nature documentary, news, weather and many more exist).
+> 1. **VOICE = FREE, by default: `pipeline/tts_qwen.py`** (Qwen3-TTS, code + weights Apache-2.0, commercial OK, runs here, 0 credits, no login). Run `sh pipeline/setup_qwen.sh`, then `say`, `cut`, voice_polish.py, audio2.py. Ready voices in pipeline/voices_qwen/ (voices.json says who each one is);
+>    add new ones by writing a direction (age, accent, job, mood, "not a presenter"). Order if it fails: ElevenLabs (max 600 credits, rules in the daily prompt), then kokoro. Log which one was used.
+> 2. **DELIVERY FITS THE SCENE.** Act the situation, do not announce it: a tired border officer is dry, a wildlife narrator whispers, a news anchor is measured. Only sports may get loud, and it builds up naturally. Full stops instead of "!", at most ONE "!" a script, no [excited]/[laughs] tags,
+>    ElevenLabs stability 0.5 (not 0.0). The joke lives in the words and the pause, never in shouting. This replaces "lively / energetic voice pair" everywhere, including the daily prompt.
+> 3. **ACCENTS: American and British only.** Never Charlie (IKne3meq5aSn9XLyUdCD) or another Australian voice unless the topic is Australian. One American + one British voice is a good default: easy to tell apart.
+> 4. **NO DATING / relationship angle, ever.** Rotate: sports · nature documentary · evening news · WEATHER FORECAST (new) · border security · true crime · press conference · courtroom · air-traffic control · cooking contest · podcast. Never the same one within 6 videos.
+> 5. **BLENDER now works properly:** `uv venv -p 3.11 b && uv pip install -p b/bin/python "bpy==4.5.*" numpy` gives Blender 4.5 WITH a denoiser (the apt 4.0.2 has none). `pipeline/blender_rock.py` = photoreal tumbling asteroid / comet nucleus: ~12 s a frame at 720x1280, 12 samples, so a 3 s shot at 24 fps = ~15 min.
+>    Start it early, in the background. Use it when no real footage of the thing exists; tag "3D illustration". Real NASA/ESA pictures still come first.
+> 6. **OMNI (Google Flow, Gemini Omni video):** free accounts get 50 credits a day (720p = 3 credits a second, so about 16 s a day), but it needs Bidhan's Google login in a browser, so daily runs cannot use it. If he sends clips: AI label ON. Its commercial-use terms and watermark were NOT confirmed (Google's credit page does not say): check before use.
+> 7. **YOUTUBE TIME: 19:45 Sydney** (Instagram 11:00, Facebook 13:00 unchanged) until the upload-quota error stops. It hit the 11:00 posts of 30 Dec (031) and 1 Jan (033). Challenger days: Instagram + Facebook 09:00, YouTube stays 19:45.
+> 8. **Claude effort: be generous** (more stills, more takes of the free voice with other seeds, re-render until clearly better). ElevenLabs: save it.
+
 > **FREE APPS WITHOUT ASKING + EARNING (READ FIRST)**
 > Bidhan 2026-12-30: "use the free apps yourself; ask me only if you need my permission, otherwise do it. I need to earn money soon."
 > 1. **Free tools:** use any free tool that works from the workspace without asking (3-D tools, Pixabay, NASA, Commons, kokoro), after opening its licence page and confirming commercial use. Log tool + licence.

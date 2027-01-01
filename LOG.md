@@ -778,3 +778,11 @@
   Planner: https://app.metricool.com/planner/calendar?blogId=8377975
 - ElevenLabs credits: 54,985 before, 285 used, 54,700 left (creator plan, resets 29 Jan 2027). Fair share 54,985 / 28.5 / 3 = ~644/day -> inside.
 - NEXT RUN (036): Mon 4 Jan 2027 — NATURE DOCUMENTARY: a black hole at feeding time (promised). CHALLENGER slot: all at 09:00 Sydney; no TikTok; no cross-promo.
+
+### 035 — CHANGED 2027-01-01 (Bidhan live: voice too excited / fake, Australian accent too strong)
+- New voices: Sarah (F, EXAVITQu4vr4xnSDxMaL, American) + George (M, JBFqnCBsd6RMkjVDRZzb, British), eleven_v4, stability 0.5, no emotion tags, full stops instead of "!". Same words except "Yep" -> "Yes". 214 credits (035 in total: 285 + 214 = 499). 34,467 left (the other channels used ~20,000 since yesterday).
+- File videos/035-3i-atlas-border-control-v2.mp4 (35.8 s, check_edges PASS). The first file (…-control.mp4) is NOT used any more.
+- New post ids: Instagram 497158479 (Sun 3 Jan 11:00), Facebook 497158512 (13:00), YouTube 497158495 (moved to 19:45). Same captions.
+- Free-voice test: the same video with Qwen3-TTS voices (us_f_officer + uk_m_gentleman), 31.9 s, 0 credits, sent to Bidhan, not posted.
+- 033 YouTube (491440630, 1 Jan 11:00) = ERROR quota "Video Uploads per day". Re-scheduled for 1 Jan 19:45 = 497152507 (never publish the old one). 034 YouTube moved to 2 Jan 19:45 = 497158526.
+- NEXT RUN (036) uses the free voices: uk_m_nature (narrator) + us_m_cameraman (whisper).

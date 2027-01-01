@@ -801,3 +801,12 @@
 - ElevenLabs: 54,985 before, 285 used, 54,700 left; resets 29 Jan 2027.
 - ACTION: next run (036), framework NATURE DOCUMENTARY: "a black hole at feeding time" (promised, spoken + end card). Hushed narrator + whispering cameraman; pick ONE real, verified feeding event (NASA/ESA/peer-reviewed, e.g. a tidal disruption). Teaser footage used: NASA SVS 13326. CHALLENGER: all at 09:00 Sydney (Mon 4 Jan). No cross-promo.
 - ACTION: next run, record 031 YT, 032 (all networks), 033 (1 Jan) if rows are in, 029 + 030 YT once complete; followers vs 500 per platform.
+
+## 2027-01-01 (live chat with Bidhan)
+- Voice feedback on 035: over-excited = fake. Cause: [excited]/[surprised] tags on most lines, "!" everywhere, stability 0.0, and two "hyped / enthusiast" voices. Fix: no tags, full stops, stability 0.5, voices cast for the role. Rule now in PLAYBOOK.
+- Free TTS search: Qwen3-TTS 1.7B (Apache-2.0) chosen: takes written direction for accent and mood, ran here at ~5-6 s per second of speech, and speech-to-text heard every word of 035 correctly. Checked licences: Chatterbox MIT, Dia Apache-2.0, Kokoro Apache-2.0 (not tested side by side);
+  VibeVoice is described as research-only and Fish S2 needs a paid licence -> do not use.
+- Blender: pip bpy 4.5 has the denoiser that the apt version lacks; blender_rock.py tested as a full 3 s clip.
+- YouTube quota error came back at 11:00 on 1 Jan (033). All YouTube posts go out at 19:45 Sydney for now.
+- ACTION: next run (036), confirm 033 YT (497152507, 1 Jan 19:45) published; if it failed again at 19:45, push-notify Bidhan.
+- ACTION: 036 = first free-voice video (uk_m_nature + us_m_cameraman). Compare 036-039 (free, calm) with 030-034 (ElevenLabs, excited) on IG skip + avg watch and tell Bidhan. If he says the free voice sounds worse, go back to ElevenLabs with calm settings.

@@ -15,6 +15,8 @@ Each line points to where the idea came from, so nothing here is invented.
 | Breaking news | idea | PLAYBOOK framework list |
 | Air-traffic control | idea | PLAYBOOK framework list |
 | Cooking contest | idea | PLAYBOOK framework list |
+| Weather forecast | idea | Bidhan 2027-01-01; e.g. a local weather man covering storms on another planet; voice us_m_weather ready |
+| Evening news | idea | Bidhan 2027-01-01 (same as Breaking news); voice uk_f_news ready |
 
 ## Formats and series
 | Concept | Status | Notes / source |
