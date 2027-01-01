@@ -1,0 +1,94 @@
+{
+ "voices": {
+  "M": {
+   "qwen": "uk_m_nature"
+  },
+  "F": {
+   "qwen": "us_m_cameraman"
+  }
+ },
+ "model_id": "Qwen3-TTS-12Hz-1.7B",
+ "tail": 0.08,
+ "tempo": 1.0,
+ "seed": 5,
+ "beat_gap": 0.3,
+ "framework": "nature documentary (hushed British narrator M + whispering American cameraman F)",
+ "lines": [
+  [
+   "Here, a black hole is eating a star. One bite at a time.",
+   "Here, a black hole is eating a star. One bite at a time.",
+   "M"
+  ],
+  [
+   "Wow. It's not finishing it?",
+   "Wow. It's not finishing it?",
+   "F"
+  ],
+  [
+   "Oh, no. It takes about three Earths. Then it lets go.",
+   "Oh, no. It takes about three Earths. Then it lets go.",
+   "M"
+  ],
+  [
+   "Three Earths? Per bite?",
+   "Three Earths? Per bite?",
+   "F"
+  ],
+  [
+   "And every few weeks, the star comes back.",
+   "And every few weeks, the star comes back.",
+   "M"
+  ],
+  [
+   "Why would you go back?",
+   "Why would you go back?",
+   "F"
+  ],
+  [
+   "It's in orbit. It has no choice.",
+   "It's in orbit. It has no choice.",
+   "M"
+  ],
+  [
+   "Then, one day, the feeding stopped.",
+   "Then, one day, the feeding stopped.",
+   "M"
+  ],
+  [
+   "Is it full?",
+   "Is it full?",
+   "F"
+  ],
+  [
+   "Nobody knows.",
+   "Nobody knows.",
+   "M"
+  ],
+  [
+   "Um. Can it see us?",
+   "Um. Can it see us?",
+   "F"
+  ],
+  [
+   "We are five hundred million light-years away.",
+   "We are five hundred million light-years away.",
+   "M"
+  ],
+  [
+   "I'm still gonna whisper.",
+   "I'm still gonna whisper.",
+   "F"
+  ],
+  [
+   "Follow Space Scandals. Tomorrow, Pluto finally takes questions.",
+   "Follow Space Scandals. Tomorrow, Pluto finally takes questions.",
+   "M"
+  ],
+  [
+   "Shh. Something's moving.",
+   "Shh. Something's moving.",
+   "F"
+  ]
+ ],
+ "note": "line 0 was spoken as \"Here, a black hole...\"; the \"Here,\" was cut off for a faster hook"
+}
