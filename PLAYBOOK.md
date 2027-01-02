@@ -1,5 +1,9 @@
 # Orbit Gossip — PLAYBOOK (read fully every run, follow exactly)
 
+> **BIDHAN 2027-01-02 (live): FIND GEMS YOURSELF + ROUTES IN 3-D. READ FIRST**
+> 1. A Nepali page with 24K followers gets 1-2 million views by drawing one real road over 3-D land. Space version to test once this week: a rover's real drive on real Mars land, line drawing itself, mile counter, one twist (sources: NASA/JPL rover location data and HiRISE or MOLA height; open them first, never invent a path). Tools: how-on-earth-videos pipeline/route3d.html and example_route3d_047.py.
+> 2. Gem hunt every Tuesday and Friday run: same test and table as how-on-earth-videos library/GEMS.md, space formats only. Log "Gem hunt: <found or nothing>". Copy the mechanism, never the title, script or look. 3 videos, then decide on numbers.
+
 > **FONT + BRAND (Bidhan live, 2027-01-02): Orbitron Black everywhere** ("7 is cool, please change in all"): titles, captions, tags, end card. engine.py now uses it by default (brand/fonts, OFL licence); OG_FONT=Poppins only to re-make an old video.
 > Brand pictures: latest set = brand/v4/ (giant black hole with really bent light from pipeline/bhray.py, tiny real astronaut for scale; he asked for bigger, more exciting space). Waiting for his yes; until then the end card keeps logo_og.png. No pink microphone, no beak-like bubble. He uploads them himself (Metricool cannot).
 
