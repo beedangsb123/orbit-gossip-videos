@@ -808,7 +808,7 @@
   VibeVoice is described as research-only and Fish S2 needs a paid licence -> do not use.
 - Blender: pip bpy 4.5 has the denoiser that the apt version lacks; blender_rock.py tested as a full 3 s clip.
 - YouTube quota error came back at 11:00 on 1 Jan (033). All YouTube posts go out at 19:45 Sydney for now.
-- CARRIED (see 2027-01-01 run entry) ACTION: next run (036), confirm 033 YT (497152507, 1 Jan 19:45) published (still PENDING in the 15:53 run of 1 Jan: carry it to the next day); if it failed again at 19:45, push-notify Bidhan.
+- DONE (2027-01-02, published) ACTION: next run (036), confirm 033 YT (497152507, 1 Jan 19:45) published (still PENDING in the 15:53 run of 1 Jan: carry it to the next day); if it failed again at 19:45, push-notify Bidhan.
 - DONE (036 made; the comparison is carried below) ACTION: 036 = first free-voice video (uk_m_nature + us_m_cameraman). Compare 036-039 (free, calm) with 030-034 (ElevenLabs, excited) on IG skip + avg watch and tell Bidhan. If he says the free voice sounds worse, go back to ElevenLabs with calm settings.
 
 ## 2027-01-01 (run for 036)
@@ -831,7 +831,33 @@
 - Free-voice notes: first run ~10 min for 11 lines (model download included), later lines ~10 s each. Opening words followed by a comma ("Here,") get a ~0.5 s pause: write the hook without them. 491 characters with this pair = 37.9 s of speech (~13 chars/s, slow): keep nature scripts <= 480 characters.
 - Tooling: render_036.py cam()/warp() (reframe 16:9 NASA clips to 9:16, turning them so long shapes hang down the screen), over() (deep field only where the picture is dark), finder() + shake() (cameraman view), orbit() (Kepler orbit with a flash at each close pass), earth(stretch=) (real Earth photo falling in), dying() (disk fades to embers).
   mix_nature.py = tiptoe pizzicato + low pad + cues.json effects, with designed silence. NASA clip 14408 has on-screen text at 20-21.9 s and "Artist's concept" bottom left: crop around both, and keep our own tag.
-- ACTION: next run (037), framework PRESS CONFERENCE: Pluto takes questions on the 2006 vote (promised, spoken + end card). No real politicians, parties or presenters. Verify with NASA/IAU. Instagram 11:00, Facebook 13:00, YouTube 19:45 Sydney (Tue 5 Jan). Free voices; keep frame 0 bright and uncluttered (real New Horizons Pluto PIA19952 fills the frame).
-- ACTION: next run, confirm 033 YT (497152507, 1 Jan 19:45) published; if it failed again at 19:45, push-notify Bidhan.
-- ACTION: next run, record 033 (all), 034 (IG/FB), YT rows for 029-032; is Facebook at 09:00 really better (032 vs 036)? If 036 also beats ~300 on FB, move FB to 09:00.
-- ACTION: after 039, compare 036-039 (free, calm voices) with 030-034 (ElevenLabs, excited) on IG skip + avg watch and tell Bidhan. If he says the free voice sounds worse, go back to ElevenLabs with calm settings.
+- DONE (2027-01-02, video 037) ACTION: next run (037), framework PRESS CONFERENCE: Pluto takes questions on the 2006 vote (promised, spoken + end card). No real politicians, parties or presenters. Verify with NASA/IAU. Instagram 11:00, Facebook 13:00, YouTube 19:45 Sydney (Tue 5 Jan). Free voices; keep frame 0 bright and uncluttered (real New Horizons Pluto PIA19952 fills the frame).
+- DONE (2027-01-02: PUBLISHED, PrBMHTu_Lb8) ACTION: next run, confirm 033 YT (497152507, 1 Jan 19:45) published; if it failed again at 19:45, push-notify Bidhan.
+- DONE (2027-01-02: 033 IG/FB, 029-032 YT recorded; 034 + 033 YT not in yet -> carried) ACTION: next run, record 033 (all), 034 (IG/FB), YT rows for 029-032; is Facebook at 09:00 really better (032 vs 036)? If 036 also beats ~300 on FB, move FB to 09:00.
+- CARRIED (see 2027-01-02) ACTION: after 039, compare 036-039 (free, calm voices) with 030-034 (ElevenLabs, excited) on IG skip + avg watch and tell Bidhan. If he says the free voice sounds worse, go back to ElevenLabs with calm settings.
+
+
+## 2027-01-02 (run for 037)
+- 033 YT retry PUBLISHED at 19:45 (PrBMHTu_Lb8): second time 19:45 worked after an 11:00 quota error, so YouTube stays at 19:45. 034 IG (DhrDCs7BmD8) + FB (1159191200058726) PUBLISHED; 034 YT due 19:45 tonight. 035, 036 PENDING. No open failures.
+- Slot table (Metricool; IG views (reach) / avg watch / view rate / skip; FB views / avg watch; YT views / avg view):
+  | Video | Slot | IG | FB | YT |
+  |---|---|---|---|---|
+  | 027 Europa (38.5 s) | IG+YT 11:00 / FB 13:00 (26 Dec) | 155 (139) / 10.8 s / 63.0 % / 37.0 % | 197 / 6 s | 221 / 10 s today (1,044 / 14 s in earlier runs: Metricool's row changed) |
+  | 028 Kepler-13Ab (38 s) | all 09:00 (27 Dec) | 138 (110) / 13.9 s / 69.4 % / 30.6 % | 234 / 3 s | 200 / 14 s |
+  | 029 Valles Marineris (40 s) | IG+YT 11:00 / FB 13:00 (28 Dec) | 213 (196) / 12.9 s / 68.9 % / 31.1 % | 276 / 8 s | 87 / 14 s |
+  | 030 Mimas (39.7 s) | IG+YT 11:00 / FB 13:00 (29 Dec) | 1,148 (980) / 17.4 s (44 %) / 67.3 % / 32.7 % | 278 / 5 s | 211 / 17 s |
+  | 031 DART (31.9 s) | IG 11:00 / FB 13:00 / YT 19:45 (30 Dec) | 141 (116) / 10.3 s (32 %) / 60.2 % / 39.8 % | 297 / 4 s | 189 / 7 s |
+  | **032 Boomerang (38.2 s)** | all 09:00 (31 Dec) | 161 (137) / 12.3 s (32 %) / 56.1 % / 43.9 % | **521 / 5 s** | **1,087 / 15 s** |
+  | **033 Star ate planet (38.6 s)** | IG 11:00 / FB 13:00 (1 Jan), YT 19:45 | **221 (199) / 11.1 s (29 %) / 52.2 % / 47.8 %** (~29 h) | **149 / 4 s** (~27 h) | no row yet |
+  | 034 Football planet | IG 11:00 / FB 13:00 (2 Jan) | (~5 h, no row) | (no row) | tonight |
+  Followers vs 500: **Facebook 41** (40 -> 41 on 1 Jan), **YouTube 30** (29 -> 30 on 1 Jan), Instagram 6 (flat). YT channel views 28 Dec 188, 29 Dec 61, later days not in.
+- 032 at 09:00 is the best of the last six on BOTH Facebook (521) and YouTube (1,087), while 033 at 13:00 got only 149 on Facebook. 028 (also 09:00) got 234, so topic matters too. 036 (FB 09:00, 4 Jan) decides.
+- 033 has the worst IG skip of the short format (47.8 %). Trend 030 -> 033: 32.7, 39.8, 43.9, 47.8 %. All four still had the cartoon look and the excited voices; 034 is the first photoreal one, 036 the first free calm voice. 037's frame 0 = one bright real photo + one four-word-max claim + one instantly readable gag (mics).
+- Views-ceiling verdict: 1 of the last 7 IG reels beat ~300 (030); FB 1 of 7 (032); YT 1 of 6 in today's rows (032; 027 also did in earlier rows).
+- Tooling: blender_mics.py (7 mics, transparent PNG, 1400 px in ~3 min, a 540 px test in 15 s) = reusable for any interview; icy rocks = blender_rock.py with film_transparent, lighter colours and frame_step 24 (6 views in 15 s). render_037.py: podium() (planet behind mics), flash() (press flashes), field() (900 rocks in depth, no popcorn look at size 130), yrs()/orbit() (true orbit by date), dish() (reporter cut-aways), SPLIT (caption breaks that keep numbers together).
+  mix_press.py adds room murmur, camera shutters, rocket roar. Lines stop at the edge of the globe because cairo draws on top of the picture.
+- Free-voice notes: a one-word line can run away ("Ouch." rambled until it hung): use 2+ words. Run tts_qwen.py in the background (setsid) and poll; a 10-minute foreground call gets cut. Silences inside a line (0.6-0.8 s after a full stop) can be cut with trim code; keep 0.2-0.45 s. Don't pipe voice_polish.py into head (it stops halfway).
+- NASA media: PIA11709 landing movie has a scale bar from ~43 s and text from ~80 s; the 4K MAVEN file (final_ions_4k_2160p30.mp4, 486 MB) is much cleaner than the 1080p one; coloured ion plume starts ~13 s. PIA20038/19937 are good Pluto spares.
+- ACTION: next run (038), framework TRUE CRIME: who stole Mars's air? (promised, spoken + end card). Suspect: the solar wind (NASA MAVEN). Free voices (us_m_detective is ready + one British voice). Verify with NASA MAVEN pages. Keep frame 0 bright. Instagram 11:00, Facebook 13:00, YouTube 19:45 Sydney (Wed 6 Jan). Cross-promo allowed. True crime must stay about planets, no real crimes.
+- ACTION: next run, record 034 (all), 033 YT, 035 (IG/FB); then decide Facebook's slot once 036 (09:00, 4 Jan) has 24 h.
+- ACTION: after 039, compare 034-039 (photoreal) with 026-033 and 036-039 (free, calm voices) with 030-034 on IG skip + avg watch and tell Bidhan.

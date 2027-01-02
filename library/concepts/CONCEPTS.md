@@ -34,3 +34,6 @@ Each line points to where the idea came from, so nothing here is invented.
 | Wall of N real photos to show a number (70 pools) | used 035 | zoom out from one to exactly N; reusable for any count |
 | Cameraman's viewfinder (handheld + REC while the second voice talks) | used 036 | reusable for any field-report framework |
 | Black hole disk tilting open like an eye | used 036 | NASA SVS 13326, 360 sim |
+| Planet behind a bank of press microphones | used 037 | pipeline/blender_mics.py, transparent PNG; reusable for any interview |
+| NASA radio dishes as the reporters | used 037 | real DSN photos, bright cut-aways between dark shots |
+| A planet's own orbit as a timeline (1930 -> 2006 = 31 % of a lap) | used 037 | real orbit shape by date; works for Neptune (one lap since 1846), Uranus, Halley |
