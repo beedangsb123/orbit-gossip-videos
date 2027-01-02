@@ -113,10 +113,16 @@ def rrect(c, x, y, w, h, r):
 
 
 # ---------------- text ----------------
-def fam(s): return "Montserrat" if set(s) & set("ṉṟṯ") else "Poppins"
+# channel font since 2027-01-02 (Bidhan picked no. 7): Orbitron Black, OFL. OG_FONT=Poppins gives the old look back for old renders.
+import os, shutil as _sh, subprocess as _sp
+FONT = os.environ.get("OG_FONT", "Orbitron"); _f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "brand", "fonts", "Orbitron-Black.ttf"); _t = os.path.expanduser("~/.fonts/Orbitron-Black.ttf")
+if FONT == "Orbitron" and not os.path.exists(_t): os.makedirs(os.path.dirname(_t), exist_ok=True); _sh.copy(_f, _t); _sp.run(["fc-cache", "-f"])
+def fam(s): return "Montserrat" if set(s) & set("ṉṟṯ") else FONT
+def glyphs(s): return s.replace("·", "|") if FONT == "Orbitron" else s      # Orbitron has no middle dot
 
 
 def text(c, s, x, y, size, col=WHITE, align="center", alpha=1, stroke=0, weight=cairo.FONT_WEIGHT_BOLD):
+    s = glyphs(s); size = min(size, size * 1040 / max(1, text_w(c, s, size))) if size <= 40 else size      # small tags never run off the edge
     c.select_font_face(fam(s), cairo.FONT_SLANT_NORMAL, weight); c.set_font_size(size)
     ext = c.text_extents(s)
     xx = x - ext.x_advance / 2 if align == "center" else (x - ext.x_advance if align == "right" else x)
@@ -127,6 +133,7 @@ def text(c, s, x, y, size, col=WHITE, align="center", alpha=1, stroke=0, weight=
 
 
 def text_w(c, s, size):
+    s = glyphs(s)
     c.select_font_face(fam(s), cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(size)
     return c.text_extents(s).x_advance
 
