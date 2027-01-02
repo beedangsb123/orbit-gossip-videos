@@ -1,7 +1,7 @@
 # Orbit Gossip — PLAYBOOK (read fully every run, follow exactly)
 
 > **FONT + BRAND (Bidhan live, 2027-01-02): Orbitron Black everywhere** ("7 is cool, please change in all"): titles, captions, tags, end card. engine.py now uses it by default (brand/fonts, OFL licence); OG_FONT=Poppins only to re-make an old video.
-> New YouTube banner + Facebook cover: brand/v3/. Profile picture: he is choosing between brand/v3/profile-1..4; until he picks, the end card keeps logo_og.png. No pink microphone, no beak-like speech bubble. He uploads profile pictures and covers himself (Metricool cannot).
+> Brand pictures: latest set = brand/v4/ (giant black hole with really bent light from pipeline/bhray.py, tiny real astronaut for scale; he asked for bigger, more exciting space). Waiting for his yes; until then the end card keeps logo_og.png. No pink microphone, no beak-like bubble. He uploads them himself (Metricool cannot).
 
 > **NATURAL FREE VOICES, US/UK ACCENTS, NO DATING (Bidhan live, 2027-01-01) — NEWEST BOX, OVERRIDES everything below it.**
 > His words: the voice sounded "over-excited, fake"; it must match the situation; no Australian accent unless the video is about Australia, use American and British; look at Blender, Omni and all free tools; replace ElevenLabs with a free tool if possible;
