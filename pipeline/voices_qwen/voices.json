@@ -1,10 +1,52 @@
 {
- "us_f_officer": {"text": "Good evening, sir. Please place your passport on the scanner, and look straight ahead. Any food, plants, or liquids to declare today?", "design": "Female, around 40, General American accent. A real airport border officer near the end of a long shift: dry, calm, slightly suspicious, low energy, natural conversational pace. Not a presenter, not an announcer.", "seed": 10},
- "uk_m_gentleman": {"text": "Ah. Yes, well, it has been rather a long journey, you see. I'm only passing through, so I shan't be any trouble at all.", "design": "Male, around 65, British English accent, southern England. A polite, unhurried, well-travelled old gentleman with dry understated humour, warm low voice, relaxed and natural, as if speaking quietly to one person.", "seed": 10},
- "uk_m_nature": {"text": "Here, in the stillness before dawn, something enormous is waking. We must keep very quiet. It has not eaten for a long, long time.", "design": "Male, around 60, British English accent. An original wildlife documentary narrator: hushed, patient, close to the microphone, full of quiet wonder, slow natural pace with real pauses. Never loud, never salesy.", "seed": 21},
- "us_m_cameraman": {"text": "Uh, okay. It's moving. It's definitely moving. Do we, um, do we stay here? Because I really don't love how close we are.", "design": "Male, around 30, General American accent. A nervous field cameraman whispering to a colleague so he is not heard: breathy, tense, realistic, a little funny without trying to be.", "seed": 22},
- "uk_f_news": {"text": "Good evening. Our top story tonight: officials have confirmed the object is real, and that it is not going to slow down for anybody.", "design": "Female, around 45, British English accent. An experienced evening news anchor: measured, clear, serious, natural authority, steady pace. No excitement.", "seed": 23},
- "us_m_weather": {"text": "So if you're heading out this weekend, you might want to rethink that. We've got winds picking up, and, well, they're not stopping.", "design": "Male, around 40, General American accent. A friendly local TV weather man: easygoing, dry, conversational, smiling a little, natural pace. Not shouting.", "seed": 24},
- "us_f_sports": {"text": "And here they come around the final turn. She's holding the inside lane, and nobody is catching her from there, not today.", "design": "Female, around 35, General American accent. A real play-by-play sports commentator: engaged and quick, building naturally with the action, believable, never screaming.", "seed": 25},
- "us_m_detective": {"text": "I've worked a lot of cases. Most of them make sense, sooner or later. This one never did. So I went back to where it started.", "design": "Male, around 50, General American accent. A tired true-crime detective telling the case to one listener: low, gravelly, slow, understated, serious.", "seed": 26}
+ "us_f_officer": {
+  "text": "Good evening, sir. Please place your passport on the scanner, and look straight ahead. Any food, plants, or liquids to declare today?",
+  "design": "Female, around 40, General American accent. A real airport border officer near the end of a long shift: dry, calm, slightly suspicious, low energy, natural conversational pace. Not a presenter, not an announcer.",
+  "seed": 10
+ },
+ "uk_m_gentleman": {
+  "text": "Ah. Yes, well, it has been rather a long journey, you see. I'm only passing through, so I shan't be any trouble at all.",
+  "design": "Male, around 65, British English accent, southern England. A polite, unhurried, well-travelled old gentleman with dry understated humour, warm low voice, relaxed and natural, as if speaking quietly to one person.",
+  "seed": 10
+ },
+ "uk_m_nature": {
+  "text": "Here, in the stillness before dawn, something enormous is waking. We must keep very quiet. It has not eaten for a long, long time.",
+  "design": "Male, around 60, British English accent. An original wildlife documentary narrator: hushed, patient, close to the microphone, full of quiet wonder, slow natural pace with real pauses. Never loud, never salesy.",
+  "seed": 21
+ },
+ "us_m_cameraman": {
+  "text": "Uh, okay. It's moving. It's definitely moving. Do we, um, do we stay here? Because I really don't love how close we are.",
+  "design": "Male, around 30, General American accent. A nervous field cameraman whispering to a colleague so he is not heard: breathy, tense, realistic, a little funny without trying to be.",
+  "seed": 22
+ },
+ "uk_f_news": {
+  "text": "Good evening. Our top story tonight: officials have confirmed the object is real, and that it is not going to slow down for anybody.",
+  "design": "Female, around 45, British English accent. An experienced evening news anchor: measured, clear, serious, natural authority, steady pace. No excitement.",
+  "seed": 23
+ },
+ "us_m_weather": {
+  "text": "So if you're heading out this weekend, you might want to rethink that. We've got winds picking up, and, well, they're not stopping.",
+  "design": "Male, around 40, General American accent. A friendly local TV weather man: easygoing, dry, conversational, smiling a little, natural pace. Not shouting.",
+  "seed": 24
+ },
+ "us_f_sports": {
+  "text": "And here they come around the final turn. She's holding the inside lane, and nobody is catching her from there, not today.",
+  "design": "Female, around 35, General American accent. A real play-by-play sports commentator: engaged and quick, building naturally with the action, believable, never screaming.",
+  "seed": 25
+ },
+ "us_m_detective": {
+  "text": "I've worked a lot of cases. Most of them make sense, sooner or later. This one never did. So I went back to where it started.",
+  "design": "Male, around 50, General American accent. A tired true-crime detective telling the case to one listener: low, gravelly, slow, understated, serious.",
+  "seed": 26
+ },
+ "uk_m_pluto": {
+  "text": "I was there for seventy-six years. Nobody telephoned. One simply reads about it, in the newspaper, like everybody else. I'm perfectly fine.",
+  "design": "Male, around 55, British English accent, southern England. A small, proud, recently dismissed public figure answering reporters at a press conference: dry, clipped, wounded dignity, deadpan, tired but polite, natural conversational pace. Not a presenter, not an announcer.",
+  "seed": 31
+ },
+ "us_f_reporter": {
+  "text": "Hi, yes, quick question from the back. Did anybody actually explain the decision to you? And, um, how are you holding up since then?",
+  "design": "Female, around 32, General American accent. A working news reporter asking a question from the floor of a press conference: clear, curious, matter-of-fact, slightly sympathetic, natural conversational pace. Not a presenter, not an announcer.",
+  "seed": 32
+ }
 }

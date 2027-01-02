@@ -1,0 +1,97 @@
+{
+ "voices": {
+  "M": {
+   "qwen": "uk_m_pluto"
+  },
+  "F": {
+   "qwen": "us_f_reporter"
+  }
+ },
+ "model_id": "Qwen3-TTS-12Hz-1.7B",
+ "tail": 0.08,
+ "tempo": 1.0,
+ "seed": 5,
+ "framework": "press conference (Pluto M = dry, wounded British; reporter F = American)",
+ "lines": [
+  [
+   "Pluto. How does it feel to be fired?",
+   "Pluto. How does it feel to be fired?",
+   "F"
+  ],
+  [
+   "I was a planet for seventy-six years.",
+   "I was a planet for seventy-six years.",
+   "M"
+  ],
+  [
+   "That's a good run.",
+   "That's a good run.",
+   "F"
+  ],
+  [
+   "One year here is two hundred and forty-eight of yours.",
+   "One year here is two hundred and forty-eight of yours.",
+   "M"
+  ],
+  [
+   "So they fired you...",
+   "So they fired you...",
+   "F"
+  ],
+  [
+   "Before my first birthday. Yes.",
+   "Before my first birthday. Yes.",
+   "M"
+  ],
+  [
+   "What was the reason?",
+   "What was the reason?",
+   "F"
+  ],
+  [
+   "I hadn't cleared my neighborhood. Of millions of ice rocks.",
+   "I hadn't cleared my neighborhood. Of millions of ice rocks.",
+   "M"
+  ],
+  [
+   "Did anyone visit first?",
+   "Did anyone visit first?",
+   "F"
+  ],
+  [
+   "NASA launched a spacecraft to me in January. I was fired in August.",
+   "NASA launched a spacecraft to me in January. I was fired in August.",
+   "M"
+  ],
+  [
+   "That's cold.",
+   "That's cold.",
+   "F"
+  ],
+  [
+   "It came anyway. And everyone saw my heart.",
+   "It came anyway. And everyone saw my heart.",
+   "M"
+  ],
+  [
+   "So what are you now?",
+   "So what are you now?",
+   "F"
+  ],
+  [
+   "King of the Kuiper Belt.",
+   "King of the Kuiper Belt.",
+   "M"
+  ],
+  [
+   "Follow Space Scandals. Tomorrow, who stole Mars's air?",
+   "Follow Space Scandals. Tomorrow, who stole Mars's air?",
+   "F"
+  ],
+  [
+   "Next question.",
+   "Next question.",
+   "M"
+  ]
+ ]
+}
